@@ -1,0 +1,23 @@
+Project:
+  start_year: Year
+  project_nr: ProjectID ProjektDB
+  title_original: Title short
+  title_en: Title long
+  person: Person
+  project_volume: Projectvolume TU
+  fields_of_research: TU Research Field Name
+  fields_of_research_code: TU Research Field Code
+  research_area: TU Research Area Name
+  research_area_code: TU Research Area Code
+  abstract_original: Abstract DE
+  abstract_en: Abstract EN
+  keywords_de: Keyword DE
+  keywords_en: Keyword EN
+
+Person:
+  id: PersNr
+  name: Person
+
+Relationships:
+  PARTICIPATED_IN: [Person, ProjectID ProjektDB]
+  HAS_KEYWORD: [ProjectID ProjektDB, Keyword]

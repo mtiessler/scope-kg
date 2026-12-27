@@ -1,0 +1,262 @@
+@import "tailwindcss";
+
+/*
+ * SCOPE design tokens.
+ * One cool-neutral ramp, one accent (deep institutional blue). ok / warn /
+ * danger are reserved for real state and always paired with an icon and text.
+ * Shape: controls and containers 6px, inline chips 4px.
+ * Type: 15px body, 13px minimum for metadata (14px on touch screens).
+ */
+:root {
+  color-scheme: light;
+  --c-canvas: #f4f5f6;
+  --c-surface: #fdfdfe;
+  --c-subtle: #eceef1;
+  --c-line: #d9dde2;
+  --c-line-strong: #b9c0c8;
+  --c-fg: #12161b;
+  --c-fg-2: #3c444e;
+  --c-fg-3: #56606c;
+  --c-accent: #0b5a8a;
+  --c-accent-hover: #084a72;
+  --c-accent-soft: #e3eef5;
+  --c-accent-fg: #084a72;
+  --c-on-accent: #f7fafc;
+  /* Primary button fill: equals the accent in light mode, deeper than it in dark mode. */
+  --c-primary: #0b5a8a;
+  --c-primary-hover: #084a72;
+  --c-on-primary: #f7fafc;
+  /* Unselected radio ring: at least 3:1 against the surface. */
+  --c-control: #8a939d;
+  --c-ok: #1f6a45;
+  --c-ok-soft: #e4f1e9;
+  --c-danger: #a3251a;
+  --c-danger-soft: #f8e8e6;
+  --c-warn: #7a5000;
+  --c-warn-soft: #f8efd9;
+  --c-warn-line: #d9b45a;
+  --c-backdrop: rgb(10 14 18 / 0.4);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --c-canvas: #0f1215;
+    --c-surface: #161a1f;
+    --c-subtle: #1e242a;
+    --c-line: #2c333b;
+    --c-line-strong: #46505b;
+    --c-fg: #e8ecf0;
+    --c-fg-2: #bec6cf;
+    --c-fg-3: #9aa4af;
+    --c-accent: #6fb2dc;
+    --c-accent-hover: #93c6e6;
+    --c-accent-soft: #16293a;
+    --c-accent-fg: #a6d0ec;
+    --c-on-accent: #0b1520;
+    --c-primary: #256c9e;
+    --c-primary-hover: #2d78ab;
+    --c-on-primary: #f4f8fb;
+    --c-control: #6b7580;
+    --c-ok: #74c79d;
+    --c-ok-soft: #12261b;
+    --c-danger: #f28d82;
+    --c-danger-soft: #2e1714;
+    --c-warn: #e6bd62;
+    --c-warn-soft: #272010;
+    --c-warn-line: #6b5422;
+    --c-backdrop: rgb(0 0 0 / 0.6);
+  }
+}
+
+@theme inline {
+  --font-sans: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+
+  --color-canvas: var(--c-canvas);
+  --color-surface: var(--c-surface);
+  --color-subtle: var(--c-subtle);
+  --color-line: var(--c-line);
+  --color-line-strong: var(--c-line-strong);
+  --color-fg: var(--c-fg);
+  --color-fg-2: var(--c-fg-2);
+  --color-fg-3: var(--c-fg-3);
+  --color-accent: var(--c-accent);
+  --color-accent-hover: var(--c-accent-hover);
+  --color-accent-soft: var(--c-accent-soft);
+  --color-accent-fg: var(--c-accent-fg);
+  --color-on-accent: var(--c-on-accent);
+  --color-primary: var(--c-primary);
+  --color-primary-hover: var(--c-primary-hover);
+  --color-on-primary: var(--c-on-primary);
+  --color-control: var(--c-control);
+  --color-ok: var(--c-ok);
+  --color-ok-soft: var(--c-ok-soft);
+  --color-danger: var(--c-danger);
+  --color-danger-soft: var(--c-danger-soft);
+  --color-warn: var(--c-warn);
+  --color-warn-soft: var(--c-warn-soft);
+  --color-warn-line: var(--c-warn-line);
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+    -webkit-tap-highlight-color: transparent;
+  }
+  @media (pointer: fine) {
+    html {
+      overscroll-behavior: none;
+    }
+  }
+  body {
+    @apply bg-canvas text-fg font-sans antialiased;
+    font-size: 15px;
+    line-height: 1.55;
+    padding-left: env(safe-area-inset-left);
+    padding-right: env(safe-area-inset-right);
+    overflow-wrap: anywhere;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  [id] {
+    scroll-margin-top: 5rem;
+  }
+  button,
+  summary,
+  a,
+  [role="option"] {
+    touch-action: manipulation;
+  }
+  /* One visible focus treatment for every interactive element. */
+  :focus-visible {
+    outline: 2px solid var(--c-accent);
+    outline-offset: 2px;
+  }
+  ::selection {
+    background: var(--c-accent-soft);
+    color: var(--c-fg);
+  }
+  summary {
+    list-style: none;
+  }
+  /* Radios: a hollow ring when unselected, an accent ring with a dot when selected. */
+  input[type="radio"] {
+    appearance: none;
+    flex-shrink: 0;
+    width: 1rem;
+    height: 1rem;
+    margin: 0;
+    border: 1.5px solid var(--c-control);
+    border-radius: 9999px;
+    background: var(--c-surface);
+    display: inline-grid;
+    place-content: center;
+    cursor: pointer;
+  }
+  input[type="radio"]::before {
+    content: "";
+    width: 0.5rem;
+    height: 0.5rem;
+    border-radius: 9999px;
+    background: var(--c-accent);
+    transform: scale(0);
+  }
+  input[type="radio"]:checked {
+    border-color: var(--c-accent);
+  }
+  input[type="radio"]:checked::before {
+    transform: scale(1);
+  }
+  summary::-webkit-details-marker {
+    display: none;
+  }
+  code,
+  kbd {
+    font-variant-ligatures: none;
+  }
+}
+
+@layer components {
+  .skeleton {
+    background: var(--c-subtle);
+    border-radius: 4px;
+  }
+  .num {
+    font-variant-numeric: tabular-nums;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .skeleton {
+      animation: skeleton-pulse 1.6s ease-in-out infinite;
+    }
+  }
+}
+
+@keyframes skeleton-pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.55;
+  }
+}
+
+/* Evidence overlay: right-hand drawer from 768px, full-screen sheet below. */
+dialog.evidence-sheet {
+  margin: 0 0 0 auto;
+  height: 100dvh;
+  max-height: 100dvh;
+  width: min(720px, 92vw);
+  max-width: 100vw;
+  border: 0;
+  border-left: 1px solid var(--c-line);
+  padding: 0;
+  background: var(--c-surface);
+  color: var(--c-fg);
+  overscroll-behavior: contain;
+}
+@media (max-width: 767.98px) {
+  dialog.evidence-sheet {
+    width: 100vw;
+    border-left: 0;
+  }
+}
+dialog.evidence-sheet::backdrop {
+  background: var(--c-backdrop);
+}
+@media (prefers-reduced-motion: no-preference) {
+  dialog.evidence-sheet[open] {
+    animation: sheet-in 180ms cubic-bezier(0.2, 0.7, 0.2, 1);
+  }
+}
+@keyframes sheet-in {
+  from {
+    transform: translateX(24px);
+    opacity: 0.6;
+  }
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}
+
+/* Every transition and animation stops for users who ask for less motion. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,25 @@
+SCOPE
+Copyright 2026 Max Tiessler
+
+Developed as a Master's thesis project at TU Wien.
+
+This product includes changes contributed by Roxana Dogaru to
+services/project_extraction_service.py, services/tiss_api.py and
+neo4jImporter/neo4j_importer/importer.py.
+
+The source code in this repository is licensed under the Apache License,
+Version 2.0 (see LICENSE).
+
+Data is NOT covered by this licence. The knowledge graph and its inputs
+(TU Wien reposiTUm, ProjektDB and organisational data, and exports from
+licensed bibliographic databases such as Scopus and Dimensions) contain
+personal data and third-party licensed content. They are not part of this
+repository and are not distributed with it. Access is handled separately
+through TU Wien.
+
+"TU Wien" names the institution where this project was developed. The use of the
+name does not imply that SCOPE is an official TU Wien service.
+
+The built browser demo (docs/demo, not tracked in this repository) contains
+Pyodide (Mozilla Public License 2.0) with CPython (PSF License), and the IBM
+Plex fonts (SIL Open Font License 1.1).

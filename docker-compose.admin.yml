@@ -1,0 +1,29 @@
+# OPTIONAL admin override: exposes the databases on the host LOOPBACK only,
+# for maintenance (Neo4j Browser, cypher-shell, OpenSearch REST).
+#
+#   docker compose -f docker-compose.yml -f docker-compose.admin.yml up -d
+#
+# Reach them from your workstation through an SSH tunnel, e.g.
+#   ssh -L 7474:127.0.0.1:7474 -L 7687:127.0.0.1:7687 -L 9200:127.0.0.1:9200 <server>
+#
+# WARNING: OpenSearch has NO authentication (see DEPLOYMENT.md). Never change
+# the bind address below to 0.0.0.0. Remove this override when you are done:
+#   docker compose -f docker-compose.yml up -d
+#
+# The `backend` network is internal (ports cannot be published from it), so the
+# databases are additionally attached to a separate `admin` bridge network.
+
+services:
+  neo4j:
+    networks: [backend, admin]
+    ports:
+      - "127.0.0.1:${NEO4J_HTTP_ADMIN_PORT:-7474}:7474"
+      - "127.0.0.1:${NEO4J_BOLT_ADMIN_PORT:-7687}:7687"
+
+  opensearch:
+    networks: [backend, admin]
+    ports:
+      - "127.0.0.1:${OPENSEARCH_ADMIN_PORT:-9200}:9200"
+
+networks:
+  admin: {}

@@ -1,0 +1,15 @@
+Patent:
+  id: PatentNr
+  application_nr: Appilcation Nr
+  family_id: Patentfamily ID
+  title: Title
+  year_patented: Year Patented
+  year_application: Year Application
+  abstract: Abstract
+  fields_of_research: Fields of Research (ANZSRC 2020)
+
+Person:
+  name: Person
+
+Relationships:
+  INVENTED: [Person, PatentNr]

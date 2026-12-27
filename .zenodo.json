@@ -1,0 +1,21 @@
+{
+  "title": "SCOPE: Traceable Expert Finding with an Institutional Knowledge Graph",
+  "upload_type": "software",
+  "version": "1.0.4",
+  "access_right": "open",
+  "license": "Apache-2.0",
+  "creators": [
+    {
+      "name": "Tiessler, Max",
+      "affiliation": "TU Wien"
+    }
+  ],
+  "description": "<p>SCOPE links a university's publications, projects, patents, units and people in one knowledge graph and answers three kinds of question from it: who are the experts on a topic, which of them have never published together, and which publications preceded a patent. Every answer comes with its documents, graph paths, sources and the conditions that were checked.</p><p>This release contains the person-resolution funnel, the graph import, the query API, the web interface, a demo with an invented university, and the counts per topic that reproduce the relevance results of the master's thesis. It contains no institutional or personal data.</p>",
+  "keywords": [
+    "knowledge graph",
+    "expert finding",
+    "entity resolution",
+    "provenance",
+    "research information systems"
+  ]
+}

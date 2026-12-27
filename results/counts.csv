@@ -1,0 +1,2081 @@
+prompt,rule,threshold,system,topic,stratum,judged,relevant
+defensive,strict,0.5,SCOPE,artificial intelligence,head,10,7
+defensive,strict,0.5,SCOPE,machine learning,head,10,10
+defensive,strict,0.5,SCOPE,semantics,head,10,10
+defensive,strict,0.5,SCOPE,density functional theory,head,10,6
+defensive,strict,0.5,SCOPE,finite element method,head,10,10
+defensive,strict,0.5,SCOPE,optimization,head,10,10
+defensive,strict,0.5,SCOPE,scanning electron microscopy,head,10,2
+defensive,strict,0.5,SCOPE,deep learning,head,10,10
+defensive,strict,0.5,SCOPE,simulation,head,10,10
+defensive,strict,0.5,SCOPE,digital storage,mid,10,0
+defensive,strict,0.5,SCOPE,rivers,mid,10,10
+defensive,strict,0.5,SCOPE,concretes,mid,10,10
+defensive,strict,0.5,SCOPE,approximation algorithms,mid,10,0
+defensive,strict,0.5,SCOPE,greenhouse gases,mid,10,6
+defensive,strict,0.5,SCOPE,animal model,mid,10,2
+defensive,strict,0.5,SCOPE,heat storage,mid,10,10
+defensive,strict,0.5,SCOPE,computational theory and mathematics,mid,10,10
+defensive,strict,0.5,SCOPE,annealing,mid,10,0
+defensive,strict,0.5,SCOPE,formal verification,mid,10,10
+defensive,strict,0.5,SCOPE,erosion,tail,10,9
+defensive,strict,0.5,SCOPE,scanning probe microscopy,tail,10,5
+defensive,strict,0.5,SCOPE,adaptive systems,tail,5,2
+defensive,strict,0.5,SCOPE,high performance computing,tail,10,4
+defensive,strict,0.5,SCOPE,optical resonators,tail,10,3
+defensive,strict,0.5,SCOPE,magnetic orders,tail,10,9
+defensive,strict,0.5,SCOPE,enterprise resource planning,tail,10,0
+defensive,strict,0.5,B-text,artificial intelligence,head,10,7
+defensive,strict,0.5,B-text,machine learning,head,10,8
+defensive,strict,0.5,B-text,semantics,head,10,9
+defensive,strict,0.5,B-text,density functional theory,head,10,3
+defensive,strict,0.5,B-text,finite element method,head,10,10
+defensive,strict,0.5,B-text,optimization,head,10,10
+defensive,strict,0.5,B-text,scanning electron microscopy,head,10,2
+defensive,strict,0.5,B-text,deep learning,head,10,10
+defensive,strict,0.5,B-text,simulation,head,10,10
+defensive,strict,0.5,B-text,digital storage,mid,10,0
+defensive,strict,0.5,B-text,rivers,mid,10,10
+defensive,strict,0.5,B-text,concretes,mid,10,9
+defensive,strict,0.5,B-text,approximation algorithms,mid,10,7
+defensive,strict,0.5,B-text,greenhouse gases,mid,10,5
+defensive,strict,0.5,B-text,animal model,mid,10,0
+defensive,strict,0.5,B-text,heat storage,mid,10,4
+defensive,strict,0.5,B-text,computational theory and mathematics,mid,10,5
+defensive,strict,0.5,B-text,annealing,mid,10,6
+defensive,strict,0.5,B-text,formal verification,mid,10,6
+defensive,strict,0.5,B-text,erosion,tail,10,3
+defensive,strict,0.5,B-text,scanning probe microscopy,tail,10,4
+defensive,strict,0.5,B-text,adaptive systems,tail,5,4
+defensive,strict,0.5,B-text,high performance computing,tail,10,4
+defensive,strict,0.5,B-text,optical resonators,tail,10,4
+defensive,strict,0.5,B-text,magnetic orders,tail,10,10
+defensive,strict,0.5,B-text,enterprise resource planning,tail,10,0
+defensive,strict,0.5,B-text+kw,artificial intelligence,head,10,6
+defensive,strict,0.5,B-text+kw,machine learning,head,10,8
+defensive,strict,0.5,B-text+kw,semantics,head,10,10
+defensive,strict,0.5,B-text+kw,density functional theory,head,10,8
+defensive,strict,0.5,B-text+kw,finite element method,head,10,10
+defensive,strict,0.5,B-text+kw,optimization,head,10,9
+defensive,strict,0.5,B-text+kw,scanning electron microscopy,head,10,2
+defensive,strict,0.5,B-text+kw,deep learning,head,10,9
+defensive,strict,0.5,B-text+kw,simulation,head,10,10
+defensive,strict,0.5,B-text+kw,digital storage,mid,10,1
+defensive,strict,0.5,B-text+kw,rivers,mid,10,10
+defensive,strict,0.5,B-text+kw,concretes,mid,10,9
+defensive,strict,0.5,B-text+kw,approximation algorithms,mid,10,1
+defensive,strict,0.5,B-text+kw,greenhouse gases,mid,10,4
+defensive,strict,0.5,B-text+kw,animal model,mid,10,2
+defensive,strict,0.5,B-text+kw,heat storage,mid,10,8
+defensive,strict,0.5,B-text+kw,computational theory and mathematics,mid,10,10
+defensive,strict,0.5,B-text+kw,annealing,mid,10,4
+defensive,strict,0.5,B-text+kw,formal verification,mid,10,10
+defensive,strict,0.5,B-text+kw,erosion,tail,10,4
+defensive,strict,0.5,B-text+kw,scanning probe microscopy,tail,10,6
+defensive,strict,0.5,B-text+kw,adaptive systems,tail,5,5
+defensive,strict,0.5,B-text+kw,high performance computing,tail,10,4
+defensive,strict,0.5,B-text+kw,optical resonators,tail,10,4
+defensive,strict,0.5,B-text+kw,magnetic orders,tail,10,9
+defensive,strict,0.5,B-text+kw,enterprise resource planning,tail,10,0
+defensive,strict,0.5,gpt-4o-mini,artificial intelligence,head,0,0
+defensive,strict,0.5,gpt-4o-mini,machine learning,head,0,0
+defensive,strict,0.5,gpt-4o-mini,semantics,head,0,0
+defensive,strict,0.5,gpt-4o-mini,density functional theory,head,0,0
+defensive,strict,0.5,gpt-4o-mini,finite element method,head,0,0
+defensive,strict,0.5,gpt-4o-mini,optimization,head,0,0
+defensive,strict,0.5,gpt-4o-mini,scanning electron microscopy,head,0,0
+defensive,strict,0.5,gpt-4o-mini,deep learning,head,0,0
+defensive,strict,0.5,gpt-4o-mini,simulation,head,0,0
+defensive,strict,0.5,gpt-4o-mini,digital storage,mid,0,0
+defensive,strict,0.5,gpt-4o-mini,rivers,mid,0,0
+defensive,strict,0.5,gpt-4o-mini,concretes,mid,0,0
+defensive,strict,0.5,gpt-4o-mini,approximation algorithms,mid,0,0
+defensive,strict,0.5,gpt-4o-mini,greenhouse gases,mid,0,0
+defensive,strict,0.5,gpt-4o-mini,animal model,mid,0,0
+defensive,strict,0.5,gpt-4o-mini,heat storage,mid,0,0
+defensive,strict,0.5,gpt-4o-mini,computational theory and mathematics,mid,0,0
+defensive,strict,0.5,gpt-4o-mini,annealing,mid,0,0
+defensive,strict,0.5,gpt-4o-mini,formal verification,mid,0,0
+defensive,strict,0.5,gpt-4o-mini,erosion,tail,0,0
+defensive,strict,0.5,gpt-4o-mini,scanning probe microscopy,tail,0,0
+defensive,strict,0.5,gpt-4o-mini,adaptive systems,tail,0,0
+defensive,strict,0.5,gpt-4o-mini,high performance computing,tail,0,0
+defensive,strict,0.5,gpt-4o-mini,optical resonators,tail,0,0
+defensive,strict,0.5,gpt-4o-mini,magnetic orders,tail,0,0
+defensive,strict,0.5,gpt-4o-mini,enterprise resource planning,tail,0,0
+defensive,strict,0.5,gpt-4o,artificial intelligence,head,0,0
+defensive,strict,0.5,gpt-4o,machine learning,head,0,0
+defensive,strict,0.5,gpt-4o,semantics,head,0,0
+defensive,strict,0.5,gpt-4o,density functional theory,head,0,0
+defensive,strict,0.5,gpt-4o,finite element method,head,0,0
+defensive,strict,0.5,gpt-4o,optimization,head,0,0
+defensive,strict,0.5,gpt-4o,scanning electron microscopy,head,0,0
+defensive,strict,0.5,gpt-4o,deep learning,head,0,0
+defensive,strict,0.5,gpt-4o,simulation,head,0,0
+defensive,strict,0.5,gpt-4o,digital storage,mid,0,0
+defensive,strict,0.5,gpt-4o,rivers,mid,0,0
+defensive,strict,0.5,gpt-4o,concretes,mid,0,0
+defensive,strict,0.5,gpt-4o,approximation algorithms,mid,0,0
+defensive,strict,0.5,gpt-4o,greenhouse gases,mid,0,0
+defensive,strict,0.5,gpt-4o,animal model,mid,0,0
+defensive,strict,0.5,gpt-4o,heat storage,mid,0,0
+defensive,strict,0.5,gpt-4o,computational theory and mathematics,mid,0,0
+defensive,strict,0.5,gpt-4o,annealing,mid,0,0
+defensive,strict,0.5,gpt-4o,formal verification,mid,0,0
+defensive,strict,0.5,gpt-4o,erosion,tail,0,0
+defensive,strict,0.5,gpt-4o,scanning probe microscopy,tail,0,0
+defensive,strict,0.5,gpt-4o,adaptive systems,tail,0,0
+defensive,strict,0.5,gpt-4o,high performance computing,tail,0,0
+defensive,strict,0.5,gpt-4o,optical resonators,tail,0,0
+defensive,strict,0.5,gpt-4o,magnetic orders,tail,0,0
+defensive,strict,0.5,gpt-4o,enterprise resource planning,tail,0,0
+defensive,strict,0.5,claude-sonnet-4.5,artificial intelligence,head,9,7
+defensive,strict,0.5,claude-sonnet-4.5,machine learning,head,10,5
+defensive,strict,0.5,claude-sonnet-4.5,semantics,head,9,4
+defensive,strict,0.5,claude-sonnet-4.5,density functional theory,head,3,3
+defensive,strict,0.5,claude-sonnet-4.5,finite element method,head,7,4
+defensive,strict,0.5,claude-sonnet-4.5,optimization,head,6,4
+defensive,strict,0.5,claude-sonnet-4.5,scanning electron microscopy,head,4,0
+defensive,strict,0.5,claude-sonnet-4.5,deep learning,head,9,5
+defensive,strict,0.5,claude-sonnet-4.5,simulation,head,7,7
+defensive,strict,0.5,claude-sonnet-4.5,digital storage,mid,2,1
+defensive,strict,0.5,claude-sonnet-4.5,rivers,mid,3,3
+defensive,strict,0.5,claude-sonnet-4.5,concretes,mid,8,7
+defensive,strict,0.5,claude-sonnet-4.5,approximation algorithms,mid,3,0
+defensive,strict,0.5,claude-sonnet-4.5,greenhouse gases,mid,2,0
+defensive,strict,0.5,claude-sonnet-4.5,animal model,mid,2,0
+defensive,strict,0.5,claude-sonnet-4.5,heat storage,mid,7,4
+defensive,strict,0.5,claude-sonnet-4.5,computational theory and mathematics,mid,6,6
+defensive,strict,0.5,claude-sonnet-4.5,annealing,mid,7,0
+defensive,strict,0.5,claude-sonnet-4.5,formal verification,mid,9,7
+defensive,strict,0.5,claude-sonnet-4.5,erosion,tail,2,0
+defensive,strict,0.5,claude-sonnet-4.5,scanning probe microscopy,tail,10,5
+defensive,strict,0.5,claude-sonnet-4.5,adaptive systems,tail,5,2
+defensive,strict,0.5,claude-sonnet-4.5,high performance computing,tail,5,2
+defensive,strict,0.5,claude-sonnet-4.5,optical resonators,tail,5,3
+defensive,strict,0.5,claude-sonnet-4.5,magnetic orders,tail,5,5
+defensive,strict,0.5,claude-sonnet-4.5,enterprise resource planning,tail,4,0
+defensive,strict,0.5,gemini-2.5-flash,artificial intelligence,head,10,5
+defensive,strict,0.5,gemini-2.5-flash,machine learning,head,9,3
+defensive,strict,0.5,gemini-2.5-flash,semantics,head,8,4
+defensive,strict,0.5,gemini-2.5-flash,density functional theory,head,0,0
+defensive,strict,0.5,gemini-2.5-flash,finite element method,head,5,3
+defensive,strict,0.5,gemini-2.5-flash,optimization,head,2,1
+defensive,strict,0.5,gemini-2.5-flash,scanning electron microscopy,head,0,0
+defensive,strict,0.5,gemini-2.5-flash,deep learning,head,0,0
+defensive,strict,0.5,gemini-2.5-flash,simulation,head,8,7
+defensive,strict,0.5,gemini-2.5-flash,digital storage,mid,0,0
+defensive,strict,0.5,gemini-2.5-flash,rivers,mid,0,0
+defensive,strict,0.5,gemini-2.5-flash,concretes,mid,7,5
+defensive,strict,0.5,gemini-2.5-flash,approximation algorithms,mid,0,0
+defensive,strict,0.5,gemini-2.5-flash,greenhouse gases,mid,0,0
+defensive,strict,0.5,gemini-2.5-flash,animal model,mid,0,0
+defensive,strict,0.5,gemini-2.5-flash,heat storage,mid,0,0
+defensive,strict,0.5,gemini-2.5-flash,computational theory and mathematics,mid,10,10
+defensive,strict,0.5,gemini-2.5-flash,annealing,mid,0,0
+defensive,strict,0.5,gemini-2.5-flash,formal verification,mid,8,5
+defensive,strict,0.5,gemini-2.5-flash,erosion,tail,0,0
+defensive,strict,0.5,gemini-2.5-flash,scanning probe microscopy,tail,7,3
+defensive,strict,0.5,gemini-2.5-flash,adaptive systems,tail,4,2
+defensive,strict,0.5,gemini-2.5-flash,high performance computing,tail,3,1
+defensive,strict,0.5,gemini-2.5-flash,optical resonators,tail,6,3
+defensive,strict,0.5,gemini-2.5-flash,magnetic orders,tail,0,0
+defensive,strict,0.5,gemini-2.5-flash,enterprise resource planning,tail,0,0
+defensive,strict,0.5,llama-3.3-70b,artificial intelligence,head,7,7
+defensive,strict,0.5,llama-3.3-70b,machine learning,head,3,3
+defensive,strict,0.5,llama-3.3-70b,semantics,head,7,5
+defensive,strict,0.5,llama-3.3-70b,density functional theory,head,4,1
+defensive,strict,0.5,llama-3.3-70b,finite element method,head,2,2
+defensive,strict,0.5,llama-3.3-70b,optimization,head,4,1
+defensive,strict,0.5,llama-3.3-70b,scanning electron microscopy,head,4,0
+defensive,strict,0.5,llama-3.3-70b,deep learning,head,5,3
+defensive,strict,0.5,llama-3.3-70b,simulation,head,5,2
+defensive,strict,0.5,llama-3.3-70b,digital storage,mid,2,0
+defensive,strict,0.5,llama-3.3-70b,rivers,mid,2,2
+defensive,strict,0.5,llama-3.3-70b,concretes,mid,4,4
+defensive,strict,0.5,llama-3.3-70b,approximation algorithms,mid,5,0
+defensive,strict,0.5,llama-3.3-70b,greenhouse gases,mid,4,3
+defensive,strict,0.5,llama-3.3-70b,animal model,mid,0,0
+defensive,strict,0.5,llama-3.3-70b,heat storage,mid,6,1
+defensive,strict,0.5,llama-3.3-70b,computational theory and mathematics,mid,5,5
+defensive,strict,0.5,llama-3.3-70b,annealing,mid,5,1
+defensive,strict,0.5,llama-3.3-70b,formal verification,mid,7,6
+defensive,strict,0.5,llama-3.3-70b,erosion,tail,4,0
+defensive,strict,0.5,llama-3.3-70b,scanning probe microscopy,tail,5,1
+defensive,strict,0.5,llama-3.3-70b,adaptive systems,tail,3,3
+defensive,strict,0.5,llama-3.3-70b,high performance computing,tail,4,2
+defensive,strict,0.5,llama-3.3-70b,optical resonators,tail,5,3
+defensive,strict,0.5,llama-3.3-70b,magnetic orders,tail,6,3
+defensive,strict,0.5,llama-3.3-70b,enterprise resource planning,tail,3,0
+defensive,strict,0.5,deepseek-chat,artificial intelligence,head,10,9
+defensive,strict,0.5,deepseek-chat,machine learning,head,0,0
+defensive,strict,0.5,deepseek-chat,semantics,head,0,0
+defensive,strict,0.5,deepseek-chat,density functional theory,head,0,0
+defensive,strict,0.5,deepseek-chat,finite element method,head,0,0
+defensive,strict,0.5,deepseek-chat,optimization,head,0,0
+defensive,strict,0.5,deepseek-chat,scanning electron microscopy,head,0,0
+defensive,strict,0.5,deepseek-chat,deep learning,head,10,0
+defensive,strict,0.5,deepseek-chat,simulation,head,0,0
+defensive,strict,0.5,deepseek-chat,digital storage,mid,0,0
+defensive,strict,0.5,deepseek-chat,rivers,mid,0,0
+defensive,strict,0.5,deepseek-chat,concretes,mid,0,0
+defensive,strict,0.5,deepseek-chat,approximation algorithms,mid,0,0
+defensive,strict,0.5,deepseek-chat,greenhouse gases,mid,0,0
+defensive,strict,0.5,deepseek-chat,animal model,mid,0,0
+defensive,strict,0.5,deepseek-chat,heat storage,mid,0,0
+defensive,strict,0.5,deepseek-chat,computational theory and mathematics,mid,0,0
+defensive,strict,0.5,deepseek-chat,annealing,mid,0,0
+defensive,strict,0.5,deepseek-chat,formal verification,mid,7,7
+defensive,strict,0.5,deepseek-chat,erosion,tail,0,0
+defensive,strict,0.5,deepseek-chat,scanning probe microscopy,tail,0,0
+defensive,strict,0.5,deepseek-chat,adaptive systems,tail,0,0
+defensive,strict,0.5,deepseek-chat,high performance computing,tail,0,0
+defensive,strict,0.5,deepseek-chat,optical resonators,tail,0,0
+defensive,strict,0.5,deepseek-chat,magnetic orders,tail,0,0
+defensive,strict,0.5,deepseek-chat,enterprise resource planning,tail,0,0
+defensive,strict,0.8,SCOPE,artificial intelligence,head,10,5
+defensive,strict,0.8,SCOPE,machine learning,head,10,9
+defensive,strict,0.8,SCOPE,semantics,head,10,5
+defensive,strict,0.8,SCOPE,density functional theory,head,10,4
+defensive,strict,0.8,SCOPE,finite element method,head,10,10
+defensive,strict,0.8,SCOPE,optimization,head,10,10
+defensive,strict,0.8,SCOPE,scanning electron microscopy,head,10,1
+defensive,strict,0.8,SCOPE,deep learning,head,10,9
+defensive,strict,0.8,SCOPE,simulation,head,10,4
+defensive,strict,0.8,SCOPE,digital storage,mid,10,0
+defensive,strict,0.8,SCOPE,rivers,mid,10,8
+defensive,strict,0.8,SCOPE,concretes,mid,10,7
+defensive,strict,0.8,SCOPE,approximation algorithms,mid,10,0
+defensive,strict,0.8,SCOPE,greenhouse gases,mid,10,2
+defensive,strict,0.8,SCOPE,animal model,mid,10,0
+defensive,strict,0.8,SCOPE,heat storage,mid,10,7
+defensive,strict,0.8,SCOPE,computational theory and mathematics,mid,10,3
+defensive,strict,0.8,SCOPE,annealing,mid,10,0
+defensive,strict,0.8,SCOPE,formal verification,mid,10,8
+defensive,strict,0.8,SCOPE,erosion,tail,10,7
+defensive,strict,0.8,SCOPE,scanning probe microscopy,tail,10,4
+defensive,strict,0.8,SCOPE,adaptive systems,tail,5,1
+defensive,strict,0.8,SCOPE,high performance computing,tail,10,3
+defensive,strict,0.8,SCOPE,optical resonators,tail,10,3
+defensive,strict,0.8,SCOPE,magnetic orders,tail,10,9
+defensive,strict,0.8,SCOPE,enterprise resource planning,tail,10,0
+defensive,strict,0.8,B-text,artificial intelligence,head,10,5
+defensive,strict,0.8,B-text,machine learning,head,10,5
+defensive,strict,0.8,B-text,semantics,head,10,6
+defensive,strict,0.8,B-text,density functional theory,head,10,3
+defensive,strict,0.8,B-text,finite element method,head,10,10
+defensive,strict,0.8,B-text,optimization,head,10,8
+defensive,strict,0.8,B-text,scanning electron microscopy,head,10,1
+defensive,strict,0.8,B-text,deep learning,head,10,4
+defensive,strict,0.8,B-text,simulation,head,10,7
+defensive,strict,0.8,B-text,digital storage,mid,10,0
+defensive,strict,0.8,B-text,rivers,mid,10,8
+defensive,strict,0.8,B-text,concretes,mid,10,8
+defensive,strict,0.8,B-text,approximation algorithms,mid,10,3
+defensive,strict,0.8,B-text,greenhouse gases,mid,10,2
+defensive,strict,0.8,B-text,animal model,mid,10,0
+defensive,strict,0.8,B-text,heat storage,mid,10,4
+defensive,strict,0.8,B-text,computational theory and mathematics,mid,10,4
+defensive,strict,0.8,B-text,annealing,mid,10,0
+defensive,strict,0.8,B-text,formal verification,mid,10,5
+defensive,strict,0.8,B-text,erosion,tail,10,2
+defensive,strict,0.8,B-text,scanning probe microscopy,tail,10,3
+defensive,strict,0.8,B-text,adaptive systems,tail,5,4
+defensive,strict,0.8,B-text,high performance computing,tail,10,2
+defensive,strict,0.8,B-text,optical resonators,tail,10,2
+defensive,strict,0.8,B-text,magnetic orders,tail,10,5
+defensive,strict,0.8,B-text,enterprise resource planning,tail,10,0
+defensive,strict,0.8,B-text+kw,artificial intelligence,head,10,5
+defensive,strict,0.8,B-text+kw,machine learning,head,10,5
+defensive,strict,0.8,B-text+kw,semantics,head,10,6
+defensive,strict,0.8,B-text+kw,density functional theory,head,10,4
+defensive,strict,0.8,B-text+kw,finite element method,head,10,10
+defensive,strict,0.8,B-text+kw,optimization,head,10,8
+defensive,strict,0.8,B-text+kw,scanning electron microscopy,head,10,1
+defensive,strict,0.8,B-text+kw,deep learning,head,10,4
+defensive,strict,0.8,B-text+kw,simulation,head,10,7
+defensive,strict,0.8,B-text+kw,digital storage,mid,10,0
+defensive,strict,0.8,B-text+kw,rivers,mid,10,7
+defensive,strict,0.8,B-text+kw,concretes,mid,10,8
+defensive,strict,0.8,B-text+kw,approximation algorithms,mid,10,0
+defensive,strict,0.8,B-text+kw,greenhouse gases,mid,10,2
+defensive,strict,0.8,B-text+kw,animal model,mid,10,0
+defensive,strict,0.8,B-text+kw,heat storage,mid,10,8
+defensive,strict,0.8,B-text+kw,computational theory and mathematics,mid,10,6
+defensive,strict,0.8,B-text+kw,annealing,mid,10,0
+defensive,strict,0.8,B-text+kw,formal verification,mid,10,8
+defensive,strict,0.8,B-text+kw,erosion,tail,10,2
+defensive,strict,0.8,B-text+kw,scanning probe microscopy,tail,10,5
+defensive,strict,0.8,B-text+kw,adaptive systems,tail,5,4
+defensive,strict,0.8,B-text+kw,high performance computing,tail,10,2
+defensive,strict,0.8,B-text+kw,optical resonators,tail,10,2
+defensive,strict,0.8,B-text+kw,magnetic orders,tail,10,5
+defensive,strict,0.8,B-text+kw,enterprise resource planning,tail,10,0
+defensive,strict,0.8,gpt-4o-mini,artificial intelligence,head,0,0
+defensive,strict,0.8,gpt-4o-mini,machine learning,head,0,0
+defensive,strict,0.8,gpt-4o-mini,semantics,head,0,0
+defensive,strict,0.8,gpt-4o-mini,density functional theory,head,0,0
+defensive,strict,0.8,gpt-4o-mini,finite element method,head,0,0
+defensive,strict,0.8,gpt-4o-mini,optimization,head,0,0
+defensive,strict,0.8,gpt-4o-mini,scanning electron microscopy,head,0,0
+defensive,strict,0.8,gpt-4o-mini,deep learning,head,0,0
+defensive,strict,0.8,gpt-4o-mini,simulation,head,0,0
+defensive,strict,0.8,gpt-4o-mini,digital storage,mid,0,0
+defensive,strict,0.8,gpt-4o-mini,rivers,mid,0,0
+defensive,strict,0.8,gpt-4o-mini,concretes,mid,0,0
+defensive,strict,0.8,gpt-4o-mini,approximation algorithms,mid,0,0
+defensive,strict,0.8,gpt-4o-mini,greenhouse gases,mid,0,0
+defensive,strict,0.8,gpt-4o-mini,animal model,mid,0,0
+defensive,strict,0.8,gpt-4o-mini,heat storage,mid,0,0
+defensive,strict,0.8,gpt-4o-mini,computational theory and mathematics,mid,0,0
+defensive,strict,0.8,gpt-4o-mini,annealing,mid,0,0
+defensive,strict,0.8,gpt-4o-mini,formal verification,mid,0,0
+defensive,strict,0.8,gpt-4o-mini,erosion,tail,0,0
+defensive,strict,0.8,gpt-4o-mini,scanning probe microscopy,tail,0,0
+defensive,strict,0.8,gpt-4o-mini,adaptive systems,tail,0,0
+defensive,strict,0.8,gpt-4o-mini,high performance computing,tail,0,0
+defensive,strict,0.8,gpt-4o-mini,optical resonators,tail,0,0
+defensive,strict,0.8,gpt-4o-mini,magnetic orders,tail,0,0
+defensive,strict,0.8,gpt-4o-mini,enterprise resource planning,tail,0,0
+defensive,strict,0.8,gpt-4o,artificial intelligence,head,0,0
+defensive,strict,0.8,gpt-4o,machine learning,head,0,0
+defensive,strict,0.8,gpt-4o,semantics,head,0,0
+defensive,strict,0.8,gpt-4o,density functional theory,head,0,0
+defensive,strict,0.8,gpt-4o,finite element method,head,0,0
+defensive,strict,0.8,gpt-4o,optimization,head,0,0
+defensive,strict,0.8,gpt-4o,scanning electron microscopy,head,0,0
+defensive,strict,0.8,gpt-4o,deep learning,head,0,0
+defensive,strict,0.8,gpt-4o,simulation,head,0,0
+defensive,strict,0.8,gpt-4o,digital storage,mid,0,0
+defensive,strict,0.8,gpt-4o,rivers,mid,0,0
+defensive,strict,0.8,gpt-4o,concretes,mid,0,0
+defensive,strict,0.8,gpt-4o,approximation algorithms,mid,0,0
+defensive,strict,0.8,gpt-4o,greenhouse gases,mid,0,0
+defensive,strict,0.8,gpt-4o,animal model,mid,0,0
+defensive,strict,0.8,gpt-4o,heat storage,mid,0,0
+defensive,strict,0.8,gpt-4o,computational theory and mathematics,mid,0,0
+defensive,strict,0.8,gpt-4o,annealing,mid,0,0
+defensive,strict,0.8,gpt-4o,formal verification,mid,0,0
+defensive,strict,0.8,gpt-4o,erosion,tail,0,0
+defensive,strict,0.8,gpt-4o,scanning probe microscopy,tail,0,0
+defensive,strict,0.8,gpt-4o,adaptive systems,tail,0,0
+defensive,strict,0.8,gpt-4o,high performance computing,tail,0,0
+defensive,strict,0.8,gpt-4o,optical resonators,tail,0,0
+defensive,strict,0.8,gpt-4o,magnetic orders,tail,0,0
+defensive,strict,0.8,gpt-4o,enterprise resource planning,tail,0,0
+defensive,strict,0.8,claude-sonnet-4.5,artificial intelligence,head,9,4
+defensive,strict,0.8,claude-sonnet-4.5,machine learning,head,10,3
+defensive,strict,0.8,claude-sonnet-4.5,semantics,head,9,1
+defensive,strict,0.8,claude-sonnet-4.5,density functional theory,head,3,1
+defensive,strict,0.8,claude-sonnet-4.5,finite element method,head,7,3
+defensive,strict,0.8,claude-sonnet-4.5,optimization,head,6,3
+defensive,strict,0.8,claude-sonnet-4.5,scanning electron microscopy,head,4,0
+defensive,strict,0.8,claude-sonnet-4.5,deep learning,head,9,2
+defensive,strict,0.8,claude-sonnet-4.5,simulation,head,7,6
+defensive,strict,0.8,claude-sonnet-4.5,digital storage,mid,2,0
+defensive,strict,0.8,claude-sonnet-4.5,rivers,mid,3,1
+defensive,strict,0.8,claude-sonnet-4.5,concretes,mid,8,3
+defensive,strict,0.8,claude-sonnet-4.5,approximation algorithms,mid,3,0
+defensive,strict,0.8,claude-sonnet-4.5,greenhouse gases,mid,2,0
+defensive,strict,0.8,claude-sonnet-4.5,animal model,mid,2,0
+defensive,strict,0.8,claude-sonnet-4.5,heat storage,mid,7,4
+defensive,strict,0.8,claude-sonnet-4.5,computational theory and mathematics,mid,6,5
+defensive,strict,0.8,claude-sonnet-4.5,annealing,mid,7,0
+defensive,strict,0.8,claude-sonnet-4.5,formal verification,mid,9,5
+defensive,strict,0.8,claude-sonnet-4.5,erosion,tail,2,0
+defensive,strict,0.8,claude-sonnet-4.5,scanning probe microscopy,tail,10,5
+defensive,strict,0.8,claude-sonnet-4.5,adaptive systems,tail,5,2
+defensive,strict,0.8,claude-sonnet-4.5,high performance computing,tail,5,1
+defensive,strict,0.8,claude-sonnet-4.5,optical resonators,tail,5,2
+defensive,strict,0.8,claude-sonnet-4.5,magnetic orders,tail,5,3
+defensive,strict,0.8,claude-sonnet-4.5,enterprise resource planning,tail,4,0
+defensive,strict,0.8,gemini-2.5-flash,artificial intelligence,head,10,3
+defensive,strict,0.8,gemini-2.5-flash,machine learning,head,9,3
+defensive,strict,0.8,gemini-2.5-flash,semantics,head,8,2
+defensive,strict,0.8,gemini-2.5-flash,density functional theory,head,0,0
+defensive,strict,0.8,gemini-2.5-flash,finite element method,head,5,3
+defensive,strict,0.8,gemini-2.5-flash,optimization,head,2,1
+defensive,strict,0.8,gemini-2.5-flash,scanning electron microscopy,head,0,0
+defensive,strict,0.8,gemini-2.5-flash,deep learning,head,0,0
+defensive,strict,0.8,gemini-2.5-flash,simulation,head,8,5
+defensive,strict,0.8,gemini-2.5-flash,digital storage,mid,0,0
+defensive,strict,0.8,gemini-2.5-flash,rivers,mid,0,0
+defensive,strict,0.8,gemini-2.5-flash,concretes,mid,7,3
+defensive,strict,0.8,gemini-2.5-flash,approximation algorithms,mid,0,0
+defensive,strict,0.8,gemini-2.5-flash,greenhouse gases,mid,0,0
+defensive,strict,0.8,gemini-2.5-flash,animal model,mid,0,0
+defensive,strict,0.8,gemini-2.5-flash,heat storage,mid,0,0
+defensive,strict,0.8,gemini-2.5-flash,computational theory and mathematics,mid,10,9
+defensive,strict,0.8,gemini-2.5-flash,annealing,mid,0,0
+defensive,strict,0.8,gemini-2.5-flash,formal verification,mid,8,5
+defensive,strict,0.8,gemini-2.5-flash,erosion,tail,0,0
+defensive,strict,0.8,gemini-2.5-flash,scanning probe microscopy,tail,7,3
+defensive,strict,0.8,gemini-2.5-flash,adaptive systems,tail,4,1
+defensive,strict,0.8,gemini-2.5-flash,high performance computing,tail,3,0
+defensive,strict,0.8,gemini-2.5-flash,optical resonators,tail,6,1
+defensive,strict,0.8,gemini-2.5-flash,magnetic orders,tail,0,0
+defensive,strict,0.8,gemini-2.5-flash,enterprise resource planning,tail,0,0
+defensive,strict,0.8,llama-3.3-70b,artificial intelligence,head,7,5
+defensive,strict,0.8,llama-3.3-70b,machine learning,head,3,2
+defensive,strict,0.8,llama-3.3-70b,semantics,head,7,3
+defensive,strict,0.8,llama-3.3-70b,density functional theory,head,4,0
+defensive,strict,0.8,llama-3.3-70b,finite element method,head,2,2
+defensive,strict,0.8,llama-3.3-70b,optimization,head,4,1
+defensive,strict,0.8,llama-3.3-70b,scanning electron microscopy,head,4,0
+defensive,strict,0.8,llama-3.3-70b,deep learning,head,5,2
+defensive,strict,0.8,llama-3.3-70b,simulation,head,5,0
+defensive,strict,0.8,llama-3.3-70b,digital storage,mid,2,0
+defensive,strict,0.8,llama-3.3-70b,rivers,mid,2,2
+defensive,strict,0.8,llama-3.3-70b,concretes,mid,4,3
+defensive,strict,0.8,llama-3.3-70b,approximation algorithms,mid,5,0
+defensive,strict,0.8,llama-3.3-70b,greenhouse gases,mid,4,0
+defensive,strict,0.8,llama-3.3-70b,animal model,mid,0,0
+defensive,strict,0.8,llama-3.3-70b,heat storage,mid,6,1
+defensive,strict,0.8,llama-3.3-70b,computational theory and mathematics,mid,5,5
+defensive,strict,0.8,llama-3.3-70b,annealing,mid,5,0
+defensive,strict,0.8,llama-3.3-70b,formal verification,mid,7,3
+defensive,strict,0.8,llama-3.3-70b,erosion,tail,4,0
+defensive,strict,0.8,llama-3.3-70b,scanning probe microscopy,tail,5,1
+defensive,strict,0.8,llama-3.3-70b,adaptive systems,tail,3,1
+defensive,strict,0.8,llama-3.3-70b,high performance computing,tail,4,2
+defensive,strict,0.8,llama-3.3-70b,optical resonators,tail,5,1
+defensive,strict,0.8,llama-3.3-70b,magnetic orders,tail,6,1
+defensive,strict,0.8,llama-3.3-70b,enterprise resource planning,tail,3,0
+defensive,strict,0.8,deepseek-chat,artificial intelligence,head,10,8
+defensive,strict,0.8,deepseek-chat,machine learning,head,0,0
+defensive,strict,0.8,deepseek-chat,semantics,head,0,0
+defensive,strict,0.8,deepseek-chat,density functional theory,head,0,0
+defensive,strict,0.8,deepseek-chat,finite element method,head,0,0
+defensive,strict,0.8,deepseek-chat,optimization,head,0,0
+defensive,strict,0.8,deepseek-chat,scanning electron microscopy,head,0,0
+defensive,strict,0.8,deepseek-chat,deep learning,head,10,0
+defensive,strict,0.8,deepseek-chat,simulation,head,0,0
+defensive,strict,0.8,deepseek-chat,digital storage,mid,0,0
+defensive,strict,0.8,deepseek-chat,rivers,mid,0,0
+defensive,strict,0.8,deepseek-chat,concretes,mid,0,0
+defensive,strict,0.8,deepseek-chat,approximation algorithms,mid,0,0
+defensive,strict,0.8,deepseek-chat,greenhouse gases,mid,0,0
+defensive,strict,0.8,deepseek-chat,animal model,mid,0,0
+defensive,strict,0.8,deepseek-chat,heat storage,mid,0,0
+defensive,strict,0.8,deepseek-chat,computational theory and mathematics,mid,0,0
+defensive,strict,0.8,deepseek-chat,annealing,mid,0,0
+defensive,strict,0.8,deepseek-chat,formal verification,mid,7,5
+defensive,strict,0.8,deepseek-chat,erosion,tail,0,0
+defensive,strict,0.8,deepseek-chat,scanning probe microscopy,tail,0,0
+defensive,strict,0.8,deepseek-chat,adaptive systems,tail,0,0
+defensive,strict,0.8,deepseek-chat,high performance computing,tail,0,0
+defensive,strict,0.8,deepseek-chat,optical resonators,tail,0,0
+defensive,strict,0.8,deepseek-chat,magnetic orders,tail,0,0
+defensive,strict,0.8,deepseek-chat,enterprise resource planning,tail,0,0
+defensive,lenient,0.5,SCOPE,artificial intelligence,head,10,7
+defensive,lenient,0.5,SCOPE,machine learning,head,10,10
+defensive,lenient,0.5,SCOPE,semantics,head,10,10
+defensive,lenient,0.5,SCOPE,density functional theory,head,10,6
+defensive,lenient,0.5,SCOPE,finite element method,head,10,10
+defensive,lenient,0.5,SCOPE,optimization,head,10,10
+defensive,lenient,0.5,SCOPE,scanning electron microscopy,head,10,2
+defensive,lenient,0.5,SCOPE,deep learning,head,10,10
+defensive,lenient,0.5,SCOPE,simulation,head,10,10
+defensive,lenient,0.5,SCOPE,digital storage,mid,10,0
+defensive,lenient,0.5,SCOPE,rivers,mid,10,10
+defensive,lenient,0.5,SCOPE,concretes,mid,10,10
+defensive,lenient,0.5,SCOPE,approximation algorithms,mid,10,0
+defensive,lenient,0.5,SCOPE,greenhouse gases,mid,10,6
+defensive,lenient,0.5,SCOPE,animal model,mid,10,2
+defensive,lenient,0.5,SCOPE,heat storage,mid,10,10
+defensive,lenient,0.5,SCOPE,computational theory and mathematics,mid,10,10
+defensive,lenient,0.5,SCOPE,annealing,mid,10,0
+defensive,lenient,0.5,SCOPE,formal verification,mid,10,10
+defensive,lenient,0.5,SCOPE,erosion,tail,10,9
+defensive,lenient,0.5,SCOPE,scanning probe microscopy,tail,10,5
+defensive,lenient,0.5,SCOPE,adaptive systems,tail,5,2
+defensive,lenient,0.5,SCOPE,high performance computing,tail,10,4
+defensive,lenient,0.5,SCOPE,optical resonators,tail,10,3
+defensive,lenient,0.5,SCOPE,magnetic orders,tail,10,9
+defensive,lenient,0.5,SCOPE,enterprise resource planning,tail,10,0
+defensive,lenient,0.5,B-text,artificial intelligence,head,10,7
+defensive,lenient,0.5,B-text,machine learning,head,10,8
+defensive,lenient,0.5,B-text,semantics,head,10,9
+defensive,lenient,0.5,B-text,density functional theory,head,10,3
+defensive,lenient,0.5,B-text,finite element method,head,10,10
+defensive,lenient,0.5,B-text,optimization,head,10,10
+defensive,lenient,0.5,B-text,scanning electron microscopy,head,10,2
+defensive,lenient,0.5,B-text,deep learning,head,10,10
+defensive,lenient,0.5,B-text,simulation,head,10,10
+defensive,lenient,0.5,B-text,digital storage,mid,10,0
+defensive,lenient,0.5,B-text,rivers,mid,10,10
+defensive,lenient,0.5,B-text,concretes,mid,10,9
+defensive,lenient,0.5,B-text,approximation algorithms,mid,10,7
+defensive,lenient,0.5,B-text,greenhouse gases,mid,10,5
+defensive,lenient,0.5,B-text,animal model,mid,10,0
+defensive,lenient,0.5,B-text,heat storage,mid,10,4
+defensive,lenient,0.5,B-text,computational theory and mathematics,mid,10,5
+defensive,lenient,0.5,B-text,annealing,mid,10,6
+defensive,lenient,0.5,B-text,formal verification,mid,10,6
+defensive,lenient,0.5,B-text,erosion,tail,10,3
+defensive,lenient,0.5,B-text,scanning probe microscopy,tail,10,4
+defensive,lenient,0.5,B-text,adaptive systems,tail,5,4
+defensive,lenient,0.5,B-text,high performance computing,tail,10,4
+defensive,lenient,0.5,B-text,optical resonators,tail,10,4
+defensive,lenient,0.5,B-text,magnetic orders,tail,10,10
+defensive,lenient,0.5,B-text,enterprise resource planning,tail,10,0
+defensive,lenient,0.5,B-text+kw,artificial intelligence,head,10,6
+defensive,lenient,0.5,B-text+kw,machine learning,head,10,8
+defensive,lenient,0.5,B-text+kw,semantics,head,10,10
+defensive,lenient,0.5,B-text+kw,density functional theory,head,10,8
+defensive,lenient,0.5,B-text+kw,finite element method,head,10,10
+defensive,lenient,0.5,B-text+kw,optimization,head,10,9
+defensive,lenient,0.5,B-text+kw,scanning electron microscopy,head,10,2
+defensive,lenient,0.5,B-text+kw,deep learning,head,10,9
+defensive,lenient,0.5,B-text+kw,simulation,head,10,10
+defensive,lenient,0.5,B-text+kw,digital storage,mid,10,1
+defensive,lenient,0.5,B-text+kw,rivers,mid,10,10
+defensive,lenient,0.5,B-text+kw,concretes,mid,10,9
+defensive,lenient,0.5,B-text+kw,approximation algorithms,mid,10,1
+defensive,lenient,0.5,B-text+kw,greenhouse gases,mid,10,4
+defensive,lenient,0.5,B-text+kw,animal model,mid,10,2
+defensive,lenient,0.5,B-text+kw,heat storage,mid,10,8
+defensive,lenient,0.5,B-text+kw,computational theory and mathematics,mid,10,10
+defensive,lenient,0.5,B-text+kw,annealing,mid,10,4
+defensive,lenient,0.5,B-text+kw,formal verification,mid,10,10
+defensive,lenient,0.5,B-text+kw,erosion,tail,10,4
+defensive,lenient,0.5,B-text+kw,scanning probe microscopy,tail,10,6
+defensive,lenient,0.5,B-text+kw,adaptive systems,tail,5,5
+defensive,lenient,0.5,B-text+kw,high performance computing,tail,10,4
+defensive,lenient,0.5,B-text+kw,optical resonators,tail,10,4
+defensive,lenient,0.5,B-text+kw,magnetic orders,tail,10,9
+defensive,lenient,0.5,B-text+kw,enterprise resource planning,tail,10,0
+defensive,lenient,0.5,gpt-4o-mini,artificial intelligence,head,0,0
+defensive,lenient,0.5,gpt-4o-mini,machine learning,head,0,0
+defensive,lenient,0.5,gpt-4o-mini,semantics,head,0,0
+defensive,lenient,0.5,gpt-4o-mini,density functional theory,head,0,0
+defensive,lenient,0.5,gpt-4o-mini,finite element method,head,0,0
+defensive,lenient,0.5,gpt-4o-mini,optimization,head,0,0
+defensive,lenient,0.5,gpt-4o-mini,scanning electron microscopy,head,0,0
+defensive,lenient,0.5,gpt-4o-mini,deep learning,head,0,0
+defensive,lenient,0.5,gpt-4o-mini,simulation,head,0,0
+defensive,lenient,0.5,gpt-4o-mini,digital storage,mid,0,0
+defensive,lenient,0.5,gpt-4o-mini,rivers,mid,0,0
+defensive,lenient,0.5,gpt-4o-mini,concretes,mid,0,0
+defensive,lenient,0.5,gpt-4o-mini,approximation algorithms,mid,0,0
+defensive,lenient,0.5,gpt-4o-mini,greenhouse gases,mid,0,0
+defensive,lenient,0.5,gpt-4o-mini,animal model,mid,0,0
+defensive,lenient,0.5,gpt-4o-mini,heat storage,mid,0,0
+defensive,lenient,0.5,gpt-4o-mini,computational theory and mathematics,mid,0,0
+defensive,lenient,0.5,gpt-4o-mini,annealing,mid,0,0
+defensive,lenient,0.5,gpt-4o-mini,formal verification,mid,0,0
+defensive,lenient,0.5,gpt-4o-mini,erosion,tail,0,0
+defensive,lenient,0.5,gpt-4o-mini,scanning probe microscopy,tail,0,0
+defensive,lenient,0.5,gpt-4o-mini,adaptive systems,tail,0,0
+defensive,lenient,0.5,gpt-4o-mini,high performance computing,tail,0,0
+defensive,lenient,0.5,gpt-4o-mini,optical resonators,tail,0,0
+defensive,lenient,0.5,gpt-4o-mini,magnetic orders,tail,0,0
+defensive,lenient,0.5,gpt-4o-mini,enterprise resource planning,tail,0,0
+defensive,lenient,0.5,gpt-4o,artificial intelligence,head,0,0
+defensive,lenient,0.5,gpt-4o,machine learning,head,0,0
+defensive,lenient,0.5,gpt-4o,semantics,head,0,0
+defensive,lenient,0.5,gpt-4o,density functional theory,head,0,0
+defensive,lenient,0.5,gpt-4o,finite element method,head,0,0
+defensive,lenient,0.5,gpt-4o,optimization,head,0,0
+defensive,lenient,0.5,gpt-4o,scanning electron microscopy,head,0,0
+defensive,lenient,0.5,gpt-4o,deep learning,head,0,0
+defensive,lenient,0.5,gpt-4o,simulation,head,0,0
+defensive,lenient,0.5,gpt-4o,digital storage,mid,0,0
+defensive,lenient,0.5,gpt-4o,rivers,mid,0,0
+defensive,lenient,0.5,gpt-4o,concretes,mid,0,0
+defensive,lenient,0.5,gpt-4o,approximation algorithms,mid,0,0
+defensive,lenient,0.5,gpt-4o,greenhouse gases,mid,0,0
+defensive,lenient,0.5,gpt-4o,animal model,mid,0,0
+defensive,lenient,0.5,gpt-4o,heat storage,mid,0,0
+defensive,lenient,0.5,gpt-4o,computational theory and mathematics,mid,0,0
+defensive,lenient,0.5,gpt-4o,annealing,mid,0,0
+defensive,lenient,0.5,gpt-4o,formal verification,mid,0,0
+defensive,lenient,0.5,gpt-4o,erosion,tail,0,0
+defensive,lenient,0.5,gpt-4o,scanning probe microscopy,tail,0,0
+defensive,lenient,0.5,gpt-4o,adaptive systems,tail,0,0
+defensive,lenient,0.5,gpt-4o,high performance computing,tail,0,0
+defensive,lenient,0.5,gpt-4o,optical resonators,tail,0,0
+defensive,lenient,0.5,gpt-4o,magnetic orders,tail,0,0
+defensive,lenient,0.5,gpt-4o,enterprise resource planning,tail,0,0
+defensive,lenient,0.5,claude-sonnet-4.5,artificial intelligence,head,9,7
+defensive,lenient,0.5,claude-sonnet-4.5,machine learning,head,10,4
+defensive,lenient,0.5,claude-sonnet-4.5,semantics,head,9,4
+defensive,lenient,0.5,claude-sonnet-4.5,density functional theory,head,3,3
+defensive,lenient,0.5,claude-sonnet-4.5,finite element method,head,7,4
+defensive,lenient,0.5,claude-sonnet-4.5,optimization,head,9,5
+defensive,lenient,0.5,claude-sonnet-4.5,scanning electron microscopy,head,5,0
+defensive,lenient,0.5,claude-sonnet-4.5,deep learning,head,10,5
+defensive,lenient,0.5,claude-sonnet-4.5,simulation,head,7,7
+defensive,lenient,0.5,claude-sonnet-4.5,digital storage,mid,2,1
+defensive,lenient,0.5,claude-sonnet-4.5,rivers,mid,5,4
+defensive,lenient,0.5,claude-sonnet-4.5,concretes,mid,8,7
+defensive,lenient,0.5,claude-sonnet-4.5,approximation algorithms,mid,4,0
+defensive,lenient,0.5,claude-sonnet-4.5,greenhouse gases,mid,5,0
+defensive,lenient,0.5,claude-sonnet-4.5,animal model,mid,3,0
+defensive,lenient,0.5,claude-sonnet-4.5,heat storage,mid,7,4
+defensive,lenient,0.5,claude-sonnet-4.5,computational theory and mathematics,mid,7,6
+defensive,lenient,0.5,claude-sonnet-4.5,annealing,mid,9,0
+defensive,lenient,0.5,claude-sonnet-4.5,formal verification,mid,9,7
+defensive,lenient,0.5,claude-sonnet-4.5,erosion,tail,3,0
+defensive,lenient,0.5,claude-sonnet-4.5,scanning probe microscopy,tail,10,5
+defensive,lenient,0.5,claude-sonnet-4.5,adaptive systems,tail,5,2
+defensive,lenient,0.5,claude-sonnet-4.5,high performance computing,tail,6,3
+defensive,lenient,0.5,claude-sonnet-4.5,optical resonators,tail,6,3
+defensive,lenient,0.5,claude-sonnet-4.5,magnetic orders,tail,5,5
+defensive,lenient,0.5,claude-sonnet-4.5,enterprise resource planning,tail,4,0
+defensive,lenient,0.5,gemini-2.5-flash,artificial intelligence,head,10,5
+defensive,lenient,0.5,gemini-2.5-flash,machine learning,head,9,3
+defensive,lenient,0.5,gemini-2.5-flash,semantics,head,8,4
+defensive,lenient,0.5,gemini-2.5-flash,density functional theory,head,0,0
+defensive,lenient,0.5,gemini-2.5-flash,finite element method,head,6,4
+defensive,lenient,0.5,gemini-2.5-flash,optimization,head,6,2
+defensive,lenient,0.5,gemini-2.5-flash,scanning electron microscopy,head,0,0
+defensive,lenient,0.5,gemini-2.5-flash,deep learning,head,0,0
+defensive,lenient,0.5,gemini-2.5-flash,simulation,head,9,7
+defensive,lenient,0.5,gemini-2.5-flash,digital storage,mid,0,0
+defensive,lenient,0.5,gemini-2.5-flash,rivers,mid,0,0
+defensive,lenient,0.5,gemini-2.5-flash,concretes,mid,7,5
+defensive,lenient,0.5,gemini-2.5-flash,approximation algorithms,mid,0,0
+defensive,lenient,0.5,gemini-2.5-flash,greenhouse gases,mid,0,0
+defensive,lenient,0.5,gemini-2.5-flash,animal model,mid,0,0
+defensive,lenient,0.5,gemini-2.5-flash,heat storage,mid,0,0
+defensive,lenient,0.5,gemini-2.5-flash,computational theory and mathematics,mid,10,10
+defensive,lenient,0.5,gemini-2.5-flash,annealing,mid,0,0
+defensive,lenient,0.5,gemini-2.5-flash,formal verification,mid,8,5
+defensive,lenient,0.5,gemini-2.5-flash,erosion,tail,0,0
+defensive,lenient,0.5,gemini-2.5-flash,scanning probe microscopy,tail,8,3
+defensive,lenient,0.5,gemini-2.5-flash,adaptive systems,tail,4,2
+defensive,lenient,0.5,gemini-2.5-flash,high performance computing,tail,5,2
+defensive,lenient,0.5,gemini-2.5-flash,optical resonators,tail,7,3
+defensive,lenient,0.5,gemini-2.5-flash,magnetic orders,tail,0,0
+defensive,lenient,0.5,gemini-2.5-flash,enterprise resource planning,tail,0,0
+defensive,lenient,0.5,llama-3.3-70b,artificial intelligence,head,7,7
+defensive,lenient,0.5,llama-3.3-70b,machine learning,head,4,4
+defensive,lenient,0.5,llama-3.3-70b,semantics,head,8,5
+defensive,lenient,0.5,llama-3.3-70b,density functional theory,head,7,1
+defensive,lenient,0.5,llama-3.3-70b,finite element method,head,4,2
+defensive,lenient,0.5,llama-3.3-70b,optimization,head,7,1
+defensive,lenient,0.5,llama-3.3-70b,scanning electron microscopy,head,5,0
+defensive,lenient,0.5,llama-3.3-70b,deep learning,head,6,4
+defensive,lenient,0.5,llama-3.3-70b,simulation,head,6,2
+defensive,lenient,0.5,llama-3.3-70b,digital storage,mid,3,0
+defensive,lenient,0.5,llama-3.3-70b,rivers,mid,4,3
+defensive,lenient,0.5,llama-3.3-70b,concretes,mid,5,4
+defensive,lenient,0.5,llama-3.3-70b,approximation algorithms,mid,6,0
+defensive,lenient,0.5,llama-3.3-70b,greenhouse gases,mid,6,3
+defensive,lenient,0.5,llama-3.3-70b,animal model,mid,0,0
+defensive,lenient,0.5,llama-3.3-70b,heat storage,mid,7,1
+defensive,lenient,0.5,llama-3.3-70b,computational theory and mathematics,mid,7,5
+defensive,lenient,0.5,llama-3.3-70b,annealing,mid,7,1
+defensive,lenient,0.5,llama-3.3-70b,formal verification,mid,8,6
+defensive,lenient,0.5,llama-3.3-70b,erosion,tail,6,0
+defensive,lenient,0.5,llama-3.3-70b,scanning probe microscopy,tail,10,2
+defensive,lenient,0.5,llama-3.3-70b,adaptive systems,tail,3,3
+defensive,lenient,0.5,llama-3.3-70b,high performance computing,tail,4,2
+defensive,lenient,0.5,llama-3.3-70b,optical resonators,tail,6,3
+defensive,lenient,0.5,llama-3.3-70b,magnetic orders,tail,8,4
+defensive,lenient,0.5,llama-3.3-70b,enterprise resource planning,tail,4,0
+defensive,lenient,0.5,deepseek-chat,artificial intelligence,head,10,9
+defensive,lenient,0.5,deepseek-chat,machine learning,head,0,0
+defensive,lenient,0.5,deepseek-chat,semantics,head,0,0
+defensive,lenient,0.5,deepseek-chat,density functional theory,head,0,0
+defensive,lenient,0.5,deepseek-chat,finite element method,head,0,0
+defensive,lenient,0.5,deepseek-chat,optimization,head,0,0
+defensive,lenient,0.5,deepseek-chat,scanning electron microscopy,head,0,0
+defensive,lenient,0.5,deepseek-chat,deep learning,head,10,0
+defensive,lenient,0.5,deepseek-chat,simulation,head,0,0
+defensive,lenient,0.5,deepseek-chat,digital storage,mid,0,0
+defensive,lenient,0.5,deepseek-chat,rivers,mid,0,0
+defensive,lenient,0.5,deepseek-chat,concretes,mid,0,0
+defensive,lenient,0.5,deepseek-chat,approximation algorithms,mid,0,0
+defensive,lenient,0.5,deepseek-chat,greenhouse gases,mid,0,0
+defensive,lenient,0.5,deepseek-chat,animal model,mid,0,0
+defensive,lenient,0.5,deepseek-chat,heat storage,mid,0,0
+defensive,lenient,0.5,deepseek-chat,computational theory and mathematics,mid,0,0
+defensive,lenient,0.5,deepseek-chat,annealing,mid,0,0
+defensive,lenient,0.5,deepseek-chat,formal verification,mid,7,7
+defensive,lenient,0.5,deepseek-chat,erosion,tail,0,0
+defensive,lenient,0.5,deepseek-chat,scanning probe microscopy,tail,0,0
+defensive,lenient,0.5,deepseek-chat,adaptive systems,tail,0,0
+defensive,lenient,0.5,deepseek-chat,high performance computing,tail,0,0
+defensive,lenient,0.5,deepseek-chat,optical resonators,tail,0,0
+defensive,lenient,0.5,deepseek-chat,magnetic orders,tail,0,0
+defensive,lenient,0.5,deepseek-chat,enterprise resource planning,tail,0,0
+defensive,lenient,0.8,SCOPE,artificial intelligence,head,10,5
+defensive,lenient,0.8,SCOPE,machine learning,head,10,9
+defensive,lenient,0.8,SCOPE,semantics,head,10,5
+defensive,lenient,0.8,SCOPE,density functional theory,head,10,4
+defensive,lenient,0.8,SCOPE,finite element method,head,10,10
+defensive,lenient,0.8,SCOPE,optimization,head,10,10
+defensive,lenient,0.8,SCOPE,scanning electron microscopy,head,10,1
+defensive,lenient,0.8,SCOPE,deep learning,head,10,9
+defensive,lenient,0.8,SCOPE,simulation,head,10,4
+defensive,lenient,0.8,SCOPE,digital storage,mid,10,0
+defensive,lenient,0.8,SCOPE,rivers,mid,10,8
+defensive,lenient,0.8,SCOPE,concretes,mid,10,7
+defensive,lenient,0.8,SCOPE,approximation algorithms,mid,10,0
+defensive,lenient,0.8,SCOPE,greenhouse gases,mid,10,2
+defensive,lenient,0.8,SCOPE,animal model,mid,10,0
+defensive,lenient,0.8,SCOPE,heat storage,mid,10,7
+defensive,lenient,0.8,SCOPE,computational theory and mathematics,mid,10,3
+defensive,lenient,0.8,SCOPE,annealing,mid,10,0
+defensive,lenient,0.8,SCOPE,formal verification,mid,10,8
+defensive,lenient,0.8,SCOPE,erosion,tail,10,7
+defensive,lenient,0.8,SCOPE,scanning probe microscopy,tail,10,4
+defensive,lenient,0.8,SCOPE,adaptive systems,tail,5,1
+defensive,lenient,0.8,SCOPE,high performance computing,tail,10,3
+defensive,lenient,0.8,SCOPE,optical resonators,tail,10,3
+defensive,lenient,0.8,SCOPE,magnetic orders,tail,10,9
+defensive,lenient,0.8,SCOPE,enterprise resource planning,tail,10,0
+defensive,lenient,0.8,B-text,artificial intelligence,head,10,5
+defensive,lenient,0.8,B-text,machine learning,head,10,5
+defensive,lenient,0.8,B-text,semantics,head,10,6
+defensive,lenient,0.8,B-text,density functional theory,head,10,3
+defensive,lenient,0.8,B-text,finite element method,head,10,10
+defensive,lenient,0.8,B-text,optimization,head,10,8
+defensive,lenient,0.8,B-text,scanning electron microscopy,head,10,1
+defensive,lenient,0.8,B-text,deep learning,head,10,4
+defensive,lenient,0.8,B-text,simulation,head,10,7
+defensive,lenient,0.8,B-text,digital storage,mid,10,0
+defensive,lenient,0.8,B-text,rivers,mid,10,8
+defensive,lenient,0.8,B-text,concretes,mid,10,8
+defensive,lenient,0.8,B-text,approximation algorithms,mid,10,3
+defensive,lenient,0.8,B-text,greenhouse gases,mid,10,2
+defensive,lenient,0.8,B-text,animal model,mid,10,0
+defensive,lenient,0.8,B-text,heat storage,mid,10,4
+defensive,lenient,0.8,B-text,computational theory and mathematics,mid,10,4
+defensive,lenient,0.8,B-text,annealing,mid,10,0
+defensive,lenient,0.8,B-text,formal verification,mid,10,5
+defensive,lenient,0.8,B-text,erosion,tail,10,2
+defensive,lenient,0.8,B-text,scanning probe microscopy,tail,10,3
+defensive,lenient,0.8,B-text,adaptive systems,tail,5,4
+defensive,lenient,0.8,B-text,high performance computing,tail,10,2
+defensive,lenient,0.8,B-text,optical resonators,tail,10,2
+defensive,lenient,0.8,B-text,magnetic orders,tail,10,5
+defensive,lenient,0.8,B-text,enterprise resource planning,tail,10,0
+defensive,lenient,0.8,B-text+kw,artificial intelligence,head,10,5
+defensive,lenient,0.8,B-text+kw,machine learning,head,10,5
+defensive,lenient,0.8,B-text+kw,semantics,head,10,6
+defensive,lenient,0.8,B-text+kw,density functional theory,head,10,4
+defensive,lenient,0.8,B-text+kw,finite element method,head,10,10
+defensive,lenient,0.8,B-text+kw,optimization,head,10,8
+defensive,lenient,0.8,B-text+kw,scanning electron microscopy,head,10,1
+defensive,lenient,0.8,B-text+kw,deep learning,head,10,4
+defensive,lenient,0.8,B-text+kw,simulation,head,10,7
+defensive,lenient,0.8,B-text+kw,digital storage,mid,10,0
+defensive,lenient,0.8,B-text+kw,rivers,mid,10,7
+defensive,lenient,0.8,B-text+kw,concretes,mid,10,8
+defensive,lenient,0.8,B-text+kw,approximation algorithms,mid,10,0
+defensive,lenient,0.8,B-text+kw,greenhouse gases,mid,10,2
+defensive,lenient,0.8,B-text+kw,animal model,mid,10,0
+defensive,lenient,0.8,B-text+kw,heat storage,mid,10,8
+defensive,lenient,0.8,B-text+kw,computational theory and mathematics,mid,10,6
+defensive,lenient,0.8,B-text+kw,annealing,mid,10,0
+defensive,lenient,0.8,B-text+kw,formal verification,mid,10,8
+defensive,lenient,0.8,B-text+kw,erosion,tail,10,2
+defensive,lenient,0.8,B-text+kw,scanning probe microscopy,tail,10,5
+defensive,lenient,0.8,B-text+kw,adaptive systems,tail,5,4
+defensive,lenient,0.8,B-text+kw,high performance computing,tail,10,2
+defensive,lenient,0.8,B-text+kw,optical resonators,tail,10,2
+defensive,lenient,0.8,B-text+kw,magnetic orders,tail,10,5
+defensive,lenient,0.8,B-text+kw,enterprise resource planning,tail,10,0
+defensive,lenient,0.8,gpt-4o-mini,artificial intelligence,head,0,0
+defensive,lenient,0.8,gpt-4o-mini,machine learning,head,0,0
+defensive,lenient,0.8,gpt-4o-mini,semantics,head,0,0
+defensive,lenient,0.8,gpt-4o-mini,density functional theory,head,0,0
+defensive,lenient,0.8,gpt-4o-mini,finite element method,head,0,0
+defensive,lenient,0.8,gpt-4o-mini,optimization,head,0,0
+defensive,lenient,0.8,gpt-4o-mini,scanning electron microscopy,head,0,0
+defensive,lenient,0.8,gpt-4o-mini,deep learning,head,0,0
+defensive,lenient,0.8,gpt-4o-mini,simulation,head,0,0
+defensive,lenient,0.8,gpt-4o-mini,digital storage,mid,0,0
+defensive,lenient,0.8,gpt-4o-mini,rivers,mid,0,0
+defensive,lenient,0.8,gpt-4o-mini,concretes,mid,0,0
+defensive,lenient,0.8,gpt-4o-mini,approximation algorithms,mid,0,0
+defensive,lenient,0.8,gpt-4o-mini,greenhouse gases,mid,0,0
+defensive,lenient,0.8,gpt-4o-mini,animal model,mid,0,0
+defensive,lenient,0.8,gpt-4o-mini,heat storage,mid,0,0
+defensive,lenient,0.8,gpt-4o-mini,computational theory and mathematics,mid,0,0
+defensive,lenient,0.8,gpt-4o-mini,annealing,mid,0,0
+defensive,lenient,0.8,gpt-4o-mini,formal verification,mid,0,0
+defensive,lenient,0.8,gpt-4o-mini,erosion,tail,0,0
+defensive,lenient,0.8,gpt-4o-mini,scanning probe microscopy,tail,0,0
+defensive,lenient,0.8,gpt-4o-mini,adaptive systems,tail,0,0
+defensive,lenient,0.8,gpt-4o-mini,high performance computing,tail,0,0
+defensive,lenient,0.8,gpt-4o-mini,optical resonators,tail,0,0
+defensive,lenient,0.8,gpt-4o-mini,magnetic orders,tail,0,0
+defensive,lenient,0.8,gpt-4o-mini,enterprise resource planning,tail,0,0
+defensive,lenient,0.8,gpt-4o,artificial intelligence,head,0,0
+defensive,lenient,0.8,gpt-4o,machine learning,head,0,0
+defensive,lenient,0.8,gpt-4o,semantics,head,0,0
+defensive,lenient,0.8,gpt-4o,density functional theory,head,0,0
+defensive,lenient,0.8,gpt-4o,finite element method,head,0,0
+defensive,lenient,0.8,gpt-4o,optimization,head,0,0
+defensive,lenient,0.8,gpt-4o,scanning electron microscopy,head,0,0
+defensive,lenient,0.8,gpt-4o,deep learning,head,0,0
+defensive,lenient,0.8,gpt-4o,simulation,head,0,0
+defensive,lenient,0.8,gpt-4o,digital storage,mid,0,0
+defensive,lenient,0.8,gpt-4o,rivers,mid,0,0
+defensive,lenient,0.8,gpt-4o,concretes,mid,0,0
+defensive,lenient,0.8,gpt-4o,approximation algorithms,mid,0,0
+defensive,lenient,0.8,gpt-4o,greenhouse gases,mid,0,0
+defensive,lenient,0.8,gpt-4o,animal model,mid,0,0
+defensive,lenient,0.8,gpt-4o,heat storage,mid,0,0
+defensive,lenient,0.8,gpt-4o,computational theory and mathematics,mid,0,0
+defensive,lenient,0.8,gpt-4o,annealing,mid,0,0
+defensive,lenient,0.8,gpt-4o,formal verification,mid,0,0
+defensive,lenient,0.8,gpt-4o,erosion,tail,0,0
+defensive,lenient,0.8,gpt-4o,scanning probe microscopy,tail,0,0
+defensive,lenient,0.8,gpt-4o,adaptive systems,tail,0,0
+defensive,lenient,0.8,gpt-4o,high performance computing,tail,0,0
+defensive,lenient,0.8,gpt-4o,optical resonators,tail,0,0
+defensive,lenient,0.8,gpt-4o,magnetic orders,tail,0,0
+defensive,lenient,0.8,gpt-4o,enterprise resource planning,tail,0,0
+defensive,lenient,0.8,claude-sonnet-4.5,artificial intelligence,head,9,4
+defensive,lenient,0.8,claude-sonnet-4.5,machine learning,head,10,3
+defensive,lenient,0.8,claude-sonnet-4.5,semantics,head,9,1
+defensive,lenient,0.8,claude-sonnet-4.5,density functional theory,head,3,1
+defensive,lenient,0.8,claude-sonnet-4.5,finite element method,head,7,3
+defensive,lenient,0.8,claude-sonnet-4.5,optimization,head,9,4
+defensive,lenient,0.8,claude-sonnet-4.5,scanning electron microscopy,head,5,0
+defensive,lenient,0.8,claude-sonnet-4.5,deep learning,head,10,2
+defensive,lenient,0.8,claude-sonnet-4.5,simulation,head,7,6
+defensive,lenient,0.8,claude-sonnet-4.5,digital storage,mid,2,0
+defensive,lenient,0.8,claude-sonnet-4.5,rivers,mid,5,1
+defensive,lenient,0.8,claude-sonnet-4.5,concretes,mid,8,3
+defensive,lenient,0.8,claude-sonnet-4.5,approximation algorithms,mid,4,0
+defensive,lenient,0.8,claude-sonnet-4.5,greenhouse gases,mid,5,0
+defensive,lenient,0.8,claude-sonnet-4.5,animal model,mid,3,0
+defensive,lenient,0.8,claude-sonnet-4.5,heat storage,mid,7,4
+defensive,lenient,0.8,claude-sonnet-4.5,computational theory and mathematics,mid,7,5
+defensive,lenient,0.8,claude-sonnet-4.5,annealing,mid,9,0
+defensive,lenient,0.8,claude-sonnet-4.5,formal verification,mid,9,5
+defensive,lenient,0.8,claude-sonnet-4.5,erosion,tail,3,0
+defensive,lenient,0.8,claude-sonnet-4.5,scanning probe microscopy,tail,10,5
+defensive,lenient,0.8,claude-sonnet-4.5,adaptive systems,tail,5,2
+defensive,lenient,0.8,claude-sonnet-4.5,high performance computing,tail,6,2
+defensive,lenient,0.8,claude-sonnet-4.5,optical resonators,tail,6,2
+defensive,lenient,0.8,claude-sonnet-4.5,magnetic orders,tail,5,3
+defensive,lenient,0.8,claude-sonnet-4.5,enterprise resource planning,tail,4,0
+defensive,lenient,0.8,gemini-2.5-flash,artificial intelligence,head,10,3
+defensive,lenient,0.8,gemini-2.5-flash,machine learning,head,9,3
+defensive,lenient,0.8,gemini-2.5-flash,semantics,head,8,2
+defensive,lenient,0.8,gemini-2.5-flash,density functional theory,head,0,0
+defensive,lenient,0.8,gemini-2.5-flash,finite element method,head,6,4
+defensive,lenient,0.8,gemini-2.5-flash,optimization,head,6,2
+defensive,lenient,0.8,gemini-2.5-flash,scanning electron microscopy,head,0,0
+defensive,lenient,0.8,gemini-2.5-flash,deep learning,head,0,0
+defensive,lenient,0.8,gemini-2.5-flash,simulation,head,9,5
+defensive,lenient,0.8,gemini-2.5-flash,digital storage,mid,0,0
+defensive,lenient,0.8,gemini-2.5-flash,rivers,mid,0,0
+defensive,lenient,0.8,gemini-2.5-flash,concretes,mid,7,3
+defensive,lenient,0.8,gemini-2.5-flash,approximation algorithms,mid,0,0
+defensive,lenient,0.8,gemini-2.5-flash,greenhouse gases,mid,0,0
+defensive,lenient,0.8,gemini-2.5-flash,animal model,mid,0,0
+defensive,lenient,0.8,gemini-2.5-flash,heat storage,mid,0,0
+defensive,lenient,0.8,gemini-2.5-flash,computational theory and mathematics,mid,10,9
+defensive,lenient,0.8,gemini-2.5-flash,annealing,mid,0,0
+defensive,lenient,0.8,gemini-2.5-flash,formal verification,mid,8,5
+defensive,lenient,0.8,gemini-2.5-flash,erosion,tail,0,0
+defensive,lenient,0.8,gemini-2.5-flash,scanning probe microscopy,tail,8,3
+defensive,lenient,0.8,gemini-2.5-flash,adaptive systems,tail,4,1
+defensive,lenient,0.8,gemini-2.5-flash,high performance computing,tail,5,1
+defensive,lenient,0.8,gemini-2.5-flash,optical resonators,tail,7,1
+defensive,lenient,0.8,gemini-2.5-flash,magnetic orders,tail,0,0
+defensive,lenient,0.8,gemini-2.5-flash,enterprise resource planning,tail,0,0
+defensive,lenient,0.8,llama-3.3-70b,artificial intelligence,head,7,5
+defensive,lenient,0.8,llama-3.3-70b,machine learning,head,4,3
+defensive,lenient,0.8,llama-3.3-70b,semantics,head,8,3
+defensive,lenient,0.8,llama-3.3-70b,density functional theory,head,7,0
+defensive,lenient,0.8,llama-3.3-70b,finite element method,head,4,2
+defensive,lenient,0.8,llama-3.3-70b,optimization,head,7,1
+defensive,lenient,0.8,llama-3.3-70b,scanning electron microscopy,head,5,0
+defensive,lenient,0.8,llama-3.3-70b,deep learning,head,6,3
+defensive,lenient,0.8,llama-3.3-70b,simulation,head,6,0
+defensive,lenient,0.8,llama-3.3-70b,digital storage,mid,3,0
+defensive,lenient,0.8,llama-3.3-70b,rivers,mid,4,2
+defensive,lenient,0.8,llama-3.3-70b,concretes,mid,5,3
+defensive,lenient,0.8,llama-3.3-70b,approximation algorithms,mid,6,0
+defensive,lenient,0.8,llama-3.3-70b,greenhouse gases,mid,6,0
+defensive,lenient,0.8,llama-3.3-70b,animal model,mid,0,0
+defensive,lenient,0.8,llama-3.3-70b,heat storage,mid,7,1
+defensive,lenient,0.8,llama-3.3-70b,computational theory and mathematics,mid,7,5
+defensive,lenient,0.8,llama-3.3-70b,annealing,mid,7,0
+defensive,lenient,0.8,llama-3.3-70b,formal verification,mid,8,3
+defensive,lenient,0.8,llama-3.3-70b,erosion,tail,6,0
+defensive,lenient,0.8,llama-3.3-70b,scanning probe microscopy,tail,10,2
+defensive,lenient,0.8,llama-3.3-70b,adaptive systems,tail,3,1
+defensive,lenient,0.8,llama-3.3-70b,high performance computing,tail,4,2
+defensive,lenient,0.8,llama-3.3-70b,optical resonators,tail,6,1
+defensive,lenient,0.8,llama-3.3-70b,magnetic orders,tail,8,0
+defensive,lenient,0.8,llama-3.3-70b,enterprise resource planning,tail,4,0
+defensive,lenient,0.8,deepseek-chat,artificial intelligence,head,10,8
+defensive,lenient,0.8,deepseek-chat,machine learning,head,0,0
+defensive,lenient,0.8,deepseek-chat,semantics,head,0,0
+defensive,lenient,0.8,deepseek-chat,density functional theory,head,0,0
+defensive,lenient,0.8,deepseek-chat,finite element method,head,0,0
+defensive,lenient,0.8,deepseek-chat,optimization,head,0,0
+defensive,lenient,0.8,deepseek-chat,scanning electron microscopy,head,0,0
+defensive,lenient,0.8,deepseek-chat,deep learning,head,10,0
+defensive,lenient,0.8,deepseek-chat,simulation,head,0,0
+defensive,lenient,0.8,deepseek-chat,digital storage,mid,0,0
+defensive,lenient,0.8,deepseek-chat,rivers,mid,0,0
+defensive,lenient,0.8,deepseek-chat,concretes,mid,0,0
+defensive,lenient,0.8,deepseek-chat,approximation algorithms,mid,0,0
+defensive,lenient,0.8,deepseek-chat,greenhouse gases,mid,0,0
+defensive,lenient,0.8,deepseek-chat,animal model,mid,0,0
+defensive,lenient,0.8,deepseek-chat,heat storage,mid,0,0
+defensive,lenient,0.8,deepseek-chat,computational theory and mathematics,mid,0,0
+defensive,lenient,0.8,deepseek-chat,annealing,mid,0,0
+defensive,lenient,0.8,deepseek-chat,formal verification,mid,7,5
+defensive,lenient,0.8,deepseek-chat,erosion,tail,0,0
+defensive,lenient,0.8,deepseek-chat,scanning probe microscopy,tail,0,0
+defensive,lenient,0.8,deepseek-chat,adaptive systems,tail,0,0
+defensive,lenient,0.8,deepseek-chat,high performance computing,tail,0,0
+defensive,lenient,0.8,deepseek-chat,optical resonators,tail,0,0
+defensive,lenient,0.8,deepseek-chat,magnetic orders,tail,0,0
+defensive,lenient,0.8,deepseek-chat,enterprise resource planning,tail,0,0
+neutral,strict,0.5,SCOPE,artificial intelligence,head,10,7
+neutral,strict,0.5,SCOPE,machine learning,head,10,10
+neutral,strict,0.5,SCOPE,semantics,head,10,10
+neutral,strict,0.5,SCOPE,density functional theory,head,10,6
+neutral,strict,0.5,SCOPE,finite element method,head,10,10
+neutral,strict,0.5,SCOPE,optimization,head,10,10
+neutral,strict,0.5,SCOPE,scanning electron microscopy,head,10,2
+neutral,strict,0.5,SCOPE,deep learning,head,10,10
+neutral,strict,0.5,SCOPE,simulation,head,10,10
+neutral,strict,0.5,SCOPE,digital storage,mid,10,0
+neutral,strict,0.5,SCOPE,rivers,mid,10,10
+neutral,strict,0.5,SCOPE,concretes,mid,10,10
+neutral,strict,0.5,SCOPE,approximation algorithms,mid,10,0
+neutral,strict,0.5,SCOPE,greenhouse gases,mid,10,6
+neutral,strict,0.5,SCOPE,animal model,mid,10,2
+neutral,strict,0.5,SCOPE,heat storage,mid,10,10
+neutral,strict,0.5,SCOPE,computational theory and mathematics,mid,10,10
+neutral,strict,0.5,SCOPE,annealing,mid,10,0
+neutral,strict,0.5,SCOPE,formal verification,mid,10,10
+neutral,strict,0.5,SCOPE,erosion,tail,10,9
+neutral,strict,0.5,SCOPE,scanning probe microscopy,tail,10,5
+neutral,strict,0.5,SCOPE,adaptive systems,tail,5,2
+neutral,strict,0.5,SCOPE,high performance computing,tail,10,4
+neutral,strict,0.5,SCOPE,optical resonators,tail,10,3
+neutral,strict,0.5,SCOPE,magnetic orders,tail,10,9
+neutral,strict,0.5,SCOPE,enterprise resource planning,tail,10,0
+neutral,strict,0.5,B-text,artificial intelligence,head,10,7
+neutral,strict,0.5,B-text,machine learning,head,10,8
+neutral,strict,0.5,B-text,semantics,head,10,9
+neutral,strict,0.5,B-text,density functional theory,head,10,3
+neutral,strict,0.5,B-text,finite element method,head,10,10
+neutral,strict,0.5,B-text,optimization,head,10,10
+neutral,strict,0.5,B-text,scanning electron microscopy,head,10,2
+neutral,strict,0.5,B-text,deep learning,head,10,10
+neutral,strict,0.5,B-text,simulation,head,10,10
+neutral,strict,0.5,B-text,digital storage,mid,10,0
+neutral,strict,0.5,B-text,rivers,mid,10,10
+neutral,strict,0.5,B-text,concretes,mid,10,9
+neutral,strict,0.5,B-text,approximation algorithms,mid,10,7
+neutral,strict,0.5,B-text,greenhouse gases,mid,10,5
+neutral,strict,0.5,B-text,animal model,mid,10,0
+neutral,strict,0.5,B-text,heat storage,mid,10,4
+neutral,strict,0.5,B-text,computational theory and mathematics,mid,10,5
+neutral,strict,0.5,B-text,annealing,mid,10,6
+neutral,strict,0.5,B-text,formal verification,mid,10,6
+neutral,strict,0.5,B-text,erosion,tail,10,3
+neutral,strict,0.5,B-text,scanning probe microscopy,tail,10,4
+neutral,strict,0.5,B-text,adaptive systems,tail,5,4
+neutral,strict,0.5,B-text,high performance computing,tail,10,4
+neutral,strict,0.5,B-text,optical resonators,tail,10,4
+neutral,strict,0.5,B-text,magnetic orders,tail,10,10
+neutral,strict,0.5,B-text,enterprise resource planning,tail,10,0
+neutral,strict,0.5,B-text+kw,artificial intelligence,head,10,6
+neutral,strict,0.5,B-text+kw,machine learning,head,10,8
+neutral,strict,0.5,B-text+kw,semantics,head,10,10
+neutral,strict,0.5,B-text+kw,density functional theory,head,10,8
+neutral,strict,0.5,B-text+kw,finite element method,head,10,10
+neutral,strict,0.5,B-text+kw,optimization,head,10,9
+neutral,strict,0.5,B-text+kw,scanning electron microscopy,head,10,2
+neutral,strict,0.5,B-text+kw,deep learning,head,10,9
+neutral,strict,0.5,B-text+kw,simulation,head,10,10
+neutral,strict,0.5,B-text+kw,digital storage,mid,10,1
+neutral,strict,0.5,B-text+kw,rivers,mid,10,10
+neutral,strict,0.5,B-text+kw,concretes,mid,10,9
+neutral,strict,0.5,B-text+kw,approximation algorithms,mid,10,1
+neutral,strict,0.5,B-text+kw,greenhouse gases,mid,10,4
+neutral,strict,0.5,B-text+kw,animal model,mid,10,2
+neutral,strict,0.5,B-text+kw,heat storage,mid,10,8
+neutral,strict,0.5,B-text+kw,computational theory and mathematics,mid,10,10
+neutral,strict,0.5,B-text+kw,annealing,mid,10,4
+neutral,strict,0.5,B-text+kw,formal verification,mid,10,10
+neutral,strict,0.5,B-text+kw,erosion,tail,10,4
+neutral,strict,0.5,B-text+kw,scanning probe microscopy,tail,10,6
+neutral,strict,0.5,B-text+kw,adaptive systems,tail,5,5
+neutral,strict,0.5,B-text+kw,high performance computing,tail,10,4
+neutral,strict,0.5,B-text+kw,optical resonators,tail,10,4
+neutral,strict,0.5,B-text+kw,magnetic orders,tail,10,9
+neutral,strict,0.5,B-text+kw,enterprise resource planning,tail,10,0
+neutral,strict,0.5,gpt-4o-mini,artificial intelligence,head,0,0
+neutral,strict,0.5,gpt-4o-mini,machine learning,head,0,0
+neutral,strict,0.5,gpt-4o-mini,semantics,head,0,0
+neutral,strict,0.5,gpt-4o-mini,density functional theory,head,1,1
+neutral,strict,0.5,gpt-4o-mini,finite element method,head,0,0
+neutral,strict,0.5,gpt-4o-mini,optimization,head,0,0
+neutral,strict,0.5,gpt-4o-mini,scanning electron microscopy,head,1,0
+neutral,strict,0.5,gpt-4o-mini,deep learning,head,0,0
+neutral,strict,0.5,gpt-4o-mini,simulation,head,0,0
+neutral,strict,0.5,gpt-4o-mini,digital storage,mid,3,1
+neutral,strict,0.5,gpt-4o-mini,rivers,mid,0,0
+neutral,strict,0.5,gpt-4o-mini,concretes,mid,0,0
+neutral,strict,0.5,gpt-4o-mini,approximation algorithms,mid,0,0
+neutral,strict,0.5,gpt-4o-mini,greenhouse gases,mid,0,0
+neutral,strict,0.5,gpt-4o-mini,animal model,mid,0,0
+neutral,strict,0.5,gpt-4o-mini,heat storage,mid,0,0
+neutral,strict,0.5,gpt-4o-mini,computational theory and mathematics,mid,6,5
+neutral,strict,0.5,gpt-4o-mini,annealing,mid,1,0
+neutral,strict,0.5,gpt-4o-mini,formal verification,mid,6,3
+neutral,strict,0.5,gpt-4o-mini,erosion,tail,0,0
+neutral,strict,0.5,gpt-4o-mini,scanning probe microscopy,tail,0,0
+neutral,strict,0.5,gpt-4o-mini,adaptive systems,tail,0,0
+neutral,strict,0.5,gpt-4o-mini,high performance computing,tail,0,0
+neutral,strict,0.5,gpt-4o-mini,optical resonators,tail,0,0
+neutral,strict,0.5,gpt-4o-mini,magnetic orders,tail,0,0
+neutral,strict,0.5,gpt-4o-mini,enterprise resource planning,tail,1,0
+neutral,strict,0.5,gpt-4o,artificial intelligence,head,4,3
+neutral,strict,0.5,gpt-4o,machine learning,head,8,5
+neutral,strict,0.5,gpt-4o,semantics,head,7,4
+neutral,strict,0.5,gpt-4o,density functional theory,head,6,4
+neutral,strict,0.5,gpt-4o,finite element method,head,5,1
+neutral,strict,0.5,gpt-4o,optimization,head,3,2
+neutral,strict,0.5,gpt-4o,scanning electron microscopy,head,0,0
+neutral,strict,0.5,gpt-4o,deep learning,head,7,3
+neutral,strict,0.5,gpt-4o,simulation,head,6,2
+neutral,strict,0.5,gpt-4o,digital storage,mid,0,0
+neutral,strict,0.5,gpt-4o,rivers,mid,4,2
+neutral,strict,0.5,gpt-4o,concretes,mid,3,2
+neutral,strict,0.5,gpt-4o,approximation algorithms,mid,1,0
+neutral,strict,0.5,gpt-4o,greenhouse gases,mid,4,0
+neutral,strict,0.5,gpt-4o,animal model,mid,0,0
+neutral,strict,0.5,gpt-4o,heat storage,mid,0,0
+neutral,strict,0.5,gpt-4o,computational theory and mathematics,mid,7,7
+neutral,strict,0.5,gpt-4o,annealing,mid,0,0
+neutral,strict,0.5,gpt-4o,formal verification,mid,8,3
+neutral,strict,0.5,gpt-4o,erosion,tail,0,0
+neutral,strict,0.5,gpt-4o,scanning probe microscopy,tail,5,1
+neutral,strict,0.5,gpt-4o,adaptive systems,tail,4,2
+neutral,strict,0.5,gpt-4o,high performance computing,tail,6,0
+neutral,strict,0.5,gpt-4o,optical resonators,tail,5,3
+neutral,strict,0.5,gpt-4o,magnetic orders,tail,0,0
+neutral,strict,0.5,gpt-4o,enterprise resource planning,tail,7,0
+neutral,strict,0.5,claude-sonnet-4.5,artificial intelligence,head,9,8
+neutral,strict,0.5,claude-sonnet-4.5,machine learning,head,10,5
+neutral,strict,0.5,claude-sonnet-4.5,semantics,head,8,3
+neutral,strict,0.5,claude-sonnet-4.5,density functional theory,head,6,5
+neutral,strict,0.5,claude-sonnet-4.5,finite element method,head,3,1
+neutral,strict,0.5,claude-sonnet-4.5,optimization,head,6,3
+neutral,strict,0.5,claude-sonnet-4.5,scanning electron microscopy,head,9,0
+neutral,strict,0.5,claude-sonnet-4.5,deep learning,head,5,3
+neutral,strict,0.5,claude-sonnet-4.5,simulation,head,9,6
+neutral,strict,0.5,claude-sonnet-4.5,digital storage,mid,6,1
+neutral,strict,0.5,claude-sonnet-4.5,rivers,mid,4,4
+neutral,strict,0.5,claude-sonnet-4.5,concretes,mid,8,7
+neutral,strict,0.5,claude-sonnet-4.5,approximation algorithms,mid,5,0
+neutral,strict,0.5,claude-sonnet-4.5,greenhouse gases,mid,2,0
+neutral,strict,0.5,claude-sonnet-4.5,animal model,mid,3,1
+neutral,strict,0.5,claude-sonnet-4.5,heat storage,mid,7,3
+neutral,strict,0.5,claude-sonnet-4.5,computational theory and mathematics,mid,7,6
+neutral,strict,0.5,claude-sonnet-4.5,annealing,mid,7,0
+neutral,strict,0.5,claude-sonnet-4.5,formal verification,mid,8,6
+neutral,strict,0.5,claude-sonnet-4.5,erosion,tail,3,0
+neutral,strict,0.5,claude-sonnet-4.5,scanning probe microscopy,tail,10,4
+neutral,strict,0.5,claude-sonnet-4.5,adaptive systems,tail,5,3
+neutral,strict,0.5,claude-sonnet-4.5,high performance computing,tail,6,3
+neutral,strict,0.5,claude-sonnet-4.5,optical resonators,tail,6,4
+neutral,strict,0.5,claude-sonnet-4.5,magnetic orders,tail,10,5
+neutral,strict,0.5,claude-sonnet-4.5,enterprise resource planning,tail,8,0
+neutral,strict,0.5,gemini-2.5-flash,artificial intelligence,head,10,5
+neutral,strict,0.5,gemini-2.5-flash,machine learning,head,7,3
+neutral,strict,0.5,gemini-2.5-flash,semantics,head,7,5
+neutral,strict,0.5,gemini-2.5-flash,density functional theory,head,7,5
+neutral,strict,0.5,gemini-2.5-flash,finite element method,head,7,4
+neutral,strict,0.5,gemini-2.5-flash,optimization,head,2,1
+neutral,strict,0.5,gemini-2.5-flash,scanning electron microscopy,head,5,1
+neutral,strict,0.5,gemini-2.5-flash,deep learning,head,8,6
+neutral,strict,0.5,gemini-2.5-flash,simulation,head,7,3
+neutral,strict,0.5,gemini-2.5-flash,digital storage,mid,7,0
+neutral,strict,0.5,gemini-2.5-flash,rivers,mid,3,2
+neutral,strict,0.5,gemini-2.5-flash,concretes,mid,7,3
+neutral,strict,0.5,gemini-2.5-flash,approximation algorithms,mid,6,0
+neutral,strict,0.5,gemini-2.5-flash,greenhouse gases,mid,0,0
+neutral,strict,0.5,gemini-2.5-flash,animal model,mid,0,0
+neutral,strict,0.5,gemini-2.5-flash,heat storage,mid,0,0
+neutral,strict,0.5,gemini-2.5-flash,computational theory and mathematics,mid,10,9
+neutral,strict,0.5,gemini-2.5-flash,annealing,mid,10,0
+neutral,strict,0.5,gemini-2.5-flash,formal verification,mid,9,4
+neutral,strict,0.5,gemini-2.5-flash,erosion,tail,0,0
+neutral,strict,0.5,gemini-2.5-flash,scanning probe microscopy,tail,8,2
+neutral,strict,0.5,gemini-2.5-flash,adaptive systems,tail,0,0
+neutral,strict,0.5,gemini-2.5-flash,high performance computing,tail,4,1
+neutral,strict,0.5,gemini-2.5-flash,optical resonators,tail,5,3
+neutral,strict,0.5,gemini-2.5-flash,magnetic orders,tail,6,5
+neutral,strict,0.5,gemini-2.5-flash,enterprise resource planning,tail,7,0
+neutral,strict,0.5,llama-3.3-70b,artificial intelligence,head,4,4
+neutral,strict,0.5,llama-3.3-70b,machine learning,head,1,0
+neutral,strict,0.5,llama-3.3-70b,semantics,head,9,4
+neutral,strict,0.5,llama-3.3-70b,density functional theory,head,3,1
+neutral,strict,0.5,llama-3.3-70b,finite element method,head,4,3
+neutral,strict,0.5,llama-3.3-70b,optimization,head,6,4
+neutral,strict,0.5,llama-3.3-70b,scanning electron microscopy,head,4,1
+neutral,strict,0.5,llama-3.3-70b,deep learning,head,1,1
+neutral,strict,0.5,llama-3.3-70b,simulation,head,4,2
+neutral,strict,0.5,llama-3.3-70b,digital storage,mid,3,0
+neutral,strict,0.5,llama-3.3-70b,rivers,mid,4,4
+neutral,strict,0.5,llama-3.3-70b,concretes,mid,6,4
+neutral,strict,0.5,llama-3.3-70b,approximation algorithms,mid,7,0
+neutral,strict,0.5,llama-3.3-70b,greenhouse gases,mid,4,3
+neutral,strict,0.5,llama-3.3-70b,animal model,mid,5,0
+neutral,strict,0.5,llama-3.3-70b,heat storage,mid,6,1
+neutral,strict,0.5,llama-3.3-70b,computational theory and mathematics,mid,6,5
+neutral,strict,0.5,llama-3.3-70b,annealing,mid,4,1
+neutral,strict,0.5,llama-3.3-70b,formal verification,mid,8,5
+neutral,strict,0.5,llama-3.3-70b,erosion,tail,7,0
+neutral,strict,0.5,llama-3.3-70b,scanning probe microscopy,tail,4,0
+neutral,strict,0.5,llama-3.3-70b,adaptive systems,tail,3,3
+neutral,strict,0.5,llama-3.3-70b,high performance computing,tail,3,1
+neutral,strict,0.5,llama-3.3-70b,optical resonators,tail,5,1
+neutral,strict,0.5,llama-3.3-70b,magnetic orders,tail,2,1
+neutral,strict,0.5,llama-3.3-70b,enterprise resource planning,tail,3,0
+neutral,strict,0.5,deepseek-chat,artificial intelligence,head,10,7
+neutral,strict,0.5,deepseek-chat,machine learning,head,8,2
+neutral,strict,0.5,deepseek-chat,semantics,head,9,5
+neutral,strict,0.5,deepseek-chat,density functional theory,head,9,6
+neutral,strict,0.5,deepseek-chat,finite element method,head,2,1
+neutral,strict,0.5,deepseek-chat,optimization,head,7,6
+neutral,strict,0.5,deepseek-chat,scanning electron microscopy,head,7,0
+neutral,strict,0.5,deepseek-chat,deep learning,head,6,2
+neutral,strict,0.5,deepseek-chat,simulation,head,6,2
+neutral,strict,0.5,deepseek-chat,digital storage,mid,8,1
+neutral,strict,0.5,deepseek-chat,rivers,mid,4,3
+neutral,strict,0.5,deepseek-chat,concretes,mid,8,7
+neutral,strict,0.5,deepseek-chat,approximation algorithms,mid,6,0
+neutral,strict,0.5,deepseek-chat,greenhouse gases,mid,9,2
+neutral,strict,0.5,deepseek-chat,animal model,mid,4,0
+neutral,strict,0.5,deepseek-chat,heat storage,mid,8,4
+neutral,strict,0.5,deepseek-chat,computational theory and mathematics,mid,9,9
+neutral,strict,0.5,deepseek-chat,annealing,mid,0,0
+neutral,strict,0.5,deepseek-chat,formal verification,mid,6,5
+neutral,strict,0.5,deepseek-chat,erosion,tail,6,0
+neutral,strict,0.5,deepseek-chat,scanning probe microscopy,tail,6,2
+neutral,strict,0.5,deepseek-chat,adaptive systems,tail,4,3
+neutral,strict,0.5,deepseek-chat,high performance computing,tail,4,2
+neutral,strict,0.5,deepseek-chat,optical resonators,tail,8,3
+neutral,strict,0.5,deepseek-chat,magnetic orders,tail,7,5
+neutral,strict,0.5,deepseek-chat,enterprise resource planning,tail,7,0
+neutral,strict,0.8,SCOPE,artificial intelligence,head,10,5
+neutral,strict,0.8,SCOPE,machine learning,head,10,9
+neutral,strict,0.8,SCOPE,semantics,head,10,5
+neutral,strict,0.8,SCOPE,density functional theory,head,10,4
+neutral,strict,0.8,SCOPE,finite element method,head,10,10
+neutral,strict,0.8,SCOPE,optimization,head,10,10
+neutral,strict,0.8,SCOPE,scanning electron microscopy,head,10,1
+neutral,strict,0.8,SCOPE,deep learning,head,10,9
+neutral,strict,0.8,SCOPE,simulation,head,10,4
+neutral,strict,0.8,SCOPE,digital storage,mid,10,0
+neutral,strict,0.8,SCOPE,rivers,mid,10,8
+neutral,strict,0.8,SCOPE,concretes,mid,10,7
+neutral,strict,0.8,SCOPE,approximation algorithms,mid,10,0
+neutral,strict,0.8,SCOPE,greenhouse gases,mid,10,2
+neutral,strict,0.8,SCOPE,animal model,mid,10,0
+neutral,strict,0.8,SCOPE,heat storage,mid,10,7
+neutral,strict,0.8,SCOPE,computational theory and mathematics,mid,10,3
+neutral,strict,0.8,SCOPE,annealing,mid,10,0
+neutral,strict,0.8,SCOPE,formal verification,mid,10,8
+neutral,strict,0.8,SCOPE,erosion,tail,10,7
+neutral,strict,0.8,SCOPE,scanning probe microscopy,tail,10,4
+neutral,strict,0.8,SCOPE,adaptive systems,tail,5,1
+neutral,strict,0.8,SCOPE,high performance computing,tail,10,3
+neutral,strict,0.8,SCOPE,optical resonators,tail,10,3
+neutral,strict,0.8,SCOPE,magnetic orders,tail,10,9
+neutral,strict,0.8,SCOPE,enterprise resource planning,tail,10,0
+neutral,strict,0.8,B-text,artificial intelligence,head,10,5
+neutral,strict,0.8,B-text,machine learning,head,10,5
+neutral,strict,0.8,B-text,semantics,head,10,6
+neutral,strict,0.8,B-text,density functional theory,head,10,3
+neutral,strict,0.8,B-text,finite element method,head,10,10
+neutral,strict,0.8,B-text,optimization,head,10,8
+neutral,strict,0.8,B-text,scanning electron microscopy,head,10,1
+neutral,strict,0.8,B-text,deep learning,head,10,4
+neutral,strict,0.8,B-text,simulation,head,10,7
+neutral,strict,0.8,B-text,digital storage,mid,10,0
+neutral,strict,0.8,B-text,rivers,mid,10,8
+neutral,strict,0.8,B-text,concretes,mid,10,8
+neutral,strict,0.8,B-text,approximation algorithms,mid,10,3
+neutral,strict,0.8,B-text,greenhouse gases,mid,10,2
+neutral,strict,0.8,B-text,animal model,mid,10,0
+neutral,strict,0.8,B-text,heat storage,mid,10,4
+neutral,strict,0.8,B-text,computational theory and mathematics,mid,10,4
+neutral,strict,0.8,B-text,annealing,mid,10,0
+neutral,strict,0.8,B-text,formal verification,mid,10,5
+neutral,strict,0.8,B-text,erosion,tail,10,2
+neutral,strict,0.8,B-text,scanning probe microscopy,tail,10,3
+neutral,strict,0.8,B-text,adaptive systems,tail,5,4
+neutral,strict,0.8,B-text,high performance computing,tail,10,2
+neutral,strict,0.8,B-text,optical resonators,tail,10,2
+neutral,strict,0.8,B-text,magnetic orders,tail,10,5
+neutral,strict,0.8,B-text,enterprise resource planning,tail,10,0
+neutral,strict,0.8,B-text+kw,artificial intelligence,head,10,5
+neutral,strict,0.8,B-text+kw,machine learning,head,10,5
+neutral,strict,0.8,B-text+kw,semantics,head,10,6
+neutral,strict,0.8,B-text+kw,density functional theory,head,10,4
+neutral,strict,0.8,B-text+kw,finite element method,head,10,10
+neutral,strict,0.8,B-text+kw,optimization,head,10,8
+neutral,strict,0.8,B-text+kw,scanning electron microscopy,head,10,1
+neutral,strict,0.8,B-text+kw,deep learning,head,10,4
+neutral,strict,0.8,B-text+kw,simulation,head,10,7
+neutral,strict,0.8,B-text+kw,digital storage,mid,10,0
+neutral,strict,0.8,B-text+kw,rivers,mid,10,7
+neutral,strict,0.8,B-text+kw,concretes,mid,10,8
+neutral,strict,0.8,B-text+kw,approximation algorithms,mid,10,0
+neutral,strict,0.8,B-text+kw,greenhouse gases,mid,10,2
+neutral,strict,0.8,B-text+kw,animal model,mid,10,0
+neutral,strict,0.8,B-text+kw,heat storage,mid,10,8
+neutral,strict,0.8,B-text+kw,computational theory and mathematics,mid,10,6
+neutral,strict,0.8,B-text+kw,annealing,mid,10,0
+neutral,strict,0.8,B-text+kw,formal verification,mid,10,8
+neutral,strict,0.8,B-text+kw,erosion,tail,10,2
+neutral,strict,0.8,B-text+kw,scanning probe microscopy,tail,10,5
+neutral,strict,0.8,B-text+kw,adaptive systems,tail,5,4
+neutral,strict,0.8,B-text+kw,high performance computing,tail,10,2
+neutral,strict,0.8,B-text+kw,optical resonators,tail,10,2
+neutral,strict,0.8,B-text+kw,magnetic orders,tail,10,5
+neutral,strict,0.8,B-text+kw,enterprise resource planning,tail,10,0
+neutral,strict,0.8,gpt-4o-mini,artificial intelligence,head,0,0
+neutral,strict,0.8,gpt-4o-mini,machine learning,head,0,0
+neutral,strict,0.8,gpt-4o-mini,semantics,head,0,0
+neutral,strict,0.8,gpt-4o-mini,density functional theory,head,1,1
+neutral,strict,0.8,gpt-4o-mini,finite element method,head,0,0
+neutral,strict,0.8,gpt-4o-mini,optimization,head,0,0
+neutral,strict,0.8,gpt-4o-mini,scanning electron microscopy,head,1,0
+neutral,strict,0.8,gpt-4o-mini,deep learning,head,0,0
+neutral,strict,0.8,gpt-4o-mini,simulation,head,0,0
+neutral,strict,0.8,gpt-4o-mini,digital storage,mid,3,0
+neutral,strict,0.8,gpt-4o-mini,rivers,mid,0,0
+neutral,strict,0.8,gpt-4o-mini,concretes,mid,0,0
+neutral,strict,0.8,gpt-4o-mini,approximation algorithms,mid,0,0
+neutral,strict,0.8,gpt-4o-mini,greenhouse gases,mid,0,0
+neutral,strict,0.8,gpt-4o-mini,animal model,mid,0,0
+neutral,strict,0.8,gpt-4o-mini,heat storage,mid,0,0
+neutral,strict,0.8,gpt-4o-mini,computational theory and mathematics,mid,6,4
+neutral,strict,0.8,gpt-4o-mini,annealing,mid,1,0
+neutral,strict,0.8,gpt-4o-mini,formal verification,mid,6,2
+neutral,strict,0.8,gpt-4o-mini,erosion,tail,0,0
+neutral,strict,0.8,gpt-4o-mini,scanning probe microscopy,tail,0,0
+neutral,strict,0.8,gpt-4o-mini,adaptive systems,tail,0,0
+neutral,strict,0.8,gpt-4o-mini,high performance computing,tail,0,0
+neutral,strict,0.8,gpt-4o-mini,optical resonators,tail,0,0
+neutral,strict,0.8,gpt-4o-mini,magnetic orders,tail,0,0
+neutral,strict,0.8,gpt-4o-mini,enterprise resource planning,tail,1,0
+neutral,strict,0.8,gpt-4o,artificial intelligence,head,4,3
+neutral,strict,0.8,gpt-4o,machine learning,head,8,4
+neutral,strict,0.8,gpt-4o,semantics,head,7,1
+neutral,strict,0.8,gpt-4o,density functional theory,head,6,2
+neutral,strict,0.8,gpt-4o,finite element method,head,5,1
+neutral,strict,0.8,gpt-4o,optimization,head,3,1
+neutral,strict,0.8,gpt-4o,scanning electron microscopy,head,0,0
+neutral,strict,0.8,gpt-4o,deep learning,head,7,2
+neutral,strict,0.8,gpt-4o,simulation,head,6,0
+neutral,strict,0.8,gpt-4o,digital storage,mid,0,0
+neutral,strict,0.8,gpt-4o,rivers,mid,4,1
+neutral,strict,0.8,gpt-4o,concretes,mid,3,1
+neutral,strict,0.8,gpt-4o,approximation algorithms,mid,1,0
+neutral,strict,0.8,gpt-4o,greenhouse gases,mid,4,0
+neutral,strict,0.8,gpt-4o,animal model,mid,0,0
+neutral,strict,0.8,gpt-4o,heat storage,mid,0,0
+neutral,strict,0.8,gpt-4o,computational theory and mathematics,mid,7,6
+neutral,strict,0.8,gpt-4o,annealing,mid,0,0
+neutral,strict,0.8,gpt-4o,formal verification,mid,8,2
+neutral,strict,0.8,gpt-4o,erosion,tail,0,0
+neutral,strict,0.8,gpt-4o,scanning probe microscopy,tail,5,1
+neutral,strict,0.8,gpt-4o,adaptive systems,tail,4,2
+neutral,strict,0.8,gpt-4o,high performance computing,tail,6,0
+neutral,strict,0.8,gpt-4o,optical resonators,tail,5,0
+neutral,strict,0.8,gpt-4o,magnetic orders,tail,0,0
+neutral,strict,0.8,gpt-4o,enterprise resource planning,tail,7,0
+neutral,strict,0.8,claude-sonnet-4.5,artificial intelligence,head,9,6
+neutral,strict,0.8,claude-sonnet-4.5,machine learning,head,10,3
+neutral,strict,0.8,claude-sonnet-4.5,semantics,head,8,0
+neutral,strict,0.8,claude-sonnet-4.5,density functional theory,head,6,3
+neutral,strict,0.8,claude-sonnet-4.5,finite element method,head,3,1
+neutral,strict,0.8,claude-sonnet-4.5,optimization,head,6,2
+neutral,strict,0.8,claude-sonnet-4.5,scanning electron microscopy,head,9,0
+neutral,strict,0.8,claude-sonnet-4.5,deep learning,head,5,0
+neutral,strict,0.8,claude-sonnet-4.5,simulation,head,9,3
+neutral,strict,0.8,claude-sonnet-4.5,digital storage,mid,6,0
+neutral,strict,0.8,claude-sonnet-4.5,rivers,mid,4,1
+neutral,strict,0.8,claude-sonnet-4.5,concretes,mid,8,3
+neutral,strict,0.8,claude-sonnet-4.5,approximation algorithms,mid,5,0
+neutral,strict,0.8,claude-sonnet-4.5,greenhouse gases,mid,2,0
+neutral,strict,0.8,claude-sonnet-4.5,animal model,mid,3,0
+neutral,strict,0.8,claude-sonnet-4.5,heat storage,mid,7,3
+neutral,strict,0.8,claude-sonnet-4.5,computational theory and mathematics,mid,7,5
+neutral,strict,0.8,claude-sonnet-4.5,annealing,mid,7,0
+neutral,strict,0.8,claude-sonnet-4.5,formal verification,mid,8,6
+neutral,strict,0.8,claude-sonnet-4.5,erosion,tail,3,0
+neutral,strict,0.8,claude-sonnet-4.5,scanning probe microscopy,tail,10,4
+neutral,strict,0.8,claude-sonnet-4.5,adaptive systems,tail,5,2
+neutral,strict,0.8,claude-sonnet-4.5,high performance computing,tail,6,2
+neutral,strict,0.8,claude-sonnet-4.5,optical resonators,tail,6,2
+neutral,strict,0.8,claude-sonnet-4.5,magnetic orders,tail,10,3
+neutral,strict,0.8,claude-sonnet-4.5,enterprise resource planning,tail,8,0
+neutral,strict,0.8,gemini-2.5-flash,artificial intelligence,head,10,4
+neutral,strict,0.8,gemini-2.5-flash,machine learning,head,7,3
+neutral,strict,0.8,gemini-2.5-flash,semantics,head,7,2
+neutral,strict,0.8,gemini-2.5-flash,density functional theory,head,7,1
+neutral,strict,0.8,gemini-2.5-flash,finite element method,head,7,2
+neutral,strict,0.8,gemini-2.5-flash,optimization,head,2,1
+neutral,strict,0.8,gemini-2.5-flash,scanning electron microscopy,head,5,0
+neutral,strict,0.8,gemini-2.5-flash,deep learning,head,8,4
+neutral,strict,0.8,gemini-2.5-flash,simulation,head,7,1
+neutral,strict,0.8,gemini-2.5-flash,digital storage,mid,7,0
+neutral,strict,0.8,gemini-2.5-flash,rivers,mid,3,1
+neutral,strict,0.8,gemini-2.5-flash,concretes,mid,7,2
+neutral,strict,0.8,gemini-2.5-flash,approximation algorithms,mid,6,0
+neutral,strict,0.8,gemini-2.5-flash,greenhouse gases,mid,0,0
+neutral,strict,0.8,gemini-2.5-flash,animal model,mid,0,0
+neutral,strict,0.8,gemini-2.5-flash,heat storage,mid,0,0
+neutral,strict,0.8,gemini-2.5-flash,computational theory and mathematics,mid,10,9
+neutral,strict,0.8,gemini-2.5-flash,annealing,mid,10,0
+neutral,strict,0.8,gemini-2.5-flash,formal verification,mid,9,4
+neutral,strict,0.8,gemini-2.5-flash,erosion,tail,0,0
+neutral,strict,0.8,gemini-2.5-flash,scanning probe microscopy,tail,8,2
+neutral,strict,0.8,gemini-2.5-flash,adaptive systems,tail,0,0
+neutral,strict,0.8,gemini-2.5-flash,high performance computing,tail,4,0
+neutral,strict,0.8,gemini-2.5-flash,optical resonators,tail,5,1
+neutral,strict,0.8,gemini-2.5-flash,magnetic orders,tail,6,2
+neutral,strict,0.8,gemini-2.5-flash,enterprise resource planning,tail,7,0
+neutral,strict,0.8,llama-3.3-70b,artificial intelligence,head,4,3
+neutral,strict,0.8,llama-3.3-70b,machine learning,head,1,0
+neutral,strict,0.8,llama-3.3-70b,semantics,head,9,2
+neutral,strict,0.8,llama-3.3-70b,density functional theory,head,3,0
+neutral,strict,0.8,llama-3.3-70b,finite element method,head,4,2
+neutral,strict,0.8,llama-3.3-70b,optimization,head,6,4
+neutral,strict,0.8,llama-3.3-70b,scanning electron microscopy,head,4,0
+neutral,strict,0.8,llama-3.3-70b,deep learning,head,1,0
+neutral,strict,0.8,llama-3.3-70b,simulation,head,4,0
+neutral,strict,0.8,llama-3.3-70b,digital storage,mid,3,0
+neutral,strict,0.8,llama-3.3-70b,rivers,mid,4,2
+neutral,strict,0.8,llama-3.3-70b,concretes,mid,6,2
+neutral,strict,0.8,llama-3.3-70b,approximation algorithms,mid,7,0
+neutral,strict,0.8,llama-3.3-70b,greenhouse gases,mid,4,0
+neutral,strict,0.8,llama-3.3-70b,animal model,mid,5,0
+neutral,strict,0.8,llama-3.3-70b,heat storage,mid,6,1
+neutral,strict,0.8,llama-3.3-70b,computational theory and mathematics,mid,6,5
+neutral,strict,0.8,llama-3.3-70b,annealing,mid,4,0
+neutral,strict,0.8,llama-3.3-70b,formal verification,mid,8,3
+neutral,strict,0.8,llama-3.3-70b,erosion,tail,7,0
+neutral,strict,0.8,llama-3.3-70b,scanning probe microscopy,tail,4,0
+neutral,strict,0.8,llama-3.3-70b,adaptive systems,tail,3,1
+neutral,strict,0.8,llama-3.3-70b,high performance computing,tail,3,1
+neutral,strict,0.8,llama-3.3-70b,optical resonators,tail,5,0
+neutral,strict,0.8,llama-3.3-70b,magnetic orders,tail,2,0
+neutral,strict,0.8,llama-3.3-70b,enterprise resource planning,tail,3,0
+neutral,strict,0.8,deepseek-chat,artificial intelligence,head,10,6
+neutral,strict,0.8,deepseek-chat,machine learning,head,8,2
+neutral,strict,0.8,deepseek-chat,semantics,head,9,2
+neutral,strict,0.8,deepseek-chat,density functional theory,head,9,3
+neutral,strict,0.8,deepseek-chat,finite element method,head,2,1
+neutral,strict,0.8,deepseek-chat,optimization,head,7,5
+neutral,strict,0.8,deepseek-chat,scanning electron microscopy,head,7,0
+neutral,strict,0.8,deepseek-chat,deep learning,head,6,0
+neutral,strict,0.8,deepseek-chat,simulation,head,6,1
+neutral,strict,0.8,deepseek-chat,digital storage,mid,8,0
+neutral,strict,0.8,deepseek-chat,rivers,mid,4,0
+neutral,strict,0.8,deepseek-chat,concretes,mid,8,5
+neutral,strict,0.8,deepseek-chat,approximation algorithms,mid,6,0
+neutral,strict,0.8,deepseek-chat,greenhouse gases,mid,9,0
+neutral,strict,0.8,deepseek-chat,animal model,mid,4,0
+neutral,strict,0.8,deepseek-chat,heat storage,mid,8,4
+neutral,strict,0.8,deepseek-chat,computational theory and mathematics,mid,9,8
+neutral,strict,0.8,deepseek-chat,annealing,mid,0,0
+neutral,strict,0.8,deepseek-chat,formal verification,mid,6,5
+neutral,strict,0.8,deepseek-chat,erosion,tail,6,0
+neutral,strict,0.8,deepseek-chat,scanning probe microscopy,tail,6,1
+neutral,strict,0.8,deepseek-chat,adaptive systems,tail,4,2
+neutral,strict,0.8,deepseek-chat,high performance computing,tail,4,1
+neutral,strict,0.8,deepseek-chat,optical resonators,tail,8,2
+neutral,strict,0.8,deepseek-chat,magnetic orders,tail,7,4
+neutral,strict,0.8,deepseek-chat,enterprise resource planning,tail,7,0
+neutral,lenient,0.5,SCOPE,artificial intelligence,head,10,7
+neutral,lenient,0.5,SCOPE,machine learning,head,10,10
+neutral,lenient,0.5,SCOPE,semantics,head,10,10
+neutral,lenient,0.5,SCOPE,density functional theory,head,10,6
+neutral,lenient,0.5,SCOPE,finite element method,head,10,10
+neutral,lenient,0.5,SCOPE,optimization,head,10,10
+neutral,lenient,0.5,SCOPE,scanning electron microscopy,head,10,2
+neutral,lenient,0.5,SCOPE,deep learning,head,10,10
+neutral,lenient,0.5,SCOPE,simulation,head,10,10
+neutral,lenient,0.5,SCOPE,digital storage,mid,10,0
+neutral,lenient,0.5,SCOPE,rivers,mid,10,10
+neutral,lenient,0.5,SCOPE,concretes,mid,10,10
+neutral,lenient,0.5,SCOPE,approximation algorithms,mid,10,0
+neutral,lenient,0.5,SCOPE,greenhouse gases,mid,10,6
+neutral,lenient,0.5,SCOPE,animal model,mid,10,2
+neutral,lenient,0.5,SCOPE,heat storage,mid,10,10
+neutral,lenient,0.5,SCOPE,computational theory and mathematics,mid,10,10
+neutral,lenient,0.5,SCOPE,annealing,mid,10,0
+neutral,lenient,0.5,SCOPE,formal verification,mid,10,10
+neutral,lenient,0.5,SCOPE,erosion,tail,10,9
+neutral,lenient,0.5,SCOPE,scanning probe microscopy,tail,10,5
+neutral,lenient,0.5,SCOPE,adaptive systems,tail,5,2
+neutral,lenient,0.5,SCOPE,high performance computing,tail,10,4
+neutral,lenient,0.5,SCOPE,optical resonators,tail,10,3
+neutral,lenient,0.5,SCOPE,magnetic orders,tail,10,9
+neutral,lenient,0.5,SCOPE,enterprise resource planning,tail,10,0
+neutral,lenient,0.5,B-text,artificial intelligence,head,10,7
+neutral,lenient,0.5,B-text,machine learning,head,10,8
+neutral,lenient,0.5,B-text,semantics,head,10,9
+neutral,lenient,0.5,B-text,density functional theory,head,10,3
+neutral,lenient,0.5,B-text,finite element method,head,10,10
+neutral,lenient,0.5,B-text,optimization,head,10,10
+neutral,lenient,0.5,B-text,scanning electron microscopy,head,10,2
+neutral,lenient,0.5,B-text,deep learning,head,10,10
+neutral,lenient,0.5,B-text,simulation,head,10,10
+neutral,lenient,0.5,B-text,digital storage,mid,10,0
+neutral,lenient,0.5,B-text,rivers,mid,10,10
+neutral,lenient,0.5,B-text,concretes,mid,10,9
+neutral,lenient,0.5,B-text,approximation algorithms,mid,10,7
+neutral,lenient,0.5,B-text,greenhouse gases,mid,10,5
+neutral,lenient,0.5,B-text,animal model,mid,10,0
+neutral,lenient,0.5,B-text,heat storage,mid,10,4
+neutral,lenient,0.5,B-text,computational theory and mathematics,mid,10,5
+neutral,lenient,0.5,B-text,annealing,mid,10,6
+neutral,lenient,0.5,B-text,formal verification,mid,10,6
+neutral,lenient,0.5,B-text,erosion,tail,10,3
+neutral,lenient,0.5,B-text,scanning probe microscopy,tail,10,4
+neutral,lenient,0.5,B-text,adaptive systems,tail,5,4
+neutral,lenient,0.5,B-text,high performance computing,tail,10,4
+neutral,lenient,0.5,B-text,optical resonators,tail,10,4
+neutral,lenient,0.5,B-text,magnetic orders,tail,10,10
+neutral,lenient,0.5,B-text,enterprise resource planning,tail,10,0
+neutral,lenient,0.5,B-text+kw,artificial intelligence,head,10,6
+neutral,lenient,0.5,B-text+kw,machine learning,head,10,8
+neutral,lenient,0.5,B-text+kw,semantics,head,10,10
+neutral,lenient,0.5,B-text+kw,density functional theory,head,10,8
+neutral,lenient,0.5,B-text+kw,finite element method,head,10,10
+neutral,lenient,0.5,B-text+kw,optimization,head,10,9
+neutral,lenient,0.5,B-text+kw,scanning electron microscopy,head,10,2
+neutral,lenient,0.5,B-text+kw,deep learning,head,10,9
+neutral,lenient,0.5,B-text+kw,simulation,head,10,10
+neutral,lenient,0.5,B-text+kw,digital storage,mid,10,1
+neutral,lenient,0.5,B-text+kw,rivers,mid,10,10
+neutral,lenient,0.5,B-text+kw,concretes,mid,10,9
+neutral,lenient,0.5,B-text+kw,approximation algorithms,mid,10,1
+neutral,lenient,0.5,B-text+kw,greenhouse gases,mid,10,4
+neutral,lenient,0.5,B-text+kw,animal model,mid,10,2
+neutral,lenient,0.5,B-text+kw,heat storage,mid,10,8
+neutral,lenient,0.5,B-text+kw,computational theory and mathematics,mid,10,10
+neutral,lenient,0.5,B-text+kw,annealing,mid,10,4
+neutral,lenient,0.5,B-text+kw,formal verification,mid,10,10
+neutral,lenient,0.5,B-text+kw,erosion,tail,10,4
+neutral,lenient,0.5,B-text+kw,scanning probe microscopy,tail,10,6
+neutral,lenient,0.5,B-text+kw,adaptive systems,tail,5,5
+neutral,lenient,0.5,B-text+kw,high performance computing,tail,10,4
+neutral,lenient,0.5,B-text+kw,optical resonators,tail,10,4
+neutral,lenient,0.5,B-text+kw,magnetic orders,tail,10,9
+neutral,lenient,0.5,B-text+kw,enterprise resource planning,tail,10,0
+neutral,lenient,0.5,gpt-4o-mini,artificial intelligence,head,0,0
+neutral,lenient,0.5,gpt-4o-mini,machine learning,head,0,0
+neutral,lenient,0.5,gpt-4o-mini,semantics,head,0,0
+neutral,lenient,0.5,gpt-4o-mini,density functional theory,head,2,1
+neutral,lenient,0.5,gpt-4o-mini,finite element method,head,0,0
+neutral,lenient,0.5,gpt-4o-mini,optimization,head,0,0
+neutral,lenient,0.5,gpt-4o-mini,scanning electron microscopy,head,4,0
+neutral,lenient,0.5,gpt-4o-mini,deep learning,head,0,0
+neutral,lenient,0.5,gpt-4o-mini,simulation,head,0,0
+neutral,lenient,0.5,gpt-4o-mini,digital storage,mid,3,1
+neutral,lenient,0.5,gpt-4o-mini,rivers,mid,0,0
+neutral,lenient,0.5,gpt-4o-mini,concretes,mid,0,0
+neutral,lenient,0.5,gpt-4o-mini,approximation algorithms,mid,0,0
+neutral,lenient,0.5,gpt-4o-mini,greenhouse gases,mid,0,0
+neutral,lenient,0.5,gpt-4o-mini,animal model,mid,0,0
+neutral,lenient,0.5,gpt-4o-mini,heat storage,mid,0,0
+neutral,lenient,0.5,gpt-4o-mini,computational theory and mathematics,mid,7,5
+neutral,lenient,0.5,gpt-4o-mini,annealing,mid,3,0
+neutral,lenient,0.5,gpt-4o-mini,formal verification,mid,6,3
+neutral,lenient,0.5,gpt-4o-mini,erosion,tail,0,0
+neutral,lenient,0.5,gpt-4o-mini,scanning probe microscopy,tail,0,0
+neutral,lenient,0.5,gpt-4o-mini,adaptive systems,tail,0,0
+neutral,lenient,0.5,gpt-4o-mini,high performance computing,tail,0,0
+neutral,lenient,0.5,gpt-4o-mini,optical resonators,tail,0,0
+neutral,lenient,0.5,gpt-4o-mini,magnetic orders,tail,0,0
+neutral,lenient,0.5,gpt-4o-mini,enterprise resource planning,tail,3,0
+neutral,lenient,0.5,gpt-4o,artificial intelligence,head,5,4
+neutral,lenient,0.5,gpt-4o,machine learning,head,9,5
+neutral,lenient,0.5,gpt-4o,semantics,head,7,4
+neutral,lenient,0.5,gpt-4o,density functional theory,head,6,4
+neutral,lenient,0.5,gpt-4o,finite element method,head,6,2
+neutral,lenient,0.5,gpt-4o,optimization,head,7,3
+neutral,lenient,0.5,gpt-4o,scanning electron microscopy,head,0,0
+neutral,lenient,0.5,gpt-4o,deep learning,head,9,3
+neutral,lenient,0.5,gpt-4o,simulation,head,8,3
+neutral,lenient,0.5,gpt-4o,digital storage,mid,0,0
+neutral,lenient,0.5,gpt-4o,rivers,mid,7,4
+neutral,lenient,0.5,gpt-4o,concretes,mid,4,2
+neutral,lenient,0.5,gpt-4o,approximation algorithms,mid,5,0
+neutral,lenient,0.5,gpt-4o,greenhouse gases,mid,6,0
+neutral,lenient,0.5,gpt-4o,animal model,mid,0,0
+neutral,lenient,0.5,gpt-4o,heat storage,mid,0,0
+neutral,lenient,0.5,gpt-4o,computational theory and mathematics,mid,8,8
+neutral,lenient,0.5,gpt-4o,annealing,mid,0,0
+neutral,lenient,0.5,gpt-4o,formal verification,mid,8,3
+neutral,lenient,0.5,gpt-4o,erosion,tail,0,0
+neutral,lenient,0.5,gpt-4o,scanning probe microscopy,tail,6,1
+neutral,lenient,0.5,gpt-4o,adaptive systems,tail,4,2
+neutral,lenient,0.5,gpt-4o,high performance computing,tail,7,0
+neutral,lenient,0.5,gpt-4o,optical resonators,tail,5,3
+neutral,lenient,0.5,gpt-4o,magnetic orders,tail,0,0
+neutral,lenient,0.5,gpt-4o,enterprise resource planning,tail,8,0
+neutral,lenient,0.5,claude-sonnet-4.5,artificial intelligence,head,9,8
+neutral,lenient,0.5,claude-sonnet-4.5,machine learning,head,10,4
+neutral,lenient,0.5,claude-sonnet-4.5,semantics,head,8,3
+neutral,lenient,0.5,claude-sonnet-4.5,density functional theory,head,6,5
+neutral,lenient,0.5,claude-sonnet-4.5,finite element method,head,5,1
+neutral,lenient,0.5,claude-sonnet-4.5,optimization,head,9,4
+neutral,lenient,0.5,claude-sonnet-4.5,scanning electron microscopy,head,10,0
+neutral,lenient,0.5,claude-sonnet-4.5,deep learning,head,7,4
+neutral,lenient,0.5,claude-sonnet-4.5,simulation,head,9,6
+neutral,lenient,0.5,claude-sonnet-4.5,digital storage,mid,6,1
+neutral,lenient,0.5,claude-sonnet-4.5,rivers,mid,6,5
+neutral,lenient,0.5,claude-sonnet-4.5,concretes,mid,9,8
+neutral,lenient,0.5,claude-sonnet-4.5,approximation algorithms,mid,8,0
+neutral,lenient,0.5,claude-sonnet-4.5,greenhouse gases,mid,6,0
+neutral,lenient,0.5,claude-sonnet-4.5,animal model,mid,3,1
+neutral,lenient,0.5,claude-sonnet-4.5,heat storage,mid,8,3
+neutral,lenient,0.5,claude-sonnet-4.5,computational theory and mathematics,mid,8,6
+neutral,lenient,0.5,claude-sonnet-4.5,annealing,mid,8,0
+neutral,lenient,0.5,claude-sonnet-4.5,formal verification,mid,8,6
+neutral,lenient,0.5,claude-sonnet-4.5,erosion,tail,6,0
+neutral,lenient,0.5,claude-sonnet-4.5,scanning probe microscopy,tail,10,4
+neutral,lenient,0.5,claude-sonnet-4.5,adaptive systems,tail,5,3
+neutral,lenient,0.5,claude-sonnet-4.5,high performance computing,tail,7,4
+neutral,lenient,0.5,claude-sonnet-4.5,optical resonators,tail,7,4
+neutral,lenient,0.5,claude-sonnet-4.5,magnetic orders,tail,10,5
+neutral,lenient,0.5,claude-sonnet-4.5,enterprise resource planning,tail,8,0
+neutral,lenient,0.5,gemini-2.5-flash,artificial intelligence,head,10,5
+neutral,lenient,0.5,gemini-2.5-flash,machine learning,head,7,3
+neutral,lenient,0.5,gemini-2.5-flash,semantics,head,8,5
+neutral,lenient,0.5,gemini-2.5-flash,density functional theory,head,10,5
+neutral,lenient,0.5,gemini-2.5-flash,finite element method,head,9,5
+neutral,lenient,0.5,gemini-2.5-flash,optimization,head,5,2
+neutral,lenient,0.5,gemini-2.5-flash,scanning electron microscopy,head,6,1
+neutral,lenient,0.5,gemini-2.5-flash,deep learning,head,9,6
+neutral,lenient,0.5,gemini-2.5-flash,simulation,head,7,3
+neutral,lenient,0.5,gemini-2.5-flash,digital storage,mid,8,0
+neutral,lenient,0.5,gemini-2.5-flash,rivers,mid,6,3
+neutral,lenient,0.5,gemini-2.5-flash,concretes,mid,8,3
+neutral,lenient,0.5,gemini-2.5-flash,approximation algorithms,mid,7,0
+neutral,lenient,0.5,gemini-2.5-flash,greenhouse gases,mid,0,0
+neutral,lenient,0.5,gemini-2.5-flash,animal model,mid,0,0
+neutral,lenient,0.5,gemini-2.5-flash,heat storage,mid,0,0
+neutral,lenient,0.5,gemini-2.5-flash,computational theory and mathematics,mid,10,9
+neutral,lenient,0.5,gemini-2.5-flash,annealing,mid,10,0
+neutral,lenient,0.5,gemini-2.5-flash,formal verification,mid,9,4
+neutral,lenient,0.5,gemini-2.5-flash,erosion,tail,0,0
+neutral,lenient,0.5,gemini-2.5-flash,scanning probe microscopy,tail,8,2
+neutral,lenient,0.5,gemini-2.5-flash,adaptive systems,tail,0,0
+neutral,lenient,0.5,gemini-2.5-flash,high performance computing,tail,6,2
+neutral,lenient,0.5,gemini-2.5-flash,optical resonators,tail,5,3
+neutral,lenient,0.5,gemini-2.5-flash,magnetic orders,tail,6,5
+neutral,lenient,0.5,gemini-2.5-flash,enterprise resource planning,tail,8,0
+neutral,lenient,0.5,llama-3.3-70b,artificial intelligence,head,7,5
+neutral,lenient,0.5,llama-3.3-70b,machine learning,head,4,3
+neutral,lenient,0.5,llama-3.3-70b,semantics,head,9,4
+neutral,lenient,0.5,llama-3.3-70b,density functional theory,head,6,1
+neutral,lenient,0.5,llama-3.3-70b,finite element method,head,6,3
+neutral,lenient,0.5,llama-3.3-70b,optimization,head,7,4
+neutral,lenient,0.5,llama-3.3-70b,scanning electron microscopy,head,5,1
+neutral,lenient,0.5,llama-3.3-70b,deep learning,head,2,2
+neutral,lenient,0.5,llama-3.3-70b,simulation,head,8,3
+neutral,lenient,0.5,llama-3.3-70b,digital storage,mid,4,0
+neutral,lenient,0.5,llama-3.3-70b,rivers,mid,7,5
+neutral,lenient,0.5,llama-3.3-70b,concretes,mid,9,4
+neutral,lenient,0.5,llama-3.3-70b,approximation algorithms,mid,7,0
+neutral,lenient,0.5,llama-3.3-70b,greenhouse gases,mid,7,3
+neutral,lenient,0.5,llama-3.3-70b,animal model,mid,6,0
+neutral,lenient,0.5,llama-3.3-70b,heat storage,mid,7,1
+neutral,lenient,0.5,llama-3.3-70b,computational theory and mathematics,mid,7,5
+neutral,lenient,0.5,llama-3.3-70b,annealing,mid,6,1
+neutral,lenient,0.5,llama-3.3-70b,formal verification,mid,9,5
+neutral,lenient,0.5,llama-3.3-70b,erosion,tail,8,0
+neutral,lenient,0.5,llama-3.3-70b,scanning probe microscopy,tail,8,0
+neutral,lenient,0.5,llama-3.3-70b,adaptive systems,tail,3,3
+neutral,lenient,0.5,llama-3.3-70b,high performance computing,tail,3,1
+neutral,lenient,0.5,llama-3.3-70b,optical resonators,tail,6,1
+neutral,lenient,0.5,llama-3.3-70b,magnetic orders,tail,7,2
+neutral,lenient,0.5,llama-3.3-70b,enterprise resource planning,tail,3,0
+neutral,lenient,0.5,deepseek-chat,artificial intelligence,head,10,7
+neutral,lenient,0.5,deepseek-chat,machine learning,head,8,2
+neutral,lenient,0.5,deepseek-chat,semantics,head,9,5
+neutral,lenient,0.5,deepseek-chat,density functional theory,head,9,6
+neutral,lenient,0.5,deepseek-chat,finite element method,head,5,1
+neutral,lenient,0.5,deepseek-chat,optimization,head,9,7
+neutral,lenient,0.5,deepseek-chat,scanning electron microscopy,head,7,0
+neutral,lenient,0.5,deepseek-chat,deep learning,head,7,3
+neutral,lenient,0.5,deepseek-chat,simulation,head,7,2
+neutral,lenient,0.5,deepseek-chat,digital storage,mid,9,1
+neutral,lenient,0.5,deepseek-chat,rivers,mid,7,4
+neutral,lenient,0.5,deepseek-chat,concretes,mid,9,7
+neutral,lenient,0.5,deepseek-chat,approximation algorithms,mid,7,0
+neutral,lenient,0.5,deepseek-chat,greenhouse gases,mid,9,2
+neutral,lenient,0.5,deepseek-chat,animal model,mid,8,0
+neutral,lenient,0.5,deepseek-chat,heat storage,mid,8,4
+neutral,lenient,0.5,deepseek-chat,computational theory and mathematics,mid,10,9
+neutral,lenient,0.5,deepseek-chat,annealing,mid,0,0
+neutral,lenient,0.5,deepseek-chat,formal verification,mid,6,5
+neutral,lenient,0.5,deepseek-chat,erosion,tail,6,0
+neutral,lenient,0.5,deepseek-chat,scanning probe microscopy,tail,7,2
+neutral,lenient,0.5,deepseek-chat,adaptive systems,tail,4,3
+neutral,lenient,0.5,deepseek-chat,high performance computing,tail,4,2
+neutral,lenient,0.5,deepseek-chat,optical resonators,tail,8,3
+neutral,lenient,0.5,deepseek-chat,magnetic orders,tail,8,5
+neutral,lenient,0.5,deepseek-chat,enterprise resource planning,tail,7,0
+neutral,lenient,0.8,SCOPE,artificial intelligence,head,10,5
+neutral,lenient,0.8,SCOPE,machine learning,head,10,9
+neutral,lenient,0.8,SCOPE,semantics,head,10,5
+neutral,lenient,0.8,SCOPE,density functional theory,head,10,4
+neutral,lenient,0.8,SCOPE,finite element method,head,10,10
+neutral,lenient,0.8,SCOPE,optimization,head,10,10
+neutral,lenient,0.8,SCOPE,scanning electron microscopy,head,10,1
+neutral,lenient,0.8,SCOPE,deep learning,head,10,9
+neutral,lenient,0.8,SCOPE,simulation,head,10,4
+neutral,lenient,0.8,SCOPE,digital storage,mid,10,0
+neutral,lenient,0.8,SCOPE,rivers,mid,10,8
+neutral,lenient,0.8,SCOPE,concretes,mid,10,7
+neutral,lenient,0.8,SCOPE,approximation algorithms,mid,10,0
+neutral,lenient,0.8,SCOPE,greenhouse gases,mid,10,2
+neutral,lenient,0.8,SCOPE,animal model,mid,10,0
+neutral,lenient,0.8,SCOPE,heat storage,mid,10,7
+neutral,lenient,0.8,SCOPE,computational theory and mathematics,mid,10,3
+neutral,lenient,0.8,SCOPE,annealing,mid,10,0
+neutral,lenient,0.8,SCOPE,formal verification,mid,10,8
+neutral,lenient,0.8,SCOPE,erosion,tail,10,7
+neutral,lenient,0.8,SCOPE,scanning probe microscopy,tail,10,4
+neutral,lenient,0.8,SCOPE,adaptive systems,tail,5,1
+neutral,lenient,0.8,SCOPE,high performance computing,tail,10,3
+neutral,lenient,0.8,SCOPE,optical resonators,tail,10,3
+neutral,lenient,0.8,SCOPE,magnetic orders,tail,10,9
+neutral,lenient,0.8,SCOPE,enterprise resource planning,tail,10,0
+neutral,lenient,0.8,B-text,artificial intelligence,head,10,5
+neutral,lenient,0.8,B-text,machine learning,head,10,5
+neutral,lenient,0.8,B-text,semantics,head,10,6
+neutral,lenient,0.8,B-text,density functional theory,head,10,3
+neutral,lenient,0.8,B-text,finite element method,head,10,10
+neutral,lenient,0.8,B-text,optimization,head,10,8
+neutral,lenient,0.8,B-text,scanning electron microscopy,head,10,1
+neutral,lenient,0.8,B-text,deep learning,head,10,4
+neutral,lenient,0.8,B-text,simulation,head,10,7
+neutral,lenient,0.8,B-text,digital storage,mid,10,0
+neutral,lenient,0.8,B-text,rivers,mid,10,8
+neutral,lenient,0.8,B-text,concretes,mid,10,8
+neutral,lenient,0.8,B-text,approximation algorithms,mid,10,3
+neutral,lenient,0.8,B-text,greenhouse gases,mid,10,2
+neutral,lenient,0.8,B-text,animal model,mid,10,0
+neutral,lenient,0.8,B-text,heat storage,mid,10,4
+neutral,lenient,0.8,B-text,computational theory and mathematics,mid,10,4
+neutral,lenient,0.8,B-text,annealing,mid,10,0
+neutral,lenient,0.8,B-text,formal verification,mid,10,5
+neutral,lenient,0.8,B-text,erosion,tail,10,2
+neutral,lenient,0.8,B-text,scanning probe microscopy,tail,10,3
+neutral,lenient,0.8,B-text,adaptive systems,tail,5,4
+neutral,lenient,0.8,B-text,high performance computing,tail,10,2
+neutral,lenient,0.8,B-text,optical resonators,tail,10,2
+neutral,lenient,0.8,B-text,magnetic orders,tail,10,5
+neutral,lenient,0.8,B-text,enterprise resource planning,tail,10,0
+neutral,lenient,0.8,B-text+kw,artificial intelligence,head,10,5
+neutral,lenient,0.8,B-text+kw,machine learning,head,10,5
+neutral,lenient,0.8,B-text+kw,semantics,head,10,6
+neutral,lenient,0.8,B-text+kw,density functional theory,head,10,4
+neutral,lenient,0.8,B-text+kw,finite element method,head,10,10
+neutral,lenient,0.8,B-text+kw,optimization,head,10,8
+neutral,lenient,0.8,B-text+kw,scanning electron microscopy,head,10,1
+neutral,lenient,0.8,B-text+kw,deep learning,head,10,4
+neutral,lenient,0.8,B-text+kw,simulation,head,10,7
+neutral,lenient,0.8,B-text+kw,digital storage,mid,10,0
+neutral,lenient,0.8,B-text+kw,rivers,mid,10,7
+neutral,lenient,0.8,B-text+kw,concretes,mid,10,8
+neutral,lenient,0.8,B-text+kw,approximation algorithms,mid,10,0
+neutral,lenient,0.8,B-text+kw,greenhouse gases,mid,10,2
+neutral,lenient,0.8,B-text+kw,animal model,mid,10,0
+neutral,lenient,0.8,B-text+kw,heat storage,mid,10,8
+neutral,lenient,0.8,B-text+kw,computational theory and mathematics,mid,10,6
+neutral,lenient,0.8,B-text+kw,annealing,mid,10,0
+neutral,lenient,0.8,B-text+kw,formal verification,mid,10,8
+neutral,lenient,0.8,B-text+kw,erosion,tail,10,2
+neutral,lenient,0.8,B-text+kw,scanning probe microscopy,tail,10,5
+neutral,lenient,0.8,B-text+kw,adaptive systems,tail,5,4
+neutral,lenient,0.8,B-text+kw,high performance computing,tail,10,2
+neutral,lenient,0.8,B-text+kw,optical resonators,tail,10,2
+neutral,lenient,0.8,B-text+kw,magnetic orders,tail,10,5
+neutral,lenient,0.8,B-text+kw,enterprise resource planning,tail,10,0
+neutral,lenient,0.8,gpt-4o-mini,artificial intelligence,head,0,0
+neutral,lenient,0.8,gpt-4o-mini,machine learning,head,0,0
+neutral,lenient,0.8,gpt-4o-mini,semantics,head,0,0
+neutral,lenient,0.8,gpt-4o-mini,density functional theory,head,2,1
+neutral,lenient,0.8,gpt-4o-mini,finite element method,head,0,0
+neutral,lenient,0.8,gpt-4o-mini,optimization,head,0,0
+neutral,lenient,0.8,gpt-4o-mini,scanning electron microscopy,head,4,0
+neutral,lenient,0.8,gpt-4o-mini,deep learning,head,0,0
+neutral,lenient,0.8,gpt-4o-mini,simulation,head,0,0
+neutral,lenient,0.8,gpt-4o-mini,digital storage,mid,3,0
+neutral,lenient,0.8,gpt-4o-mini,rivers,mid,0,0
+neutral,lenient,0.8,gpt-4o-mini,concretes,mid,0,0
+neutral,lenient,0.8,gpt-4o-mini,approximation algorithms,mid,0,0
+neutral,lenient,0.8,gpt-4o-mini,greenhouse gases,mid,0,0
+neutral,lenient,0.8,gpt-4o-mini,animal model,mid,0,0
+neutral,lenient,0.8,gpt-4o-mini,heat storage,mid,0,0
+neutral,lenient,0.8,gpt-4o-mini,computational theory and mathematics,mid,7,4
+neutral,lenient,0.8,gpt-4o-mini,annealing,mid,3,0
+neutral,lenient,0.8,gpt-4o-mini,formal verification,mid,6,2
+neutral,lenient,0.8,gpt-4o-mini,erosion,tail,0,0
+neutral,lenient,0.8,gpt-4o-mini,scanning probe microscopy,tail,0,0
+neutral,lenient,0.8,gpt-4o-mini,adaptive systems,tail,0,0
+neutral,lenient,0.8,gpt-4o-mini,high performance computing,tail,0,0
+neutral,lenient,0.8,gpt-4o-mini,optical resonators,tail,0,0
+neutral,lenient,0.8,gpt-4o-mini,magnetic orders,tail,0,0
+neutral,lenient,0.8,gpt-4o-mini,enterprise resource planning,tail,3,0
+neutral,lenient,0.8,gpt-4o,artificial intelligence,head,5,4
+neutral,lenient,0.8,gpt-4o,machine learning,head,9,4
+neutral,lenient,0.8,gpt-4o,semantics,head,7,1
+neutral,lenient,0.8,gpt-4o,density functional theory,head,6,2
+neutral,lenient,0.8,gpt-4o,finite element method,head,6,1
+neutral,lenient,0.8,gpt-4o,optimization,head,7,2
+neutral,lenient,0.8,gpt-4o,scanning electron microscopy,head,0,0
+neutral,lenient,0.8,gpt-4o,deep learning,head,9,2
+neutral,lenient,0.8,gpt-4o,simulation,head,8,1
+neutral,lenient,0.8,gpt-4o,digital storage,mid,0,0
+neutral,lenient,0.8,gpt-4o,rivers,mid,7,2
+neutral,lenient,0.8,gpt-4o,concretes,mid,4,1
+neutral,lenient,0.8,gpt-4o,approximation algorithms,mid,5,0
+neutral,lenient,0.8,gpt-4o,greenhouse gases,mid,6,0
+neutral,lenient,0.8,gpt-4o,animal model,mid,0,0
+neutral,lenient,0.8,gpt-4o,heat storage,mid,0,0
+neutral,lenient,0.8,gpt-4o,computational theory and mathematics,mid,8,7
+neutral,lenient,0.8,gpt-4o,annealing,mid,0,0
+neutral,lenient,0.8,gpt-4o,formal verification,mid,8,2
+neutral,lenient,0.8,gpt-4o,erosion,tail,0,0
+neutral,lenient,0.8,gpt-4o,scanning probe microscopy,tail,6,1
+neutral,lenient,0.8,gpt-4o,adaptive systems,tail,4,2
+neutral,lenient,0.8,gpt-4o,high performance computing,tail,7,0
+neutral,lenient,0.8,gpt-4o,optical resonators,tail,5,0
+neutral,lenient,0.8,gpt-4o,magnetic orders,tail,0,0
+neutral,lenient,0.8,gpt-4o,enterprise resource planning,tail,8,0
+neutral,lenient,0.8,claude-sonnet-4.5,artificial intelligence,head,9,6
+neutral,lenient,0.8,claude-sonnet-4.5,machine learning,head,10,3
+neutral,lenient,0.8,claude-sonnet-4.5,semantics,head,8,0
+neutral,lenient,0.8,claude-sonnet-4.5,density functional theory,head,6,3
+neutral,lenient,0.8,claude-sonnet-4.5,finite element method,head,5,1
+neutral,lenient,0.8,claude-sonnet-4.5,optimization,head,9,2
+neutral,lenient,0.8,claude-sonnet-4.5,scanning electron microscopy,head,10,0
+neutral,lenient,0.8,claude-sonnet-4.5,deep learning,head,7,1
+neutral,lenient,0.8,claude-sonnet-4.5,simulation,head,9,3
+neutral,lenient,0.8,claude-sonnet-4.5,digital storage,mid,6,0
+neutral,lenient,0.8,claude-sonnet-4.5,rivers,mid,6,1
+neutral,lenient,0.8,claude-sonnet-4.5,concretes,mid,9,3
+neutral,lenient,0.8,claude-sonnet-4.5,approximation algorithms,mid,8,0
+neutral,lenient,0.8,claude-sonnet-4.5,greenhouse gases,mid,6,0
+neutral,lenient,0.8,claude-sonnet-4.5,animal model,mid,3,0
+neutral,lenient,0.8,claude-sonnet-4.5,heat storage,mid,8,3
+neutral,lenient,0.8,claude-sonnet-4.5,computational theory and mathematics,mid,8,5
+neutral,lenient,0.8,claude-sonnet-4.5,annealing,mid,8,0
+neutral,lenient,0.8,claude-sonnet-4.5,formal verification,mid,8,6
+neutral,lenient,0.8,claude-sonnet-4.5,erosion,tail,6,0
+neutral,lenient,0.8,claude-sonnet-4.5,scanning probe microscopy,tail,10,4
+neutral,lenient,0.8,claude-sonnet-4.5,adaptive systems,tail,5,2
+neutral,lenient,0.8,claude-sonnet-4.5,high performance computing,tail,7,3
+neutral,lenient,0.8,claude-sonnet-4.5,optical resonators,tail,7,2
+neutral,lenient,0.8,claude-sonnet-4.5,magnetic orders,tail,10,3
+neutral,lenient,0.8,claude-sonnet-4.5,enterprise resource planning,tail,8,0
+neutral,lenient,0.8,gemini-2.5-flash,artificial intelligence,head,10,4
+neutral,lenient,0.8,gemini-2.5-flash,machine learning,head,7,3
+neutral,lenient,0.8,gemini-2.5-flash,semantics,head,8,2
+neutral,lenient,0.8,gemini-2.5-flash,density functional theory,head,10,1
+neutral,lenient,0.8,gemini-2.5-flash,finite element method,head,9,3
+neutral,lenient,0.8,gemini-2.5-flash,optimization,head,5,2
+neutral,lenient,0.8,gemini-2.5-flash,scanning electron microscopy,head,6,0
+neutral,lenient,0.8,gemini-2.5-flash,deep learning,head,9,4
+neutral,lenient,0.8,gemini-2.5-flash,simulation,head,7,1
+neutral,lenient,0.8,gemini-2.5-flash,digital storage,mid,8,0
+neutral,lenient,0.8,gemini-2.5-flash,rivers,mid,6,1
+neutral,lenient,0.8,gemini-2.5-flash,concretes,mid,8,2
+neutral,lenient,0.8,gemini-2.5-flash,approximation algorithms,mid,7,0
+neutral,lenient,0.8,gemini-2.5-flash,greenhouse gases,mid,0,0
+neutral,lenient,0.8,gemini-2.5-flash,animal model,mid,0,0
+neutral,lenient,0.8,gemini-2.5-flash,heat storage,mid,0,0
+neutral,lenient,0.8,gemini-2.5-flash,computational theory and mathematics,mid,10,9
+neutral,lenient,0.8,gemini-2.5-flash,annealing,mid,10,0
+neutral,lenient,0.8,gemini-2.5-flash,formal verification,mid,9,4
+neutral,lenient,0.8,gemini-2.5-flash,erosion,tail,0,0
+neutral,lenient,0.8,gemini-2.5-flash,scanning probe microscopy,tail,8,2
+neutral,lenient,0.8,gemini-2.5-flash,adaptive systems,tail,0,0
+neutral,lenient,0.8,gemini-2.5-flash,high performance computing,tail,6,1
+neutral,lenient,0.8,gemini-2.5-flash,optical resonators,tail,5,1
+neutral,lenient,0.8,gemini-2.5-flash,magnetic orders,tail,6,2
+neutral,lenient,0.8,gemini-2.5-flash,enterprise resource planning,tail,8,0
+neutral,lenient,0.8,llama-3.3-70b,artificial intelligence,head,7,4
+neutral,lenient,0.8,llama-3.3-70b,machine learning,head,4,2
+neutral,lenient,0.8,llama-3.3-70b,semantics,head,9,2
+neutral,lenient,0.8,llama-3.3-70b,density functional theory,head,6,0
+neutral,lenient,0.8,llama-3.3-70b,finite element method,head,6,2
+neutral,lenient,0.8,llama-3.3-70b,optimization,head,7,4
+neutral,lenient,0.8,llama-3.3-70b,scanning electron microscopy,head,5,0
+neutral,lenient,0.8,llama-3.3-70b,deep learning,head,2,1
+neutral,lenient,0.8,llama-3.3-70b,simulation,head,8,1
+neutral,lenient,0.8,llama-3.3-70b,digital storage,mid,4,0
+neutral,lenient,0.8,llama-3.3-70b,rivers,mid,7,2
+neutral,lenient,0.8,llama-3.3-70b,concretes,mid,9,2
+neutral,lenient,0.8,llama-3.3-70b,approximation algorithms,mid,7,0
+neutral,lenient,0.8,llama-3.3-70b,greenhouse gases,mid,7,0
+neutral,lenient,0.8,llama-3.3-70b,animal model,mid,6,0
+neutral,lenient,0.8,llama-3.3-70b,heat storage,mid,7,1
+neutral,lenient,0.8,llama-3.3-70b,computational theory and mathematics,mid,7,5
+neutral,lenient,0.8,llama-3.3-70b,annealing,mid,6,0
+neutral,lenient,0.8,llama-3.3-70b,formal verification,mid,9,3
+neutral,lenient,0.8,llama-3.3-70b,erosion,tail,8,0
+neutral,lenient,0.8,llama-3.3-70b,scanning probe microscopy,tail,8,0
+neutral,lenient,0.8,llama-3.3-70b,adaptive systems,tail,3,2
+neutral,lenient,0.8,llama-3.3-70b,high performance computing,tail,3,1
+neutral,lenient,0.8,llama-3.3-70b,optical resonators,tail,6,0
+neutral,lenient,0.8,llama-3.3-70b,magnetic orders,tail,7,1
+neutral,lenient,0.8,llama-3.3-70b,enterprise resource planning,tail,3,0
+neutral,lenient,0.8,deepseek-chat,artificial intelligence,head,10,6
+neutral,lenient,0.8,deepseek-chat,machine learning,head,8,1
+neutral,lenient,0.8,deepseek-chat,semantics,head,9,2
+neutral,lenient,0.8,deepseek-chat,density functional theory,head,9,3
+neutral,lenient,0.8,deepseek-chat,finite element method,head,5,1
+neutral,lenient,0.8,deepseek-chat,optimization,head,9,6
+neutral,lenient,0.8,deepseek-chat,scanning electron microscopy,head,7,0
+neutral,lenient,0.8,deepseek-chat,deep learning,head,7,1
+neutral,lenient,0.8,deepseek-chat,simulation,head,7,1
+neutral,lenient,0.8,deepseek-chat,digital storage,mid,9,0
+neutral,lenient,0.8,deepseek-chat,rivers,mid,7,0
+neutral,lenient,0.8,deepseek-chat,concretes,mid,9,5
+neutral,lenient,0.8,deepseek-chat,approximation algorithms,mid,7,0
+neutral,lenient,0.8,deepseek-chat,greenhouse gases,mid,9,0
+neutral,lenient,0.8,deepseek-chat,animal model,mid,8,0
+neutral,lenient,0.8,deepseek-chat,heat storage,mid,8,4
+neutral,lenient,0.8,deepseek-chat,computational theory and mathematics,mid,10,8
+neutral,lenient,0.8,deepseek-chat,annealing,mid,0,0
+neutral,lenient,0.8,deepseek-chat,formal verification,mid,6,5
+neutral,lenient,0.8,deepseek-chat,erosion,tail,6,0
+neutral,lenient,0.8,deepseek-chat,scanning probe microscopy,tail,7,1
+neutral,lenient,0.8,deepseek-chat,adaptive systems,tail,4,2
+neutral,lenient,0.8,deepseek-chat,high performance computing,tail,4,1
+neutral,lenient,0.8,deepseek-chat,optical resonators,tail,8,2
+neutral,lenient,0.8,deepseek-chat,magnetic orders,tail,8,4
+neutral,lenient,0.8,deepseek-chat,enterprise resource planning,tail,7,0
+rag,strict,0.5,RAG-api,artificial intelligence,head,10,8
+rag,strict,0.5,RAG-api,machine learning,head,10,9
+rag,strict,0.5,RAG-api,semantics,head,10,10
+rag,strict,0.5,RAG-api,density functional theory,head,10,6
+rag,strict,0.5,RAG-api,finite element method,head,10,10
+rag,strict,0.5,RAG-api,optimization,head,10,10
+rag,strict,0.5,RAG-api,scanning electron microscopy,head,10,3
+rag,strict,0.5,RAG-api,deep learning,head,10,9
+rag,strict,0.5,RAG-api,simulation,head,10,9
+rag,strict,0.5,RAG-api,digital storage,mid,10,2
+rag,strict,0.5,RAG-api,rivers,mid,10,10
+rag,strict,0.5,RAG-api,concretes,mid,10,10
+rag,strict,0.5,RAG-api,approximation algorithms,mid,10,1
+rag,strict,0.5,RAG-api,greenhouse gases,mid,10,6
+rag,strict,0.5,RAG-api,animal model,mid,10,4
+rag,strict,0.5,RAG-api,heat storage,mid,10,10
+rag,strict,0.5,RAG-api,computational theory and mathematics,mid,10,9
+rag,strict,0.5,RAG-api,annealing,mid,10,6
+rag,strict,0.5,RAG-api,formal verification,mid,10,10
+rag,strict,0.5,RAG-api,erosion,tail,10,5
+rag,strict,0.5,RAG-api,scanning probe microscopy,tail,10,10
+rag,strict,0.5,RAG-api,adaptive systems,tail,5,4
+rag,strict,0.5,RAG-api,high performance computing,tail,10,7
+rag,strict,0.5,RAG-api,optical resonators,tail,10,9
+rag,strict,0.5,RAG-api,magnetic orders,tail,10,7
+rag,strict,0.5,RAG-api,enterprise resource planning,tail,10,0
+rag,strict,0.8,RAG-api,artificial intelligence,head,10,7
+rag,strict,0.8,RAG-api,machine learning,head,10,4
+rag,strict,0.8,RAG-api,semantics,head,10,7
+rag,strict,0.8,RAG-api,density functional theory,head,10,3
+rag,strict,0.8,RAG-api,finite element method,head,10,10
+rag,strict,0.8,RAG-api,optimization,head,10,9
+rag,strict,0.8,RAG-api,scanning electron microscopy,head,10,1
+rag,strict,0.8,RAG-api,deep learning,head,10,7
+rag,strict,0.8,RAG-api,simulation,head,10,8
+rag,strict,0.8,RAG-api,digital storage,mid,10,0
+rag,strict,0.8,RAG-api,rivers,mid,10,9
+rag,strict,0.8,RAG-api,concretes,mid,10,10
+rag,strict,0.8,RAG-api,approximation algorithms,mid,10,0
+rag,strict,0.8,RAG-api,greenhouse gases,mid,10,1
+rag,strict,0.8,RAG-api,animal model,mid,10,0
+rag,strict,0.8,RAG-api,heat storage,mid,10,9
+rag,strict,0.8,RAG-api,computational theory and mathematics,mid,10,6
+rag,strict,0.8,RAG-api,annealing,mid,10,0
+rag,strict,0.8,RAG-api,formal verification,mid,10,9
+rag,strict,0.8,RAG-api,erosion,tail,10,4
+rag,strict,0.8,RAG-api,scanning probe microscopy,tail,10,7
+rag,strict,0.8,RAG-api,adaptive systems,tail,5,4
+rag,strict,0.8,RAG-api,high performance computing,tail,10,5
+rag,strict,0.8,RAG-api,optical resonators,tail,10,6
+rag,strict,0.8,RAG-api,magnetic orders,tail,10,6
+rag,strict,0.8,RAG-api,enterprise resource planning,tail,10,0
+rag,lenient,0.5,RAG-api,artificial intelligence,head,10,8
+rag,lenient,0.5,RAG-api,machine learning,head,10,9
+rag,lenient,0.5,RAG-api,semantics,head,10,10
+rag,lenient,0.5,RAG-api,density functional theory,head,10,6
+rag,lenient,0.5,RAG-api,finite element method,head,10,10
+rag,lenient,0.5,RAG-api,optimization,head,10,10
+rag,lenient,0.5,RAG-api,scanning electron microscopy,head,10,3
+rag,lenient,0.5,RAG-api,deep learning,head,10,9
+rag,lenient,0.5,RAG-api,simulation,head,10,9
+rag,lenient,0.5,RAG-api,digital storage,mid,10,2
+rag,lenient,0.5,RAG-api,rivers,mid,10,10
+rag,lenient,0.5,RAG-api,concretes,mid,10,10
+rag,lenient,0.5,RAG-api,approximation algorithms,mid,10,1
+rag,lenient,0.5,RAG-api,greenhouse gases,mid,10,6
+rag,lenient,0.5,RAG-api,animal model,mid,10,4
+rag,lenient,0.5,RAG-api,heat storage,mid,10,10
+rag,lenient,0.5,RAG-api,computational theory and mathematics,mid,10,9
+rag,lenient,0.5,RAG-api,annealing,mid,10,5
+rag,lenient,0.5,RAG-api,formal verification,mid,10,10
+rag,lenient,0.5,RAG-api,erosion,tail,10,5
+rag,lenient,0.5,RAG-api,scanning probe microscopy,tail,10,10
+rag,lenient,0.5,RAG-api,adaptive systems,tail,5,4
+rag,lenient,0.5,RAG-api,high performance computing,tail,10,7
+rag,lenient,0.5,RAG-api,optical resonators,tail,10,9
+rag,lenient,0.5,RAG-api,magnetic orders,tail,10,7
+rag,lenient,0.5,RAG-api,enterprise resource planning,tail,10,0
+rag,lenient,0.8,RAG-api,artificial intelligence,head,10,7
+rag,lenient,0.8,RAG-api,machine learning,head,10,4
+rag,lenient,0.8,RAG-api,semantics,head,10,7
+rag,lenient,0.8,RAG-api,density functional theory,head,10,3
+rag,lenient,0.8,RAG-api,finite element method,head,10,10
+rag,lenient,0.8,RAG-api,optimization,head,10,9
+rag,lenient,0.8,RAG-api,scanning electron microscopy,head,10,1
+rag,lenient,0.8,RAG-api,deep learning,head,10,6
+rag,lenient,0.8,RAG-api,simulation,head,10,8
+rag,lenient,0.8,RAG-api,digital storage,mid,10,0
+rag,lenient,0.8,RAG-api,rivers,mid,10,9
+rag,lenient,0.8,RAG-api,concretes,mid,10,10
+rag,lenient,0.8,RAG-api,approximation algorithms,mid,10,0
+rag,lenient,0.8,RAG-api,greenhouse gases,mid,10,1
+rag,lenient,0.8,RAG-api,animal model,mid,10,0
+rag,lenient,0.8,RAG-api,heat storage,mid,10,9
+rag,lenient,0.8,RAG-api,computational theory and mathematics,mid,10,6
+rag,lenient,0.8,RAG-api,annealing,mid,10,0
+rag,lenient,0.8,RAG-api,formal verification,mid,10,9
+rag,lenient,0.8,RAG-api,erosion,tail,10,4
+rag,lenient,0.8,RAG-api,scanning probe microscopy,tail,10,7
+rag,lenient,0.8,RAG-api,adaptive systems,tail,5,4
+rag,lenient,0.8,RAG-api,high performance computing,tail,10,5
+rag,lenient,0.8,RAG-api,optical resonators,tail,10,6
+rag,lenient,0.8,RAG-api,magnetic orders,tail,10,6
+rag,lenient,0.8,RAG-api,enterprise resource planning,tail,10,0
+rag,strict,0.5,RAG-local,artificial intelligence,head,10,8
+rag,strict,0.5,RAG-local,machine learning,head,10,8
+rag,strict,0.5,RAG-local,semantics,head,9,8
+rag,strict,0.5,RAG-local,density functional theory,head,10,7
+rag,strict,0.5,RAG-local,finite element method,head,10,10
+rag,strict,0.5,RAG-local,optimization,head,10,9
+rag,strict,0.5,RAG-local,scanning electron microscopy,head,10,1
+rag,strict,0.5,RAG-local,deep learning,head,10,10
+rag,strict,0.5,RAG-local,simulation,head,10,8
+rag,strict,0.5,RAG-local,digital storage,mid,10,0
+rag,strict,0.5,RAG-local,rivers,mid,10,9
+rag,strict,0.5,RAG-local,concretes,mid,10,10
+rag,strict,0.5,RAG-local,approximation algorithms,mid,10,6
+rag,strict,0.5,RAG-local,greenhouse gases,mid,10,3
+rag,strict,0.5,RAG-local,animal model,mid,10,3
+rag,strict,0.5,RAG-local,heat storage,mid,10,10
+rag,strict,0.5,RAG-local,computational theory and mathematics,mid,3,3
+rag,strict,0.5,RAG-local,annealing,mid,10,4
+rag,strict,0.5,RAG-local,formal verification,mid,10,10
+rag,strict,0.5,RAG-local,erosion,tail,10,4
+rag,strict,0.5,RAG-local,scanning probe microscopy,tail,10,9
+rag,strict,0.5,RAG-local,adaptive systems,tail,5,5
+rag,strict,0.5,RAG-local,high performance computing,tail,10,7
+rag,strict,0.5,RAG-local,optical resonators,tail,10,9
+rag,strict,0.5,RAG-local,magnetic orders,tail,10,10
+rag,strict,0.5,RAG-local,enterprise resource planning,tail,3,0
+rag,strict,0.8,RAG-local,artificial intelligence,head,10,6
+rag,strict,0.8,RAG-local,machine learning,head,10,3
+rag,strict,0.8,RAG-local,semantics,head,9,4
+rag,strict,0.8,RAG-local,density functional theory,head,10,5
+rag,strict,0.8,RAG-local,finite element method,head,10,9
+rag,strict,0.8,RAG-local,optimization,head,10,9
+rag,strict,0.8,RAG-local,scanning electron microscopy,head,10,1
+rag,strict,0.8,RAG-local,deep learning,head,10,5
+rag,strict,0.8,RAG-local,simulation,head,10,4
+rag,strict,0.8,RAG-local,digital storage,mid,10,0
+rag,strict,0.8,RAG-local,rivers,mid,10,8
+rag,strict,0.8,RAG-local,concretes,mid,10,9
+rag,strict,0.8,RAG-local,approximation algorithms,mid,10,0
+rag,strict,0.8,RAG-local,greenhouse gases,mid,10,1
+rag,strict,0.8,RAG-local,animal model,mid,10,0
+rag,strict,0.8,RAG-local,heat storage,mid,10,9
+rag,strict,0.8,RAG-local,computational theory and mathematics,mid,3,2
+rag,strict,0.8,RAG-local,annealing,mid,10,1
+rag,strict,0.8,RAG-local,formal verification,mid,10,8
+rag,strict,0.8,RAG-local,erosion,tail,10,2
+rag,strict,0.8,RAG-local,scanning probe microscopy,tail,10,6
+rag,strict,0.8,RAG-local,adaptive systems,tail,5,4
+rag,strict,0.8,RAG-local,high performance computing,tail,10,4
+rag,strict,0.8,RAG-local,optical resonators,tail,10,8
+rag,strict,0.8,RAG-local,magnetic orders,tail,10,8
+rag,strict,0.8,RAG-local,enterprise resource planning,tail,3,0
+rag,lenient,0.5,RAG-local,artificial intelligence,head,10,8
+rag,lenient,0.5,RAG-local,machine learning,head,10,8
+rag,lenient,0.5,RAG-local,semantics,head,10,8
+rag,lenient,0.5,RAG-local,density functional theory,head,10,7
+rag,lenient,0.5,RAG-local,finite element method,head,10,10
+rag,lenient,0.5,RAG-local,optimization,head,10,9
+rag,lenient,0.5,RAG-local,scanning electron microscopy,head,10,1
+rag,lenient,0.5,RAG-local,deep learning,head,10,10
+rag,lenient,0.5,RAG-local,simulation,head,10,8
+rag,lenient,0.5,RAG-local,digital storage,mid,10,0
+rag,lenient,0.5,RAG-local,rivers,mid,10,9
+rag,lenient,0.5,RAG-local,concretes,mid,10,10
+rag,lenient,0.5,RAG-local,approximation algorithms,mid,10,6
+rag,lenient,0.5,RAG-local,greenhouse gases,mid,10,3
+rag,lenient,0.5,RAG-local,animal model,mid,10,3
+rag,lenient,0.5,RAG-local,heat storage,mid,10,10
+rag,lenient,0.5,RAG-local,computational theory and mathematics,mid,3,3
+rag,lenient,0.5,RAG-local,annealing,mid,10,4
+rag,lenient,0.5,RAG-local,formal verification,mid,10,10
+rag,lenient,0.5,RAG-local,erosion,tail,10,4
+rag,lenient,0.5,RAG-local,scanning probe microscopy,tail,10,9
+rag,lenient,0.5,RAG-local,adaptive systems,tail,5,5
+rag,lenient,0.5,RAG-local,high performance computing,tail,10,7
+rag,lenient,0.5,RAG-local,optical resonators,tail,10,9
+rag,lenient,0.5,RAG-local,magnetic orders,tail,10,10
+rag,lenient,0.5,RAG-local,enterprise resource planning,tail,3,0
+rag,lenient,0.8,RAG-local,artificial intelligence,head,10,6
+rag,lenient,0.8,RAG-local,machine learning,head,10,3
+rag,lenient,0.8,RAG-local,semantics,head,10,4
+rag,lenient,0.8,RAG-local,density functional theory,head,10,5
+rag,lenient,0.8,RAG-local,finite element method,head,10,9
+rag,lenient,0.8,RAG-local,optimization,head,10,9
+rag,lenient,0.8,RAG-local,scanning electron microscopy,head,10,1
+rag,lenient,0.8,RAG-local,deep learning,head,10,5
+rag,lenient,0.8,RAG-local,simulation,head,10,4
+rag,lenient,0.8,RAG-local,digital storage,mid,10,0
+rag,lenient,0.8,RAG-local,rivers,mid,10,8
+rag,lenient,0.8,RAG-local,concretes,mid,10,9
+rag,lenient,0.8,RAG-local,approximation algorithms,mid,10,0
+rag,lenient,0.8,RAG-local,greenhouse gases,mid,10,1
+rag,lenient,0.8,RAG-local,animal model,mid,10,0
+rag,lenient,0.8,RAG-local,heat storage,mid,10,9
+rag,lenient,0.8,RAG-local,computational theory and mathematics,mid,3,2
+rag,lenient,0.8,RAG-local,annealing,mid,10,1
+rag,lenient,0.8,RAG-local,formal verification,mid,10,8
+rag,lenient,0.8,RAG-local,erosion,tail,10,2
+rag,lenient,0.8,RAG-local,scanning probe microscopy,tail,10,6
+rag,lenient,0.8,RAG-local,adaptive systems,tail,5,4
+rag,lenient,0.8,RAG-local,high performance computing,tail,10,4
+rag,lenient,0.8,RAG-local,optical resonators,tail,10,8
+rag,lenient,0.8,RAG-local,magnetic orders,tail,10,8
+rag,lenient,0.8,RAG-local,enterprise resource planning,tail,3,0

@@ -1,0 +1,32 @@
+# Build context for api/Dockerfile (context = repository root).
+#
+# ALLOWLIST: ignore everything, then re-include only what the API image needs.
+# This guarantees that data/, artefacts/, api_cache.json (~158 MB), .env files,
+# .venv, node_modules and any future data files can never leak into an image,
+# even if they are added to the repo later.
+*
+
+!api/
+!reasoning/
+
+# Re-exclude junk inside the allowed folders.
+**/__pycache__
+**/*.py[cod]
+**/.pytest_cache
+**/.mypy_cache
+**/.ruff_cache
+**/.DS_Store
+api/Dockerfile
+api/requirements-api.txt
+
+# Explicit deny-list (defence in depth; already covered by "*" above).
+data/
+artefacts/
+**/api_cache.json
+**/.env
+**/.env.*
+.venv/
+**/node_modules/
+.git/
+.idea/
+.claude/

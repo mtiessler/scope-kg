@@ -1,0 +1,95 @@
+CREATE CONSTRAINT keyword_id IF NOT EXISTS
+FOR (n:Keyword)
+REQUIRE n.id IS UNIQUE;
+
+CREATE CONSTRAINT patent_id IF NOT EXISTS
+FOR (n:Patent)
+REQUIRE n.id IS UNIQUE;
+
+CREATE CONSTRAINT person_id IF NOT EXISTS
+FOR (n:Person)
+REQUIRE n.id IS UNIQUE;
+
+CREATE CONSTRAINT project_id IF NOT EXISTS
+FOR (n:Project)
+REQUIRE n.id IS UNIQUE;
+
+CREATE CONSTRAINT affiliation_id IF NOT EXISTS
+FOR (n:Affiliation)
+REQUIRE n.id IS UNIQUE;
+
+CREATE CONSTRAINT country_id IF NOT EXISTS
+FOR (n:Country)
+REQUIRE n.id IS UNIQUE;
+
+CREATE CONSTRAINT publication_id IF NOT EXISTS
+FOR (n:Publication)
+REQUIRE n.id IS UNIQUE;
+
+CREATE CONSTRAINT function_id IF NOT EXISTS
+FOR (n:Function)
+REQUIRE n.id IS UNIQUE;
+
+CREATE CONSTRAINT academicqualificationprofile_id IF NOT EXISTS
+FOR (n:AcademicQualificationProfile)
+REQUIRE n.id IS UNIQUE;
+
+CREATE CONSTRAINT centraldivision_id IF NOT EXISTS
+FOR (n:Centraldivision)
+REQUIRE n.id IS UNIQUE;
+
+CREATE CONSTRAINT deanery_id IF NOT EXISTS
+FOR (n:Deanery)
+REQUIRE n.id IS UNIQUE;
+
+CREATE CONSTRAINT faculty_id IF NOT EXISTS
+FOR (n:Faculty)
+REQUIRE n.id IS UNIQUE;
+
+CREATE CONSTRAINT group_id IF NOT EXISTS
+FOR (n:Group)
+REQUIRE n.id IS UNIQUE;
+
+CREATE CONSTRAINT topic_id IF NOT EXISTS
+FOR (n:Topic)
+REQUIRE n.id IS UNIQUE;
+
+CREATE CONSTRAINT institute_id IF NOT EXISTS
+FOR (n:Institute)
+REQUIRE n.id IS UNIQUE;
+
+CREATE CONSTRAINT otherinstitution_id IF NOT EXISTS
+FOR (n:Otherinstitution)
+REQUIRE n.id IS UNIQUE;
+
+CREATE CONSTRAINT rectorate_id IF NOT EXISTS
+FOR (n:Rectorate)
+REQUIRE n.id IS UNIQUE;
+
+CREATE CONSTRAINT researchgroup_id IF NOT EXISTS
+FOR (n:Researchgroup)
+REQUIRE n.id IS UNIQUE;
+
+CREATE CONSTRAINT researchunit_id IF NOT EXISTS
+FOR (n:Researchunit)
+REQUIRE n.id IS UNIQUE;
+
+CREATE CONSTRAINT seniorgovbody_id IF NOT EXISTS
+FOR (n:Seniorgovbody)
+REQUIRE n.id IS UNIQUE;
+
+CREATE CONSTRAINT servicedepartment_id IF NOT EXISTS
+FOR (n:Servicedepartment)
+REQUIRE n.id IS UNIQUE;
+
+CREATE CONSTRAINT servicegroup_id IF NOT EXISTS
+FOR (n:Servicegroup)
+REQUIRE n.id IS UNIQUE;
+
+CREATE CONSTRAINT serviceunit_id IF NOT EXISTS
+FOR (n:Serviceunit)
+REQUIRE n.id IS UNIQUE;
+
+CREATE CONSTRAINT specialbody_id IF NOT EXISTS
+FOR (n:Specialbody)
+REQUIRE n.id IS UNIQUE;

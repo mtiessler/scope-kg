@@ -1,0 +1,54 @@
+clustering:
+  sample_docs: 0 # 0 means all
+  merged_root: "" # optional path to merged data (nodes/relationships)
+  results_dir: "data/clustering_results"
+  output_root: "" # defaults to results_dir when empty
+  bulk_output: "" # defaults to results_dir/bulk_data.json
+  index_name: "tuwien_index"
+
+  opensearch:
+    host: "localhost"
+    port: 9200
+    index_policy: "recreate" # recreate | skip_upload | auto
+    force_reindex: false
+
+  embed:
+    source: "opensearch" # opensearch or local
+    fallback: true # if OpenSearch model deploy fails, embed locally and still index in OpenSearch
+    opensearch_embed_source: "local" # local or opensearch
+    model: "huggingface/sentence-transformers/all-mpnet-base-v2"
+    model_version: "1.0.2"
+    model_group: "all_mpnet_base_v2_group"
+    dim: 768
+    local_model: "all-MiniLM-L6-v2"
+    local_batch: 64
+    local_device: ""
+
+  classify:
+    source: "opensearch" # opensearch or bulk
+    fallback: true
+    model: "llama3.2:3b"
+    batch: 5
+    text_trim: 600
+    num_predict: 600
+    sleep: 0
+    log_raw: false
+    log_top: 3
+    log_sample: 5
+    min_batch: 5
+    retry_partial: true
+
+  map:
+    model: "llama3.2:3b"
+    log_every: 50
+    log_all: false
+
+  ollama:
+    url: "http://localhost:11434"
+    api: "" # auto | generate | chat | openai
+
+  pipeline:
+    skip_export: false
+    skip_opensearch: false
+    skip_classify: false
+    skip_map: false

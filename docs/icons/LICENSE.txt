@@ -1,0 +1,2 @@
+Material Symbols (outlined, weight 400) by Google, from the npm package @material-symbols/svg-400.
+Licensed under the Apache License 2.0, see http://www.apache.org/licenses/LICENSE-2.0

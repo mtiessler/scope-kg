@@ -1,0 +1,21 @@
+Project:
+  start_year: Start Year
+  end_year: End Year
+  project_nr: null
+  title_original: Title Original
+  title_en: Title EN
+  person: Person
+  project_volume: Projectvolume
+  currency: Currency
+  fields_of_research: Fields of Research (ANZSRC 2020)
+  abstract_original: Abstract Original
+  abstract_en: Abstract EN
+  keywords: Keyword
+
+Person:
+  id: null
+  name: Person
+
+Relationships:
+  PARTICIPATED_IN: [Person, Projectnr]
+  HAS_KEYWORD: [Projectnr, Keyword]

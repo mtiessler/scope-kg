@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the thesis it was developed for."
+title: "SCOPE: Traceable Expert Finding with an Institutional Knowledge Graph"
+type: software
+authors:
+  - family-names: Tiessler
+    given-names: Max
+license: Apache-2.0
+version: 1.0.4
+preferred-citation:
+  type: thesis
+  thesis-type: "Diploma thesis"
+  title: "SCOPE: Traceable Expert Finding with an Institutional Knowledge Graph"
+  authors:
+    - family-names: Tiessler
+      given-names: Max
+  institution:
+    name: "TU Wien"
+  year: 2026

@@ -1,0 +1,139 @@
+# SCOPE full stack (production / TU Wien hand-over).
+#
+#   cp .env.example .env && chmod 600 .env    # then set the required values
+#   scripts/data/restore_data.sh <package>    # load Neo4j + OpenSearch data once
+#   docker compose up -d
+#
+# Security model (see DEPLOYMENT.md for details):
+#   * Only the frontend (nginx) publishes a port, bound to 127.0.0.1 by default.
+#     Put the university's TLS reverse proxy in front of it.
+#   * Neo4j, OpenSearch and the API live on the `backend` network and the
+#     API/nginx link is the `apinet` network; both are `internal: true`: no
+#     published ports, no route to the internet. nginx cannot reach the DBs.
+#   * No default passwords: compose refuses to start if NEO4J_PASSWORD is unset.
+#   * Images contain code only. Data lives in named volumes and is restored
+#     from the separately handed-over, encrypted data package.
+#
+# Local development keeps using docker-compose.infra.yml (project "rectorkg");
+# this file uses its own project name and volumes and does not touch it.
+
+name: scope
+
+x-logging: &default-logging
+  driver: json-file
+  options:
+    max-size: "10m"
+    max-file: "3"
+
+services:
+  neo4j:
+    image: neo4j:5.26.21-community
+    restart: unless-stopped
+    environment:
+      NEO4J_AUTH: "neo4j/${NEO4J_PASSWORD:?NEO4J_PASSWORD must be set in .env (min. 8 characters)}"
+      # Defaults fit the whole stack in about 3-3.5 GB (a 4 GB Docker Desktop
+      # VM). The graph store is ~1.5 GB on disk but its hot part (node and
+      # relationship stores, names) fits in 512m; raise NEO4J_PAGECACHE
+      # (up to ~1600m) on a bigger machine.
+      NEO4J_server_memory_heap_initial__size: ${NEO4J_HEAP:-1G}
+      NEO4J_server_memory_heap_max__size: ${NEO4J_HEAP:-1G}
+      NEO4J_server_memory_pagecache_size: ${NEO4J_PAGECACHE:-512m}
+      # The API needs neither APOC nor GDS, so no plugins are downloaded at
+      # runtime (keeps the stack offline-capable and the attack surface small).
+      NEO4J_dbms_usage__report_enabled: "false"
+      NEO4J_server_bolt_tls__level: DISABLED
+    volumes:
+      - neo4j_data:/data
+      - neo4j_logs:/logs
+    networks: [backend]
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q -O /dev/null http://127.0.0.1:7474 || exit 1"]
+      interval: 15s
+      timeout: 5s
+      retries: 20
+      start_period: 60s
+    logging: *default-logging
+
+  opensearch:
+    image: opensearchproject/opensearch:2.11.0
+    restart: unless-stopped
+    environment:
+      discovery.type: single-node
+      bootstrap.memory_lock: "true"
+      # The tuwien_index is ~25 MB; 512m heap is plenty.
+      OPENSEARCH_JAVA_OPTS: "-Xms${OPENSEARCH_HEAP:-512m} -Xmx${OPENSEARCH_HEAP:-512m}"
+      # Security plugin disabled ON PURPOSE, compensated by network isolation:
+      # this node is reachable only from the internal `backend` network (no host
+      # port, no egress). OpenSearch 2.11 cannot set a custom admin password via
+      # env (that arrived in 2.12) and the API client speaks plain HTTP without
+      # auth. See DEPLOYMENT.md "Security model" for the tradeoff.
+      # (DISABLE_SECURITY_PLUGIN already sets plugins.security.disabled=true;
+      # setting both makes 2.11 abort with "setting already set".)
+      DISABLE_SECURITY_PLUGIN: "true"
+      DISABLE_INSTALL_DEMO_CONFIG: "true"
+      DISABLE_PERFORMANCE_ANALYZER_AGENT_CLI: "true"
+    ulimits:
+      memlock: { soft: -1, hard: -1 }
+      nofile: { soft: 65536, hard: 65536 }
+    volumes:
+      - opensearch_data:/usr/share/opensearch/data
+    networks: [backend]
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsS 'http://127.0.0.1:9200/_cluster/health?wait_for_status=yellow&timeout=5s' >/dev/null || exit 1"]
+      interval: 15s
+      timeout: 10s
+      retries: 20
+      start_period: 60s
+    logging: *default-logging
+
+  api:
+    image: ${SCOPE_REGISTRY:-ghcr.io/mtiessler}/scope-api:${SCOPE_VERSION:?SCOPE_VERSION must be set in .env (image tag, e.g. 1.0.0)}
+    restart: unless-stopped
+    environment:
+      NEO4J_URI: bolt://neo4j:7687
+      NEO4J_USER: neo4j
+      NEO4J_PASSWORD: ${NEO4J_PASSWORD:?NEO4J_PASSWORD must be set}
+      NEO4J_DATABASE: neo4j
+      OPENSEARCH_HOST: opensearch
+      OPENSEARCH_PORT: "9200"
+      OPENSEARCH_INDEX: ${OPENSEARCH_INDEX:-tuwien_index}
+      EXPERT_THRESHOLD: ${EXPERT_THRESHOLD:-3}
+      ENTITY_SEARCH_TOP_K: ${ENTITY_SEARCH_TOP_K:-10}
+    depends_on:
+      neo4j: { condition: service_healthy }
+      opensearch: { condition: service_healthy }
+    # backend: reach the databases; apinet: be reachable by nginx. Both are
+    # internal, so the API has no route to the internet either.
+    networks: [backend, apinet]
+    read_only: true
+    tmpfs: ["/tmp"]
+    security_opt: ["no-new-privileges:true"]
+    cap_drop: [ALL]
+    logging: *default-logging
+
+  frontend:
+    image: ${SCOPE_REGISTRY:-ghcr.io/mtiessler}/scope-frontend:${SCOPE_VERSION:?SCOPE_VERSION must be set}
+    restart: unless-stopped
+    ports:
+      - "${FRONTEND_BIND:-127.0.0.1}:${FRONTEND_PORT:-8080}:8080"
+    depends_on:
+      api: { condition: service_healthy }
+    # apinet: reach the API (not the databases); edge: publish the host port.
+    networks: [apinet, edge]
+    read_only: true
+    tmpfs: ["/tmp"]
+    security_opt: ["no-new-privileges:true"]
+    cap_drop: [ALL]
+    logging: *default-logging
+
+networks:
+  backend:          # neo4j, opensearch, api - no published ports, no egress
+    internal: true
+  apinet:           # api <-> frontend only - no egress
+    internal: true
+  edge: {}          # frontend only - needed to publish the host port
+
+volumes:
+  neo4j_data:
+  neo4j_logs:
+  opensearch_data:

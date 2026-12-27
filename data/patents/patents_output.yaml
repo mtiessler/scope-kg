@@ -1,0 +1,46 @@
+Nodes:
+  Patent:
+    file: "Patent_nodes.csv"
+    id: "id"
+    label: "Patent"
+    properties:
+      - "application_nr"
+      - "family_id"
+      - "title"
+      - "year_patented"
+      - "year_application"
+      - "abstract"
+      - "fields_of_research"
+      - "file"
+
+  Person:
+    file: "Person_nodes.csv"
+    id: "oid:ID"
+    label: "Person"
+    properties:
+      - "tiss_id"
+      - "first_name"
+      - "last_name"
+      - "name"
+      - "preceding_titles"
+      - "postpositioned_titles"
+      - "card_uri"
+      - "picture_uri"
+      - "emails"
+      - "phone_numbers"
+      - "addresses"
+      - "websites"
+      - "orcid"
+      - "scopus_id"
+      - "h_index"
+      - "file"
+
+Relationships:
+  INVENTED:
+    file: "invented_relationships.csv"
+    start_id: "start_id"
+    end_id: "end_id"
+    type: "INVENTED"
+    properties:
+      - "file"
+      - "type"

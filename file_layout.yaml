@@ -1,0 +1,11 @@
+patents:
+  dimensions:
+    xlsx: "Dimensions_Patente_2018-2025_02042025.xlsx"
+    yaml_input: "dimensions_patents_input.yaml"
+    yaml_output: "patents_output.yaml"
+
+projects:
+  projektdb:
+    xlsx: "ProjektDB_Projekte_2018-2025_01042025.xlsx"
+    yaml_input: "projekt_db_input.yaml"
+    yaml_output: "projects_output.yaml"
