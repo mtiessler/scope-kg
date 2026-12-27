@@ -1,26 +1,44 @@
-# SCOPE
+<p align="center">
+  <img src="docs/brand/hero.svg" alt="SCOPE. Traceable expert finding with an institutional knowledge graph. An orange trail runs from the topic machine learning through two documents inside the letter O to the invented expert Alma Kesselbrook." width="100%">
+</p>
 
-SCOPE links a university's publications, projects, patents, units and people in one knowledge graph and answers three kinds of question from it:
+<p align="center">
+  <a href="https://github.com/mtiessler/scope-kg/actions/workflows/ci.yml"><img src="https://github.com/mtiessler/scope-kg/actions/workflows/ci.yml/badge.svg" alt="Test status"></a>
+  <img src="https://img.shields.io/badge/python-3.10%2B-0b5a8a" alt="Python 3.10 or newer">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache%202.0-0b5a8a" alt="Apache License 2.0"></a>
+  <img src="https://img.shields.io/badge/data-invented%20only-c2410c" alt="Contains only invented data">
+</p>
 
-- **Expert finding:** who has worked repeatedly on a topic?
-- **Latent collaboration:** which experts on a topic have never published together?
-- **Technology transfer:** which publications preceded a patent by the same person?
+<p align="center">
+  <a href="#run-the-demo-on-your-computer"><b>Run the demo</b></a> &nbsp;&nbsp;
+  <a href="#what-the-evaluation-showed"><b>Results</b></a> &nbsp;&nbsp;
+  <a href="#how-it-works"><b>How it works</b></a> &nbsp;&nbsp;
+  <a href="#use-your-own-data"><b>Use your own data</b></a> &nbsp;&nbsp;
+  <a href="#cite-scope"><b>Cite</b></a>
+</p>
+
+Universities hold the records that show who works on what, but in separate systems. SCOPE links publications, projects, patents, units and people in one graph, answers questions from it, and shows the documents behind every name.
+
+## Three questions it answers
+
+<table>
+  <tr>
+    <td width="33%"><img src="docs/brand/q-expert.svg" alt="Several documents connect a topic with one person."></td>
+    <td width="33%"><img src="docs/brand/q-latent.svg" alt="Two people work on the same topic and have no joint publication."></td>
+    <td width="33%"><img src="docs/brand/q-transfer.svg" alt="A publication precedes a patent by the same person."></td>
+  </tr>
+  <tr>
+    <td valign="top"><b>Expert finding</b><br>Who has worked repeatedly on a topic?</td>
+    <td valign="top"><b>Latent collaboration</b><br>Which experts on a topic have never published together?</td>
+    <td valign="top"><b>Technology transfer</b><br>Which publications preceded a patent by the same person?</td>
+  </tr>
+</table>
 
 Every answer comes with its documents, graph paths, sources and the conditions that were checked. No language model takes part in answering.
 
-![Result page of SCOPE with numbered elements](docs/img/results.png)
+![SCOPE shows ten experts in machine learning at an invented university, with the matching documents of the first one](docs/brand/app.png)
 
-The [documentation](docs/index.html) explains every numbered element of the interface. All names and titles in the pictures are invented.
-
-## Try it in the browser
-
-`demo/browser/` packs the real interface and the real query code into a static page. Python runs inside the browser (Pyodide), on an invented university. There is no server and no personal data, so any static host can serve it. The workflow `pages.yml` publishes it with the documentation on GitHub Pages. To build it yourself:
-
-```bash
-pip install -r requirements-demo.txt && (cd frontend && npm ci)
-python demo/browser/build.py --out docs/demo
-python -m http.server -d docs 8080      # open http://localhost:8080
-```
+<p align="center"><sub>The interface with the demo data. All names and titles are invented.</sub></p>
 
 ## Run the demo on your computer
 
@@ -41,7 +59,20 @@ VITE_INSTITUTION="Example University" npm run dev
 
 Open <http://localhost:3000>. `demo/run.py` invents a small university, runs the person-resolution funnel on it, scores the merges against the known identities and serves the query API. The funnel and the query code are the real ones. Only Neo4j and OpenSearch are replaced by in-memory classes (`demo/memory_graph.py`), so rankings of the full-text fallback differ from a full installation.
 
-## Reproduce the thesis results
+## What the evaluation showed
+
+Precision over 26 topics, up to ten names each, rated by a model judge:
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/brand/results-dark.svg">
+  <img src="docs/brand/results-light.svg" alt="SCOPE + Sonnet 4.5 0.722; SCOPE + Llama 3.1 8B 0.713; SCOPE alone 0.647; BM25 on text and keywords 0.639; BM25 on text 0.588; Sonnet 4.5 alone 0.476" width="100%">
+</picture>
+
+- **The graph makes language models better.** Reading documents from SCOPE's graph adds 0.245 [0.149, 0.343] to the precision of Sonnet 4.5. A small open model on a laptop reaches 0.713 with it.
+- **SCOPE alone needs no language model.** It is the only system here that checks co-authorship and dates and returns the evidence for each answer.
+- **What we do not claim.** The differences between SCOPE alone and the four systems that read the same documents are not detectable after correction. No human has validated the judge yet.
+
+### Reproduce these numbers
 
 ```bash
 python results/recompute.py
@@ -57,20 +88,24 @@ What this repository cannot reproduce:
 
 `documentation/REPRODUCING_THESIS.md` maps every reported number to its script, command and seed.
 
-## What the evaluation showed
+## How it works
 
-Precision over 26 topics, up to ten names each, rated by a model judge:
+```mermaid
+flowchart LR
+    A[Publications<br>Projects<br>Patents<br>Units] --> B[Merge records<br>of the same person]
+    B --> C[(Knowledge<br>graph)]
+    C --> D[Match the topic]
+    D --> E[Check co-authorship<br>and dates]
+    E --> F[Answer with<br>its evidence]
+    C -. documents .-> G[Language model<br>optional]
+```
 
-| System | Precision |
-|---|---|
-| SCOPE + Sonnet 4.5 | **0.722** |
-| SCOPE + Llama 3.1 8B, on a laptop | 0.713 |
-| SCOPE alone, no language model | 0.647 |
-| BM25 on text and keywords | 0.639 |
-| BM25 on text | 0.588 |
-| Sonnet 4.5 alone | 0.476 |
+1. **Merge.** The funnel joins records of the same person by ORCID, then e-mail, then name. Every merge keeps its method, so it can be reviewed.
+2. **Match.** A topic is compared with the keywords in the graph. Full-text search is only the marked fallback.
+3. **Check.** Co-authorship and the order of years are tested before an answer is returned.
+4. **Explain.** Each answer carries its documents, paths, sources and the conditions checked.
 
-The graph adds 0.245 [0.149, 0.343] to the precision of Sonnet 4.5. "SCOPE + model" means that the language model reads documents from SCOPE's graph before it answers. The differences between SCOPE's query system and the four systems that read the same documents are not detectable after correction. The query system is the only one that checks co-authorship and dates and returns the evidence for each answer. No human has validated the judge yet.
+The user guide in [`docs/index.html`](docs/index.html) explains every element of the interface with numbered screenshots. Download the repository and open the file in a browser.
 
 ## Use your own data
 
@@ -87,7 +122,12 @@ python -m merging.main --mode moderate   # conservative | moderate | aggressive
 
 Staff and publication records are personal data. Clarify the legal basis before you load real records.
 
-## Contents
+## Data protection
+
+This repository contains no institutional or personal data. The demo invents its university, and the evaluation results are counts per topic without names. If you load real records, keep them on your own servers and do not send them to external services.
+
+<details>
+<summary><b>What is in each folder</b></summary>
 
 | Folder | Content |
 |---|---|
@@ -105,10 +145,39 @@ Staff and publication records are personal data. Clarify the legal basis before 
 
 `RectorKG` in file names and result keys is the former name of SCOPE.
 
-## Not included
+</details>
+
+<details>
+<summary><b>Build the demo as a static web page</b></summary>
+
+`demo/browser/` packs the real interface and the real query code into a static page. Python runs inside the browser (Pyodide), on an invented university. There is no server and no personal data, so any static host can serve it. The workflow `pages.yml` publishes it with the documentation on GitHub Pages. To build it yourself:
+
+```bash
+pip install -r requirements-demo.txt && (cd frontend && npm ci)
+python demo/browser/build.py --out docs/demo
+python -m http.server -d docs 8080      # open http://localhost:8080
+```
+
+</details>
+
+<details>
+<summary><b>What is not included</b></summary>
 
 The scripts that extract the organizational and scholarly domains (TISS and Scopus) were written mainly by other contributors and are not part of this release. The pipeline expects their output as CSV files in `data/raw/org_sch/`, in the format that the demo generator writes. The k-means clustering and the analysis of professorships are not part of the thesis and are left out as well.
 
+</details>
+
+## Cite SCOPE
+
+```bibtex
+@mastersthesis{tiessler2026scope,
+  author = {Tiessler, Max},
+  title  = {{SCOPE}: Traceable Expert Finding with an Institutional Knowledge Graph},
+  school = {TU Wien},
+  year   = {2026}
+}
+```
+
 ## License and credits
 
-Code: Apache License 2.0, see `LICENSE` and `NOTICE`. SCOPE was developed for the master's thesis of Max Tiessler at TU Wien. Roxana Dogaru contributed changes to the project extraction, the TISS client and the graph importer. SCOPE is not an official TU Wien service.
+Code: Apache License 2.0, see `LICENSE` and `NOTICE`. SCOPE was developed for the master's thesis of Max Tiessler at TU Wien. The thesis is supervised at the [Knowledge Graph Lab](https://kg.dbai.tuwien.ac.at/). Roxana Dogaru contributed changes to the project extraction, the TISS client and the graph importer. SCOPE is not an official TU Wien service.

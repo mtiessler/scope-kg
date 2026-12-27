@@ -17,7 +17,7 @@ concurrency:
 
 jobs:
   deploy:
-    if: ${{ !github.event.repository.private }}  # Pages is used once the repository is public
+    if: ${{ github.event.repository.has_pages }}  # runs once GitHub Pages is enabled in the settings
     runs-on: ubuntu-latest
     environment:
       name: github-pages
