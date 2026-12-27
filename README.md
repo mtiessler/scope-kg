@@ -90,20 +90,14 @@ What this repository cannot reproduce:
 
 ## How it works
 
-```mermaid
-flowchart LR
-    A[Publications<br>Projects<br>Patents<br>Units] --> B[Merge records<br>of the same person]
-    B --> C[(Knowledge<br>graph)]
-    C --> D[Match the topic]
-    D --> E[Check co-authorship<br>and dates]
-    E --> F[Answer with<br>its evidence]
-    C -. documents .-> G[Language model<br>optional]
-```
+<img src="docs/brand/flow.svg" alt="Records from several systems are merged per person, connected in a graph and checked before an answer is returned with its documents and sources." width="100%">
 
 1. **Merge.** The funnel joins records of the same person by ORCID, then e-mail, then name. Every merge keeps its method, so it can be reviewed.
 2. **Match.** A topic is compared with the keywords in the graph. Full-text search is only the marked fallback.
 3. **Check.** Co-authorship and the order of years are tested before an answer is returned.
 4. **Explain.** Each answer carries its documents, paths, sources and the conditions checked.
+
+A language model is optional. It can read documents from the same graph, as in the results above.
 
 The user guide in [`docs/index.html`](docs/index.html) explains every element of the interface with numbered screenshots. Download the repository and open the file in a browser.
 
