@@ -63,14 +63,12 @@ Open <http://localhost:3000>. `demo/run.py` invents a small university, runs the
 
 Precision over 26 topics, up to ten names each, rated by a model judge:
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/brand/results-dark.svg">
-  <img src="docs/brand/results-light.svg" alt="SCOPE + Sonnet 4.5 0.722; SCOPE + Llama 3.1 8B 0.713; SCOPE alone 0.647; BM25 on text and keywords 0.639; BM25 on text 0.588; Sonnet 4.5 alone 0.476" width="100%">
-</picture>
+<img src="docs/brand/results.svg" alt="SCOPE + Sonnet 4.5 0.722; SCOPE + Llama 3.1 8B 0.713; SCOPE alone 0.647; BM25 on text and keywords 0.639; BM25 on text 0.588; Sonnet 4.5 alone 0.476; Llama 3.3 70B alone 0.422. SCOPE with either model gives documents per name. SCOPE alone also checks conditions and needs no AI model." width="100%">
 
 - **The graph makes language models better.** Reading documents from SCOPE's graph adds 0.245 [0.149, 0.343] to the precision of Sonnet 4.5. A small open model on a laptop reaches 0.713 with it.
-- **SCOPE alone needs no language model.** It is the only system here that checks co-authorship and dates and returns the evidence for each answer.
-- **What we do not claim.** The differences between SCOPE alone and the four systems that read the same documents are not detectable after correction. No human has validated the judge yet.
+- **The evidence comes with it.** The models return names only. [`scripts/attach_evidence.py`](scripts/attach_evidence.py) then adds the documents that connect each person with the topic: for all 255 names from Sonnet 4.5 and 240 of 241 from Llama 3.1 8B. The names and the precision stay the same.
+- **SCOPE alone checks the conditions.** It is the only system here that tests co-authorship and dates, and it needs no language model.
+- **What we do not claim.** The differences between SCOPE alone and the four systems that read the same documents are not detectable after correction. No human has validated the judge yet. A linked document shows that a person worked on the topic, not why the model chose the name. BM25 could be extended with documents in the same way.
 
 ### Reproduce these numbers
 
