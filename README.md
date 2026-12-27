@@ -101,6 +101,10 @@ A language model is optional. It can read documents from the same graph, as in t
 
 The user guide in [`docs/index.html`](docs/index.html) explains every element of the interface with numbered screenshots. Download the repository and open the file in a browser.
 
+### The stack
+
+<img src="docs/brand/stack.svg" alt="Interface: React, TypeScript, Tailwind CSS, Vite. Query API: FastAPI, Pydantic, Sentence Transformers. Storage: Neo4j, OpenSearch. Pipeline: Python, pandas, RapidFuzz. Interface, API and storage run in Docker on one server." width="100%">
+
 ## Use your own data
 
 Write your exports in the layout that `demo/generate_university.py` produces under `demo/data/raw/`, put them in `data/raw/` and set your institution:
@@ -172,6 +176,16 @@ The scripts that extract the organizational and scholarly domains (TISS and Scop
 }
 ```
 
-## License and credits
+## People
 
-Code: Apache License 2.0, see `LICENSE` and `NOTICE`. SCOPE was developed for the master's thesis of Max Tiessler at TU Wien. The thesis is supervised at the [Knowledge Graph Lab](https://kg.dbai.tuwien.ac.at/). Roxana Dogaru contributed changes to the project extraction, the TISS client and the graph importer. SCOPE is not an official TU Wien service.
+| | Role |
+|---|---|
+| **Max Tiessler** ([@mtiessler](https://github.com/mtiessler)) | Creator. Design, implementation and evaluation, as a master's thesis at TU Wien |
+| **Emanuel Sallinger** | Supervision, head of the [Knowledge Graph Lab](https://kg.dbai.tuwien.ac.at/) at TU Wien |
+| **Eleonora Laurenza** | Co-supervision, Knowledge Graph Lab |
+| **Alessandro Pesare** ([@AlessandroPesare](https://github.com/AlessandroPesare)) | Collaboration on the original data extraction, which is not part of this release |
+| **Roxana Dogaru** | Collaboration on the original data extraction, and changes to the project extraction, the TISS client and the graph importer |
+
+## License
+
+Apache License 2.0, see [`LICENSE`](LICENSE) and [`NOTICE`](NOTICE). SCOPE is not an official TU Wien service.

@@ -17,5 +17,25 @@
     "entity resolution",
     "provenance",
     "research information systems"
+  ],
+  "contributors": [
+    {
+      "name": "Sallinger, Emanuel",
+      "affiliation": "TU Wien",
+      "type": "Supervisor"
+    },
+    {
+      "name": "Laurenza, Eleonora",
+      "affiliation": "TU Wien",
+      "type": "Supervisor"
+    },
+    {
+      "name": "Pesare, Alessandro",
+      "type": "ProjectMember"
+    },
+    {
+      "name": "Dogaru, Roxana",
+      "type": "ProjectMember"
+    }
   ]
 }
